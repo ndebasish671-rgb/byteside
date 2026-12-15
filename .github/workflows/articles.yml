@@ -1,0 +1,43 @@
+name: Write daily articles
+
+on:
+  schedule:
+    - cron: "7 1 * * *"      # every day at 01:07 UTC (6:37 AM IST), after the morning news
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "Rewrite today's articles even if they exist"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-news          # shared with the other jobs so their commits never collide
+  cancel-in-progress: false
+
+jobs:
+  write:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Write articles with Gemini
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python scripts/write_articles.py ${{ inputs.force && '--force' || '' }}
+      - name: Save if changed
+        run: |
+          git config user.name "byteside-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          [ -f articles.json ] && git add articles.json
+          if git diff --cached --quiet; then
+            echo "Nothing new"
+          else
+            git commit -m "Daily articles $(date -u +'%Y-%m-%d')"
+            git pull --rebase
+            git push
+          fi

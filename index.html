@@ -33,6 +33,7 @@ header{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px s
 nav.main{display:flex;gap:4px;flex:1;overflow-x:auto;scrollbar-width:none}
 nav.main::-webkit-scrollbar{display:none}
 nav.main a{font-weight:600;padding:0 12px;border-radius:8px;white-space:nowrap;min-height:44px;display:flex;align-items:center}
+nav.main a[hidden]{display:none}
 nav.main a:hover{background:var(--card)}
 nav.main a.on{background:var(--card);color:var(--or)}
 .sbtn{flex:none;width:44px;height:44px;border-radius:50%;border:0;background:var(--card);color:var(--ink);display:grid;place-items:center;cursor:pointer}
@@ -146,6 +147,33 @@ nav.main a.on{background:var(--card);color:var(--or)}
 .trend b{display:block;font-weight:600;line-height:1.3}
 @media(max-width:900px){.lay{grid-template-columns:minmax(0,1fr)}.trend{position:static}}
 </style>
+<style>
+.daily{border-bottom:1px solid var(--line)}
+.dgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px}
+.dcard{display:flex;flex-direction:column;gap:10px;background:var(--card);border-radius:16px;padding:24px;border-top:5px solid var(--sky)}
+.dcard.ex{border-top-color:var(--or)}
+.dcard h3{font-size:clamp(22px,2.4vw,28px)}
+.dcard:hover h3{color:var(--or)}
+.dcard p{margin:0;color:var(--mute)}
+.dcard ul{margin:0;padding-left:18px;font-size:15px}
+.ailab{font-size:13px;color:var(--mute)}
+.earlier{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px;align-items:center}
+.earlier a{border:1px solid var(--line);border-radius:22px;padding:0 14px;min-height:44px;display:flex;align-items:center;font-size:14px;font-weight:600}
+.earlier a:hover{border-color:var(--or);color:var(--or)}
+.db h3{font-size:22px;margin:22px 0 6px}
+.db .srcs{font-size:14px;color:var(--mute);margin:4px 0 0}
+.db .srcs a{color:var(--or);font-weight:600}
+.aibox{background:var(--card);border-radius:10px;padding:12px 14px;font-size:14px;color:var(--mute);margin:14px 0}
+@media(max-width:800px){.dgrid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="sec daily" id="daily" hidden>
+  <div class="wrap">
+    <div class="sh"><h2>Byteside Daily</h2><span class="meta" id="dmeta"></span></div>
+    <div class="dgrid" id="dgrid"></div>
+    <div class="earlier" id="earlier"></div>
+  </div>
+</section>
+
 <section class="sec" id="news">
   <div class="wrap lay">
     <div>
@@ -314,7 +342,7 @@ const BEST=[
 {h:'Best laptops',id:'b1',l:[['Aero 14 Pro','Best overall',9.2,'a1'],['Forge 16','Best for creators',8.9],['Lite 13','Best under $700',8.3],['Titan 18','Best for gaming',8.1]]},
 {h:'Best phones',id:'b2',l:[['Orbit 9 Ultra','Best overall',9.0],['Nova X2','Best value',8.4,'a3'],['Fold Air','Best foldable',8.2],['Pixelate 3a','Best under $400',7.9]]}
 ];
-const PAL={AI:['#4fb3e8','#10223a'],Laptops:['#10223a','#4fb3e8'],Phones:['#ff7a1a','#10223a'],Gaming:['#10223a','#ff7a1a'],Security:['#1f6f9c','#ffffff'],Audio:['#ff7a1a','#ffffff'],About:['#4fb3e8','#10223a']};
+const PAL={AI:['#4fb3e8','#10223a'],Laptops:['#10223a','#4fb3e8'],Phones:['#ff7a1a','#10223a'],Gaming:['#10223a','#ff7a1a'],Security:['#1f6f9c','#ffffff'],Audio:['#ff7a1a','#ffffff'],About:['#4fb3e8','#10223a'],Daily:['#10223a','#ff7a1a']};
 const SH={
 laptop:'<rect x="90" y="50" width="140" height="90" rx="8" fill="F"/><rect x="98" y="58" width="124" height="74" rx="4" fill="B" opacity=".35"/><path d="M76 144h168l-10 10H86z" fill="F"/>',
 phone:'<rect x="130" y="30" width="60" height="120" rx="12" fill="F"/><rect x="136" y="40" width="48" height="100" rx="6" fill="B" opacity=".35"/><circle cx="160" cy="80" r="12" fill="F"/>',
@@ -329,11 +357,11 @@ watch:'<rect x="140" y="20" width="40" height="140" rx="10" fill="F" opacity=".6
 const art=a=>{const[b,f]=PAL[a.cat]||PAL.AI;return `<svg viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="320" height="180" fill="${b}"/><circle cx="260" cy="30" r="70" fill="${f}" opacity=".12"/><circle cx="40" cy="170" r="60" fill="${f}" opacity=".1"/>${SH[a.ico].replaceAll('"F"','"'+f+'"').replaceAll('"B"','"'+b+'"')}</svg>`};
 const $=s=>document.querySelector(s);
 const byId=id=>ART.find(x=>x.id===id);
-const SECS=[['News','news'],['Reviews','reviews'],['Best picks','best'],['How-to','howto'],['Newsletter','newsletter']];
+const SECS=[['Daily','daily'],['News','news'],['Reviews','reviews'],['Best picks','best'],['How-to','howto'],['Newsletter','newsletter']];
 let cat='All',q='';
 
-$('#nav').innerHTML=SECS.map(([n,id])=>`<a href="#${id}" data-sec="${id}">${n}</a>`).join('');
-$('#fsec').innerHTML=SECS.map(([n,id])=>`<li><a href="#${id}">${n}</a></li>`).join('');
+$('#nav').innerHTML=SECS.map(([n,id])=>`<a href="#${id}" data-sec="${id}"${id==='daily'?' hidden':''}>${n}</a>`).join('');
+$('#fsec').innerHTML=SECS.filter(x=>x[1]!=='daily').map(([n,id])=>`<li><a href="#${id}">${n}</a></li>`).join('');
 $('#ftop').innerHTML=CATS.slice(1).map(c=>`<li><a href="#news" data-cat="${c}">${c}</a></li>`).join('');
 
 // ---- live headlines: news.json is refreshed every 30 min by .github/workflows/news.yml
@@ -403,9 +431,9 @@ const dlg=$('#dlg');let pushed=false,lastSec='';
 function related(a){return ART.filter(x=>x.id!==a.id&&x.cat===a.cat&&x.k!=='page').slice(0,3)}
 function openStory(id){
   const a=byId(id);if(!a){clearHash();return}
-  $('#dcat').textContent=a.k==='review'?'Review':a.k==='guide'?'How-to guide':a.k==='page'?a.t||'Byteside':a.cat+' news';
+  $('#dcat').textContent=a.k==='ai'?'Byteside Daily · AI-written':a.k==='review'?'Review':a.k==='guide'?'How-to guide':a.k==='page'?a.t||'Byteside':a.cat+' news';
   const rel=related(a);
-  $('#dc').innerHTML=`<div class="dh">${art(a)}</div><div class="db"><span class="tag">${a.cat}</span><h2 id="dtitle">${a.title}</h2><div class="meta">By ${a.au}${a.t&&a.k!=='guide'?' · '+a.t:''}</div>${a.body?a.body.map(p=>`<p>${p}</p>`).join(''):''}${a.steps?`<ol>${a.steps.map(s=>`<li>${s}</li>`).join('')}</ol>`:''}${rel.length?`<div class="next"><b>More in ${a.cat}</b>${rel.map(r=>`<a href="#story-${r.id}">${r.title}</a>`).join('')}</div>`:''}</div>`;
+  $('#dc').innerHTML=`<div class="dh">${art(a)}</div><div class="db"><span class="tag">${a.cat}</span><h2 id="dtitle">${a.title}</h2><div class="meta">By ${a.au}${a.t&&a.k!=='guide'?' · '+a.t:''}</div>${a.html||''}${a.body?a.body.map(p=>`<p>${p}</p>`).join(''):''}${a.steps?`<ol>${a.steps.map(s=>`<li>${s}</li>`).join('')}</ol>`:''}${rel.length?`<div class="next"><b>More in ${a.cat}</b>${rel.map(r=>`<a href="#story-${r.id}">${r.title}</a>`).join('')}</div>`:''}</div>`;
   if(!dlg.open){dlg.showModal();document.body.classList.add('lock')}
   dlg.scrollTop=0;
 }
@@ -494,6 +522,32 @@ async function loadPages(){
   try{const r=await fetch('pages.json?v='+Date.now(),{cache:'no-store'});if(!r.ok)return;renderPages(await r.json())}catch(e){}
 }
 
+// ---- Byteside Daily: articles.json is written every morning by .github/workflows/articles.yml
+const fmtDay=d=>new Date(d+'T12:00:00').toLocaleDateString(undefined,{weekday:'short',day:'numeric',month:'short'});
+const srcLinks=l=>(l||[]).map(x=>`<a ${ext(x.url)}>${esc(x.src||'Source')}</a>`).join(', ');
+async function loadArticles(){
+  try{
+    const r=await fetch('articles.json?v='+Date.now(),{cache:'no-store'});if(!r.ok)return;
+    const d=await r.json();const list=(d.items||[]).filter(a=>a&&a.id&&a.title&&Array.isArray(a.sections));
+    if(!list.length)return;
+    for(const a of list){
+      const id='ai-'+String(a.id).replace(/[^a-z0-9-]/gi,'');
+      if(byId(id))continue;
+      const html=`<div class="aibox">Written by AI from the day's headlines, then linked to the original reports. Check the sources for full details.</div>`+
+        (a.dek?`<p><b>${esc(a.dek)}</b></p>`:'')+
+        a.sections.map(x=>`${x.h?`<h3>${esc(x.h)}</h3>`:''}<p>${esc(x.p)}</p>${x.sources&&x.sources.length?`<p class="srcs">Source: ${srcLinks(x.sources.filter(s=>/^https:\/\//.test(s.url)))}</p>`:''}`).join('')+
+        (a.sources&&a.sources.length?`<p class="srcs">In the news: ${srcLinks(a.sources.filter(s=>/^https:\/\//.test(s.url)))}</p>`:'');
+      ART.push({id,k:'ai',kind:a.kind,date:a.date,cat:'Daily',ico:a.kind==='explainer'?'chip':'monitor',title:esc(a.title),dek:esc(a.dek||''),au:'Byteside AI desk',t:fmtDay(a.date),html});
+    }
+    const ai=ART.filter(x=>x.k==='ai').sort((x,y)=>y.date.localeCompare(x.date)||(x.kind==='briefing'?-1:1));
+    const latest=ai[0].date,today=ai.filter(x=>x.date===latest),older=ai.filter(x=>x.date!==latest).slice(0,8);
+    $('#dmeta').textContent='Written by AI every morning from the day\'s headlines · '+fmtDay(latest);
+    $('#dgrid').innerHTML=today.map(x=>`<a class="dcard ${x.kind==='explainer'?'ex':''}" href="#story-${x.id}"><span class="tag">${x.kind==='explainer'?'Explained':'Today in tech'}</span><h3>${x.title}</h3><p>${x.dek}</p><span class="ailab">AI-written · ${x.t}</span></a>`).join('');
+    $('#earlier').innerHTML=older.length?'<span class="meta">Earlier:</span>'+older.map(x=>`<a href="#story-${x.id}">${x.title}</a>`).join(''):'';
+    $('#daily').hidden=false;const nl=document.querySelector('#nav a[data-sec=daily]');if(nl)nl.hidden=false;spy.observe($('#daily'));
+  }catch(e){}
+}
+
 loadNews();
 loadPages();
 setInterval(()=>{if(!document.hidden)loadNews()},10*60*1000);
@@ -501,7 +555,7 @@ document.addEventListener('visibilitychange',()=>{if(!document.hidden&&Date.now(
 setInterval(()=>{if(live)renderLive()},60*1000);
 $('#moreb').addEventListener('click',()=>{shown+=12;renderNews()});
 document.addEventListener('click',e=>{if(e.target.id==='refresh'){$('#stxt').textContent='Refreshing…';loadNews()}});
-if(location.hash)setTimeout(route,50);
+loadArticles().finally(()=>{if(location.hash)route()});
 }
 </script>
 </body>

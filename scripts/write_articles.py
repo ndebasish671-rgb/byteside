@@ -1,0 +1,239 @@
+"""Write Byteside's daily AI articles with Google's free Gemini API.
+
+Runs once a day in GitHub Actions (.github/workflows/articles.yml) and needs
+a free Gemini API key saved as the repository secret GEMINI_API_KEY.
+
+It writes two articles from that day's real headlines in news.json:
+  1. "Today in tech": a briefing on the day's biggest stories.
+  2. "Explained": a plain-English explainer on one idea in the news.
+
+To keep them honest, the model sees only real headlines, may not invent
+facts, numbers or quotes, and cites stories by number. Links come from
+news.json, never from the model. Articles are saved to articles.json
+(the newest 30 are kept) and labelled as AI-written on the site.
+Uses only the Python standard library.
+"""
+import json
+import os
+import re
+import sys
+import time
+import urllib.error
+import urllib.request
+from datetime import datetime, timezone, timedelta
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+NEWS = ROOT / "news.json"
+OUT = ROOT / "articles.json"
+KEEP = 30
+IST = timezone(timedelta(hours=5, minutes=30))
+API = "https://generativelanguage.googleapis.com/v1beta"
+# Tried in order; the first one this key can use is picked. Google renames
+# models over time, so any other free "flash" model is the fallback.
+PREFERRED = ["gemini-flash-latest", "gemini-3.8-flash", "gemini-3.6-flash",
+             "gemini-flash-lite-latest", "gemini-3.5-flash-lite", "gemini-2.5-flash"]
+
+RULES = """You write for Byteside, a tech news site for everyday readers in India and worldwide.
+Rules you must follow:
+- Use ONLY what the numbered headlines say, plus widely known background that will not have changed (how a technology works, what a company makes).
+- Never invent facts, numbers, prices, dates, quotes, specs or names that are not in the headlines.
+- When a headline is a claim, rumour or report, say so ("reportedly", "according to"); do not state it as settled fact.
+- Cite the headlines you use by their numbers in "refs".
+- Plain, friendly English. Short sentences. No hype, no emojis, no clickbait, no markdown.
+- Reply with JSON only, in exactly the shape asked for."""
+
+
+def log(msg):
+    print(msg, file=sys.stderr)
+
+
+def call(path, key, body=None):
+    req = urllib.request.Request(
+        f"{API}/{path}",
+        data=json.dumps(body).encode() if body is not None else None,
+        headers={"x-goog-api-key": key, "Content-Type": "application/json"},
+        method="POST" if body is not None else "GET",
+    )
+    with urllib.request.urlopen(req, timeout=120) as r:
+        return json.loads(r.read())
+
+
+def pick_models(key):
+    try:
+        listed = call("models?pageSize=200", key).get("models", [])
+    except Exception as e:
+        log(f"warn: could not list models ({e}); trying defaults")
+        return PREFERRED
+    ok = [m["name"].split("/", 1)[1] for m in listed
+          if "generateContent" in m.get("supportedGenerationMethods", [])]
+    order = [m for m in PREFERRED if m in ok]
+    order += [m for m in ok if "flash" in m and m not in order and not re.search(r"tts|image|live|audio|embed", m)]
+    return order or PREFERRED
+
+
+def generate(key, models, prompt):
+    body = {
+        "systemInstruction": {"parts": [{"text": RULES}]},
+        "contents": [{"role": "user", "parts": [{"text": prompt}]}],
+        "generationConfig": {"responseMimeType": "application/json", "temperature": 0.5},
+    }
+    last = None
+    for model in models:
+        for attempt in range(3):
+            try:
+                res = call(f"models/{model}:generateContent", key, body)
+                parts = res["candidates"][0]["content"]["parts"]
+                text = "".join(p.get("text", "") for p in parts if not p.get("thought"))
+                text = re.sub(r"^```(?:json)?|```$", "", text.strip()).strip()
+                return json.loads(text), model
+            except urllib.error.HTTPError as e:
+                last = f"{model}: HTTP {e.code}"
+                if e.code in (429, 500, 503):
+                    time.sleep(20 * (attempt + 1))
+                    continue
+                break  # 400/403/404: try the next model
+            except Exception as e:
+                last = f"{model}: {e}"
+                time.sleep(5)
+        log(f"warn: {last}")
+    raise RuntimeError(f"no model could write the article ({last})")
+
+
+def clean(s, n):
+    s = re.sub(r"\s+", " ", str(s or "")).strip()
+    s = re.sub(r"[*#_`]+", "", s)
+    return s[:n]
+
+
+def refs_to_sources(refs, pool):
+    out, seen = [], set()
+    for r in refs or []:
+        try:
+            i = int(r) - 1
+        except (TypeError, ValueError):
+            continue
+        if 0 <= i < len(pool) and i not in seen:
+            seen.add(i)
+            x = pool[i]
+            out.append({"t": x["t"], "src": x["src"], "url": x["url"]})
+    return out
+
+
+def headline_list(pool):
+    return "\n".join(f"[{i + 1}] ({x['cat']}) {x['t']} — {x['src']}" for i, x in enumerate(pool))
+
+
+def briefing(key, models, pool, day):
+    prompt = f"""Today's tech headlines:
+{headline_list(pool)}
+
+Write today's "Today in tech" briefing. Pick the 5 or 6 most important, varied stories (skip duplicates, gambling, celebrity gossip).
+JSON shape:
+{{"title": "Today in tech: <the biggest story in a few words>",
+  "dek": "<one sentence on what today's briefing covers>",
+  "items": [{{"heading": "<short plain headline>", "text": "<2-3 sentences: what was reported, then why it matters to readers>", "refs": [<headline numbers>]}}]}}"""
+    data, model = generate(key, models, prompt)
+    items = []
+    for it in data.get("items", [])[:7]:
+        src = refs_to_sources(it.get("refs"), pool)
+        if not src:
+            continue  # nothing we can link to: drop it rather than publish unsourced text
+        items.append({"h": clean(it.get("heading"), 120), "p": clean(it.get("text"), 700), "sources": src})
+    if len(items) < 3:
+        raise RuntimeError("briefing had too few sourced items")
+    return {
+        "id": f"{day}-briefing", "kind": "briefing", "date": day, "model": model,
+        "title": clean(data.get("title"), 140) or f"Today in tech, {day}",
+        "dek": clean(data.get("dek"), 240),
+        "sections": items,
+    }
+
+
+def explainer(key, models, pool, day, recent_titles):
+    avoid = "; ".join(recent_titles[:12]) or "none"
+    prompt = f"""Today's tech headlines:
+{headline_list(pool)}
+
+Pick ONE technology, concept or term from these headlines that everyday readers would like explained
+(for example a type of chip, a security threat, an AI feature, a display technology). Avoid topics already explained recently: {avoid}.
+Write a 450-650 word explainer. Explain how it works and why it matters using stable background knowledge;
+mention today's news only as reported in the headlines, citing them.
+JSON shape:
+{{"title": "Explained: <topic as a question or plain phrase>",
+  "dek": "<one sentence promise of what the reader will understand>",
+  "sections": [{{"heading": "<short heading>", "text": "<a paragraph>"}}],
+  "refs": [<numbers of the headlines that made this topic newsworthy>]}}
+Use 4 to 6 sections."""
+    data, model = generate(key, models, prompt)
+    secs = [{"h": clean(s.get("heading"), 120), "p": clean(s.get("text"), 1600)}
+            for s in data.get("sections", [])[:7] if clean(s.get("text"), 10)]
+    sources = refs_to_sources(data.get("refs"), pool)
+    if len(secs) < 3 or not sources:
+        raise RuntimeError("explainer was incomplete or unsourced")
+    return {
+        "id": f"{day}-explainer", "kind": "explainer", "date": day, "model": model,
+        "title": clean(data.get("title"), 140), "dek": clean(data.get("dek"), 240),
+        "sections": secs, "sources": sources,
+    }
+
+
+def main():
+    key = os.environ.get("GEMINI_API_KEY", "").strip()
+    if not key:
+        print("GEMINI_API_KEY is not set: add it under Settings > Secrets and variables > Actions. Skipping.")
+        return
+    news = json.loads(NEWS.read_text(encoding="utf-8"))
+    day = datetime.now(IST).strftime("%Y-%m-%d")
+    old = {"items": []}
+    if OUT.exists():
+        try:
+            old = json.loads(OUT.read_text(encoding="utf-8"))
+        except Exception:
+            pass
+    done = {a["id"] for a in old.get("items", [])}
+    force = "--force" in sys.argv
+    if not force and f"{day}-briefing" in done and f"{day}-explainer" in done:
+        print(f"Articles for {day} already written.")
+        return
+
+    # freshest stories, Top first, with a cap per category so one topic doesn't dominate
+    items = sorted(news["items"], key=lambda x: (x["cat"] != "Top", -x["ts"]))
+    pool, per = [], {}
+    for x in items:
+        if per.get(x["cat"], 0) < (8 if x["cat"] == "Top" else 4):
+            per[x["cat"]] = per.get(x["cat"], 0) + 1
+            pool.append(x)
+    pool = pool[:30]
+
+    models = pick_models(key)
+    log(f"models to try: {models[:4]}")
+    new = []
+    if force or f"{day}-briefing" not in done:
+        try:
+            new.append(briefing(key, models, pool, day))
+        except Exception as e:
+            log(f"warn: briefing failed: {e}")
+        time.sleep(15)  # stay well under the free per-minute limit
+    if force or f"{day}-explainer" not in done:
+        recent = [a["title"] for a in old.get("items", []) if a.get("kind") == "explainer"]
+        try:
+            new.append(explainer(key, models, pool, day, recent))
+        except Exception as e:
+            log(f"warn: explainer failed: {e}")
+
+    if not new:
+        print("error: no articles written today", file=sys.stderr)
+        sys.exit(1)
+    ids = {a["id"] for a in new}
+    keep = new + [a for a in old.get("items", []) if a["id"] not in ids]
+    keep.sort(key=lambda a: (a["date"], a["kind"] == "briefing"), reverse=True)
+    OUT.write_text(json.dumps({
+        "updated": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+        "items": keep[:KEEP],
+    }, ensure_ascii=False, indent=0), encoding="utf-8")
+    print(f"wrote {[a['title'] for a in new]}")
+
+
+if __name__ == "__main__":
+    main()

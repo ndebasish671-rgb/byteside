@@ -33,3 +33,21 @@ Open `scripts/fetch_news.py`:
 - `PER_FEED` is how many stories each category keeps.
 
 To change how often it runs, edit the `cron` line in `.github/workflows/news.yml`. `*/30` means every 30 minutes, and `0 * * * *` means hourly.
+
+## Byteside Daily (AI-written articles)
+
+Every morning at 6:37 AM IST, `.github/workflows/articles.yml` runs `scripts/write_articles.py`. It uses Google's free Gemini API to write two articles from that day's headlines:
+
+- **Today in tech**: a briefing on the 5 or 6 biggest stories.
+- **Explained**: a plain-English explainer on one idea in the news.
+
+The AI sees only real headlines and is told not to invent facts, numbers or quotes. Any point it can't tie to a real headline is dropped, and all links come from the news feed. Articles are labelled as AI-written. The newest 30 are kept in `articles.json`.
+
+### One-time setup: free Gemini key (no card needed)
+
+1. Go to **aistudio.google.com**, sign in with a Google account, and choose **Get API key → Create API key**.
+2. In this repository on GitHub, open **Settings → Secrets and variables → Actions → New repository secret**.
+3. Name it `GEMINI_API_KEY`, paste the key, and save.
+4. Open **Actions → Write daily articles → Run workflow** to write today's articles right away.
+
+Until the key is added, the job skips quietly and the Daily section stays hidden. The free tier allows far more than the 2 requests a day this uses. Google may use free-tier prompts to improve its models, which is fine here because the prompts are public headlines.
