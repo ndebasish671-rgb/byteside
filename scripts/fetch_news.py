@@ -141,7 +141,8 @@ def section(specs, per_cat, seen):
         except Exception as e:
             print(f"warn: {cat} ({q}) failed: {e}", file=sys.stderr)
             continue
-        got = [x for x in got if must in x["t"].lower()]
+        got = [x for x in got if must in x["t"].lower()
+               and not (must == "best" and re.search(r"\bdeals?\b|% off|\$\d+ off|price drop", x["t"].lower()))]
         got.sort(key=lambda x: -x["ts"])
         kept = 0
         for x in got:
