@@ -308,6 +308,48 @@ dialog::backdrop{background:rgba(11,23,38,.7)}
 .next{display:flex;flex-direction:column;gap:2px;margin-top:22px;padding-top:16px;border-top:1px solid var(--line)}
 .next a{font-weight:600;color:var(--or);min-height:44px;display:flex;align-items:center}
 </style>
+<style>
+.fab{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:40;display:flex;align-items:center;gap:8px;height:56px;padding:0 20px 0 16px;border:0;border-radius:28px;background:var(--or);color:#fff;font:600 16px Inter,sans-serif;box-shadow:0 8px 24px rgba(16,34,58,.3);cursor:pointer}
+.fab svg{flex:none}
+.fab[hidden]{display:none}
+.chat{position:fixed;right:16px;bottom:16px;z-index:41;width:380px;height:min(600px,calc(100vh - 32px));display:flex;flex-direction:column;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:18px;box-shadow:0 16px 48px rgba(16,34,58,.35);overflow:hidden}
+.chat[hidden]{display:none}
+.chd{display:flex;align-items:center;gap:10px;padding:10px 10px 10px 16px;background:#10223a;color:#fff}
+.chd b{font:700 18px Outfit,sans-serif;flex:1}
+.chd small{display:block;font:400 12px Inter,sans-serif;color:#c9d8e6}
+.chd button{width:44px;height:44px;border-radius:50%;border:0;background:rgba(255,255,255,.12);color:#fff;font-size:24px;line-height:1;cursor:pointer}
+.msgs{flex:1;overflow-y:auto;padding:14px;display:flex;flex-direction:column;gap:10px;overscroll-behavior:contain}
+.m{max-width:88%;padding:10px 13px;border-radius:14px;font-size:15px;line-height:1.45}
+.m.bot{background:var(--card);align-self:flex-start;border-bottom-left-radius:4px}
+.m.me{background:var(--or);color:#fff;align-self:flex-end;border-bottom-right-radius:4px}
+.m p{margin:0 0 6px}.m p:last-child{margin:0}
+.m a.link{color:var(--or);font-weight:600}
+.cres{display:block;background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:9px 11px;margin-top:7px}
+.cres:hover{border-color:var(--or)}
+.cres span{display:block;font-size:12px;color:var(--mute);margin-bottom:2px}
+.cres b{font-weight:600;font-size:14px;line-height:1.35}
+.dots{display:inline-flex;gap:4px}.dots i{width:7px;height:7px;border-radius:50%;background:var(--mute);animation:bl 1s infinite}.dots i:nth-child(2){animation-delay:.15s}.dots i:nth-child(3){animation-delay:.3s}
+@keyframes bl{50%{opacity:.25}}
+.sugg{display:flex;gap:6px;overflow-x:auto;padding:0 14px 8px;scrollbar-width:none}
+.sugg::-webkit-scrollbar{display:none}
+.sugg button{flex:none;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:18px;min-height:36px;padding:0 12px;font:600 13px Inter,sans-serif;cursor:pointer}
+.sugg button:hover{border-color:var(--or);color:var(--or)}
+.cf{display:flex;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));border-top:1px solid var(--line)}
+.cf input{flex:1;min-height:44px;border:2px solid var(--line);border-radius:22px;padding:0 14px;font-size:16px;background:var(--bg);color:var(--ink)}
+.cf input:focus{border-color:var(--or);outline:none}
+.cf button{flex:none;width:44px;height:44px;border-radius:50%;border:0;background:var(--or);color:#fff;cursor:pointer;display:grid;place-items:center}
+.cnote{font-size:11px;color:var(--mute);text-align:center;padding:0 12px 6px}
+@media(max-width:600px){.fab{padding:0;width:56px;justify-content:center}.fab span{display:none}.chat{right:0;left:0;bottom:0;width:auto;height:85vh;height:85dvh;border-radius:18px 18px 0 0;border-bottom:0}}
+</style>
+<button class="fab" id="fab" aria-label="Ask Byteside" aria-controls="chat" aria-expanded="false"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 10h8M8 13h5"/></svg><span>Ask Byteside</span></button>
+<section class="chat" id="chat" role="dialog" aria-label="Ask Byteside" hidden>
+  <div class="chd"><div style="flex:1"><b>Ask Byteside</b><small>Finds stories, reviews and guides on Byteside</small></div><button type="button" id="chx" aria-label="Close chat">×</button></div>
+  <div class="msgs" id="msgs" aria-live="polite"></div>
+  <div class="sugg" id="sugg"></div>
+  <form class="cf" id="cf"><input id="ci" autocomplete="off" placeholder="Ask about AI, phones, laptops…" aria-label="Your question" maxlength="200"><button aria-label="Send"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></form>
+  <div class="cnote">Answers come from Byteside's own pages, not an AI.</div>
+</section>
+
 <dialog id="dlg" aria-labelledby="dtitle"><div class="dbar"><span id="dcat"></span><button class="x" id="x" aria-label="Close article">×</button></div><div id="dc"></div></dialog>
 
 <script>
@@ -507,6 +549,7 @@ renderNews();
 const ext=u=>`href="${esc(u)}" target="_blank" rel="noopener"`;
 function roundRobin(list){const g={};list.forEach(x=>(g[x.cat]=g[x.cat]||[]).push(x));const ks=Object.keys(g),out=[];for(let i=0;out.length<list.length;i++)ks.forEach(k=>{if(g[k][i])out.push(g[k][i])});return out}
 function renderPages(d){
+  pagesData=d;
   const day=new Date(Date.parse(d.updated)).toLocaleDateString(undefined,{day:'numeric',month:'short'});
   const okUrl=x=>x&&x.t&&/^https:\/\//.test(x.url);
   const rv=roundRobin((d.reviews||[]).filter(okUrl)).slice(0,9);
@@ -556,6 +599,112 @@ async function loadArticles(){
     $('#daily').hidden=false;const nl=document.querySelector('#nav a[data-sec=daily]');if(nl)nl.hidden=false;fades();spy.observe($('#daily'));
   }catch(e){}
 }
+
+// ---- Ask Byteside: a search assistant over the site's own content (runs in the browser, no AI)
+let pagesData=null;
+const TOPICS={AI:['ai','chatgpt','gemini','openai','llm','llms','claude','copilot','artificial','chatbot','chatbots','agent','agents'],Laptops:['laptop','laptops','macbook','notebook','pc','windows','chromebook'],Phones:['phone','phones','smartphone','smartphones','iphone','android','pixel','galaxy','samsung','mobile','oneplus'],Gaming:['game','games','gaming','gpu','gpus','graphics','playstation','ps5','xbox','nintendo','steam','console'],Security:['security','hack','hacked','hacker','hackers','hacking','breach','malware','cyber','cybersecurity','cyberattack','scam','scams','password','passwords','passkey','passkeys','virus','ransomware','privacy'],Audio:['audio','earbuds','headphones','headphone','speaker','speakers','sound'],Wearables:['watch','smartwatch','wearable','wearables','fitness','tracker'],Tablets:['tablet','tablets','ipad']};
+const STOP=new Set('a an the is are was were be been to of in on for and or with about me my i you your show tell give find any some what whats which who how why when where new latest today todays recent news story stories please can could would should want get top it its this that these those do does did there here im just more also from by at as so than then up out into one ones thing things like need want know byteside'.split(' '));
+const GENERIC=new Set('ai laptop laptops phone phones smartphone smartphones mobile game games gaming security cyber cybersecurity audio sound watch tablet tablets computer pc tech technology'.split(' '));
+const INTENT_WORDS=new Set('review reviews best buy buying recommend recommendation worth guide guides tip tips fix steps setup set explain explained meaning define mean briefing brief summary summarise summarize daily happening happened headline headlines'.split(' '));
+const has=(t,re)=>re.test(t);
+function pool(){
+  const out=[];
+  if(live)live.items.forEach(x=>out.push({type:'news',t:x.t,src:x.src,cat:x.cat,ts:x.ts,href:x.url,ext:true}));
+  if(pagesData){
+    (pagesData.reviews||[]).forEach(x=>out.push({type:'review',t:x.t,src:x.src,cat:x.cat,ts:x.ts,href:x.url,ext:true}));
+    (pagesData.best||[]).forEach(x=>out.push({type:'best',t:x.t,src:x.src,cat:x.cat,ts:x.ts,href:x.url,ext:true}));
+    (pagesData.howto||[]).forEach(x=>out.push({type:'howto',t:x.t,src:x.src,cat:'How-to',ts:x.ts,href:x.url,ext:true}));
+  }
+  ART.forEach(a=>{
+    const tx=document.createElement('textarea');tx.innerHTML=a.title;const raw=tx.value;
+    if(a.k==='ai')out.push({type:a.kind==='explainer'?'explainer':'briefing',t:raw,src:'Byteside Daily',cat:'AI',ts:Date.parse(a.date+'T06:30:00+05:30')/1000,href:'#story-'+a.id,ext:false,dek:a.dek});
+    else if(a.k==='page')return;
+    else if(!live&&!pagesData)out.push({type:a.k==='guide'?'howto':a.k,t:raw,src:'Byteside',cat:a.cat,ts:0,href:'#story-'+a.id,ext:false});
+  });
+  return out.filter(x=>x.t&&(x.ext?/^https:\/\//.test(x.href):true));
+}
+function understand(q){
+  const t=q.toLowerCase();
+  const words=t.replace(/(\w)-(\w)/g,'$1$2').replace(/[^a-z0-9+#\s-]/g,' ').split(/\s+/).filter(Boolean);
+  const intent=has(t,/\bbrief|\bsummar|catch me up|what happened|what'?s happening|\bdaily\b|today'?s (tech|news)/)?'briefing'
+    :has(t,/\bhow (do|to|can|should)\b|\bguides?\b|\btips?\b|\bfix\b|\bsteps?\b|set ?up\b/)?'howto'
+    :has(t,/\bbest\b|\bbuy(ing)?\b|recommend|\bworth\b|which .*(get|choose|pick)/)?'best'
+    :has(t,/\breviews?\b|\brated\b/)?'review'
+    :has(t,/\bwhat (is|are)\b|\bwhat'?s an?\b|\bexplain|\bmeaning\b|\bdefine\b/)?'explainer'
+    :has(t,/\bnews\b|\blatest\b|\bheadlines?\b|\bnew\b|\btoday\b/)?'news':null;
+  const cats=Object.keys(TOPICS).filter(c=>words.some(w=>TOPICS[c].includes(w)));
+  const kws=[...new Set(words.filter(w=>w.length>1&&!STOP.has(w)&&!INTENT_WORDS.has(w)).map(w=>w.replace(/'s$/,'')))];
+  return {t,intent,cats,kws};
+}
+function rank(u){
+  const now=Date.now()/1000;
+  const typeOk={briefing:['briefing'],howto:['howto'],best:['best'],review:['review'],explainer:['explainer','news'],news:['news','briefing']};
+  return pool().map(x=>{
+    const base=(x.t+' '+x.src+' '+x.cat).toLowerCase(),text=base+' '+base.replace(/(\w)[-‑](\w)/g,'$1$2');
+    let s=0,hit=0,spec=0;
+    for(const k of u.kws){const re=new RegExp('\\b'+k.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+(k.length>3?'':'\\b'));if(re.test(text)){s+=6;hit++;if(!GENERIC.has(k))spec++}}
+    for(const c of u.cats){if(x.cat===c){s+=3;hit++}else if(TOPICS[c].some(w=>new RegExp('\\b'+w+'\\b').test(text))){s+=1;hit++}}
+    if(u.intent&&typeOk[u.intent].includes(x.type))s+=5;
+    if(x.ts)s+=2*Math.exp(-(now-x.ts)/86400/2);
+    return {x,s,hit,spec};
+  }).filter(r=>{
+    if(!u.kws.length&&!u.cats.length)return r.s>=5;
+    const need=u.cats.length?1:Math.min(2,Math.ceil(u.kws.length/2));
+    return r.hit>=need;
+  }).sort((a,b)=>b.s-a.s);
+}
+function narrow(r,u){const specific=u.kws.some(k=>!GENERIC.has(k));if(specific&&r.some(x=>x.spec>0))return r.filter(x=>x.spec>0).sort((a,b)=>b.spec-a.spec||b.s-a.s);return r}
+const LABEL={news:'News',review:'Review',best:'Buying guide',howto:'How-to',explainer:'Byteside explainer',briefing:'Byteside briefing'};
+const card=x=>`<a class="cres" href="${esc(x.href)}"${x.ext?' target="_blank" rel="noopener"':''}><span>${LABEL[x.type]} · ${esc(x.src)}${x.ts?' · '+ago(x.ts):''}${x.ext?' ↗':''}</span><b>${esc(x.t)}</b></a>`;
+function answer(q){
+  const t=q.toLowerCase().trim();
+  if(/^(hi|hello|hey|hii+|namaste|yo|good (morning|evening|afternoon))\b/.test(t))return {html:'<p>Hi! 👋 Ask me about today\'s tech: AI, phones, laptops, gaming, security and more. I\'ll find the stories, reviews and guides on Byteside.</p>'};
+  if(/\bthank|\bthx\b|\bthanks\b/.test(t))return {html:'<p>You\'re welcome! Ask me anything else about tech.</p>'};
+  if(/\bwho are you\b|\bwhat can you do\b|^help\b|\bhow does this work\b/.test(t))return {html:'<p>I search everything on Byteside: live headlines (updated every 30 minutes), reviews, buying guides, how-to guides and the AI-written Daily articles.</p><p>Try “latest AI news”, “best phones”, “how to free up storage” or “today\'s briefing”.</p>'};
+  if(/newsletter|subscribe/.test(t))return {html:'<p>Byteside\'s weekly email is coming soon. <a class="link" href="#newsletter">Leave your email here</a> to be first.</p>'};
+  if(/\babout (byteside|you|us|this (site|website))\b|^about$|who (made|runs|owns)|\bcontact\b/.test(t))return {html:'<p>Byteside is an independent tech news site. <a class="link" href="#story-about">About us</a> · <a class="link" href="#story-test">How we test</a></p>'};
+  if(/instagram|\breels?\b|deba/.test(t))return {html:'<p>Byteside\'s daily 60-second tech explainers are on Instagram: <a class="link" href="https://www.instagram.com/deba.venom/" target="_blank" rel="noopener">@deba.venom ↗</a></p>'};
+  const u=understand(q);
+  if(!u.intent&&!u.cats.length&&!u.kws.length)return {html:'<p>Tell me a topic, like “AI”, “iPhone”, “gaming” or “cybersecurity”, and I\'ll find the latest on it.</p>'};
+  let r=narrow(rank(u),u);
+  if(u.intent==='briefing'){
+    const b=pool().filter(x=>x.type==='briefing').sort((a,b)=>b.ts-a.ts)[0];
+    const top=pool().filter(x=>x.type==='news'&&x.cat==='Top').slice(0,3);
+    if(b||top.length)return {html:`<p>Here's the quick catch-up:</p>${b?card(b):''}${top.map(card).join('')}`};
+  }
+  const want={review:['review'],best:['best'],howto:['howto'],explainer:['explainer']}[u.intent];
+  if(want){const typed=r.filter(x=>want.includes(x.x.type)),best=r.length?r[0].spec:0;if(typed.length>=2&&typed[0].spec>=best)r=typed.concat(u.intent==='explainer'?r.filter(x=>!want.includes(x.x.type)):[]);else if(typed.length)r=[...r.filter(x=>x.spec>=best&&best>0),...typed,...r].filter((x,i,a)=>a.indexOf(x)===i)}
+  const seen=new Set();
+  r=r.filter(x=>{const k=x.x.t.toLowerCase().replace(/[^a-z0-9]+/g,' ').trim().slice(0,45);if(seen.has(k))return false;seen.add(k);return true}).slice(0,5).map(x=>x.x);
+  if(!r.length){
+    const g='https://news.google.com/search?q='+encodeURIComponent(q);
+    return {html:`<p>I couldn't find anything on “${esc(q)}” on Byteside right now.</p><p>Try a broader topic below, or <a class="link" href="${g}" target="_blank" rel="noopener">search Google News ↗</a>.</p>`};
+  }
+  const named=u.kws.filter(k=>!GENERIC.has(k));
+  const orig=q.replace(/[^\p{L}\p{N}\s-]/gu,' ').split(/\s+/);const nice=k=>{const o=orig.find(w=>w.toLowerCase().replace(/-/g,'')===k)||k;return o===o.toLowerCase()&&k.length>2?o[0].toUpperCase()+o.slice(1):o};
+  const topic=named.length?esc(named.map(nice).join(' ')):u.cats.length?u.cats.map(c=>c==='AI'?'AI':c.toLowerCase()).join(' and '):(u.kws.length?'“'+esc(u.kws.join(' '))+'”':'tech');
+  const lead={news:`Latest on ${topic}:`,review:`Reviews for ${topic}:`,best:`Buying guides for ${topic}:`,howto:`How-to guides${u.kws.length||u.cats.length?' for '+topic:''}:`,explainer:`Here's what Byteside has on ${topic}:`}[u.intent]||`Here's what I found on ${topic}:`;
+  return {html:`<p>${lead}</p>${r.map(card).join('')}`};
+}
+const chat=$('#chat'),fab=$('#fab'),msgs=$('#msgs'),ci=$('#ci');
+const SUGG=['Latest AI news','Today\'s briefing','Phone reviews','Best laptops','How-to guides','Cybersecurity'];
+$('#sugg').innerHTML=SUGG.map(s=>`<button type="button" data-ask="${esc(s)}">${esc(s)}</button>`).join('');
+function add(cls,html){const d=document.createElement('div');d.className='m '+cls;d.innerHTML=html;msgs.appendChild(d);msgs.scrollTop=msgs.scrollHeight;return d}
+let greeted=false;
+function openChat(){chat.hidden=false;fab.hidden=true;fab.setAttribute('aria-expanded','true');if(!greeted){greeted=true;add('bot','<p>Hi! I\'m the Byteside assistant. Ask me about any tech topic and I\'ll find the latest stories, reviews and guides.</p>')}if(matchMedia('(min-width:601px)').matches)ci.focus()}
+function closeChat(){chat.hidden=true;fab.hidden=false;fab.setAttribute('aria-expanded','false');fab.focus()}
+function ask(q){
+  q=String(q||'').trim().slice(0,200);if(!q)return;
+  add('me','');msgs.lastChild.textContent=q;
+  const w=add('bot','<span class="dots" aria-label="Searching"><i></i><i></i><i></i></span>');
+  setTimeout(()=>{let a;try{a=answer(q)}catch(e){a={html:'<p>Sorry, something went wrong. Try asking another way.</p>'}}w.innerHTML=a.html;msgs.scrollTop=msgs.scrollHeight},350);
+}
+fab.addEventListener('click',openChat);
+$('#chx').addEventListener('click',closeChat);
+chat.addEventListener('keydown',e=>{if(e.key==='Escape')closeChat()});
+$('#cf').addEventListener('submit',e=>{e.preventDefault();const q=ci.value;ci.value='';ask(q)});
+$('#sugg').addEventListener('click',e=>{const b=e.target.closest('[data-ask]');if(b)ask(b.dataset.ask)});
+msgs.addEventListener('click',e=>{const l=e.target.closest('a[href^="#"]');if(l&&!l.getAttribute('href').startsWith('#story-')&&matchMedia('(max-width:600px)').matches)closeChat()});
 
 loadNews();
 loadPages();
