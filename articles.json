@@ -145,10 +145,15 @@
 "voice": "These capabilities point to a future where software acts as a direct digital operator for everyday users.",
 "onscreen": "Your digital operator",
 "visual": "Robot hand assisting a user at a desktop"
+},
+{
+"voice": "Want the full story? It's on Byteside, link in bio. Follow for a new explainer every day.",
+"onscreen": "Full story: Byteside · link in bio",
+"visual": "End card: Byteside logo, the site address and an arrow pointing up to the profile link"
 }
 ],
-"cta": "Follow for a new explainer every day.",
-"caption": "Discover how new computer use AI tools like Skydive are changing the way we interact with our devices.\n\nFull story on Byteside, link in bio.",
+"cta": "Want the full story? It's on Byteside, link in bio. Follow for a new explainer every day.",
+"caption": "Discover how new computer use AI tools like Skydive are changing the way we interact with our devices.\n\n📰 Daily tech news on Byteside, link in bio.",
 "hashtags": [
 "artificialintelligence",
 "computeruse",
@@ -161,7 +166,7 @@
 "digitalassistant",
 "innovation"
 ],
-"seconds": 50,
+"seconds": 54,
 "model": "gemini-flash-lite-latest"
 }
 }

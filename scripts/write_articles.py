@@ -207,8 +207,15 @@ Rules you must follow:
 - Short spoken sentences, simple words, no jargon without explaining it.
 - On-screen text: 2 to 6 words per scene.
 - Visual ideas suit simple animation: icons, screens, arrows, diagrams. No real people's faces or logos.
-- End with a call to follow for a new explainer every day.
+- Do not write the closing line; it is added for you.
 - Reply with JSON only, in exactly the shape asked for."""
+
+
+# Every Reel mentions Byteside: spoken at the end, on screen, and in the caption.
+END_SCENE = {"voice": "Want the full story? It's on Byteside, link in bio. Follow for a new explainer every day.",
+             "onscreen": "Full story: Byteside · link in bio",
+             "visual": "End card: Byteside logo, the site address and an arrow pointing up to the profile link"}
+CAPTION_LINE = "📰 Daily tech news on Byteside, link in bio."
 
 
 def reel(key, models, art):
@@ -241,9 +248,10 @@ Use 5 to 7 scenes; the hook is spoken in scene 1."""
             tags.append(t)
     if len(scenes) < 3:
         raise RuntimeError("reel script was incomplete")
-    words = sum(len(x["voice"].split()) for x in scenes) + len(clean(data.get("cta"), 300).split())
-    return {"hook": clean(data.get("hook"), 160), "scenes": scenes, "cta": clean(data.get("cta"), 300),
-            "caption": (clean(data.get("caption"), 560).rstrip() + "\n\nFull story on Byteside, link in bio."), "hashtags": tags,
+    words = sum(len(x["voice"].split()) for x in scenes)
+    scenes.append(dict(END_SCENE))  # every Reel ends on the Byteside card
+    return {"hook": clean(data.get("hook"), 160), "scenes": scenes, "cta": END_SCENE["voice"],
+            "caption": (clean(data.get("caption"), 560).rstrip() + "\n\n" + CAPTION_LINE), "hashtags": tags,
             "seconds": round(words / 2.5), "model": model}
 
 

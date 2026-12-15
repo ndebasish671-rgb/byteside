@@ -61,10 +61,10 @@ function show(i){
   $('#days').innerHTML=list.map((x,j)=>`<button type="button" data-i="${j}" aria-pressed="${j===i}">${esc(day(x.date))}</button>`).join('');
   $('#h1').textContent=a.title.replace(/^Explained:\s*/,'');
   $('#sub').textContent=`${day(a.date)} · about ${r.seconds||60} seconds · ${r.scenes.length} scenes`;
-  const voice=[...r.scenes.map(s=>s.voice),r.cta].filter(Boolean);
+  const voice=r.scenes.map(s=>s.voice).filter(Boolean);if(r.cta&&!voice.includes(r.cta))voice.push(r.cta);
   texts.voice=voice.join('\n\n');
   texts.caption=(r.caption||'')+'\n\n'+(r.hashtags||[]).map(t=>'#'+t).join(' ');
-  texts.all=`HOOK: ${r.hook}\n\n`+r.scenes.map((s,j)=>`SCENE ${j+1}\nVoice: ${s.voice}\nOn screen: ${s.onscreen}\nVisual: ${s.visual}`).join('\n\n')+`\n\nEND: ${r.cta}\n\nCAPTION:\n${texts.caption}`;
+  texts.all=`HOOK: ${r.hook}\n\n`+r.scenes.map((s,j)=>`SCENE ${j+1}\nVoice: ${s.voice}\nOn screen: ${s.onscreen}\nVisual: ${s.visual}`).join('\n\n')+`\n\nCAPTION:\n${texts.caption}`;
   $('#out').innerHTML=`
   <div class="box"><h2>Hook <button class="copy" data-c="all">Copy whole script</button></h2><p class="hook">${esc(r.hook)}</p><p class="meta">Say this in the first 2 seconds.</p></div>
   <div class="box"><h2>Voiceover <button class="copy" data-c="voice">Copy</button></h2><div class="vo">${voice.map(v=>`<p>${esc(v)}</p>`).join('')}</div></div>
