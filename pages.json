@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-15T09:39:16+00:00",
+"updated": "2026-12-15T09:40:39+00:00",
 "source": "Google News",
 "reviews": [
 {
@@ -108,10 +108,10 @@
 "cat": "Wearables"
 },
 {
-"t": "DeepSeek V4.1 Flash 1214 Review: 2x the Price of 1017",
-"src": "OrcaRouter",
-"url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9EVlJaS3hnWXZFWk1udEk0Q0htQ0RyWldtdFRyY1dBY3Qxb0RMbUxZTUdpUEJ3d3RYNjVuU1ZsSnRpZ1RLeUUyRXI5TG9ubEVid0pkalpieWZUR0dOUEhvSzFuWV9SMW9YS0ZXX2lfRQ?oc=5",
-"ts": 1797308544,
+"t": "Canon EOS R6 V review: A familiar feeling, a different kind of freedom | HT Verified",
+"src": "HT Tech",
+"url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQNkw5d015Nm5wTW1Fa01KS1hFZDJXLWtjSmlhMUhBdnV0LTZfcUduMUpPbElPRFhkampPT2poa3RwamhOTnVHUjdMaHJxaUhLcDhPbXg0M3hMRE16UUhsQlFTb0t5dEoyQzZlZWY5R2duUmxSNG9oOU1pNlJybmVuOHNqMUxocDl5eDYyRGpUenE2emJFdVRwTndrZzZ6Tmp4V195ZnI0LWg5Y2hnZ2V0cmJ0VlYxU0VVb0xraXdJTnZLdmh3bHZQY3F2OV83dkN3VU9lTkN6RDVURy01V2JWOEoxbS11UQ?oc=5",
+"ts": 1797308480,
 "cat": "Tablets"
 },
 {
@@ -131,20 +131,6 @@
 ],
 "best": [
 {
-"t": "Best Laptop Deal of the Day: Take $300 Off This Editors' Choice-Winning Dell",
-"src": "PCMag",
-"url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQR1BpenIyMUxKUXd6ZVp4cUpXdE1SQjYyYy03VVFNX3hpTk1CNzlkd04wQmxfUl91U29wekNSdndkRVlybW1pZjJVR2ZGZ3FUQWtzY25kb3RPVnQ3VDl1bGdid1p2T1NvZmpMUXdEQWFjaFZScEFPOXlLbTExaF9NQVdVMjE5b2kyYjY3cFphbWJ1UEFFSmwyNlJlb1plenM?oc=5",
-"ts": 1797275554,
-"cat": "Laptops"
-},
-{
-"t": "A touchscreen Snapdragon X laptop for $379 might be today's best deal",
-"src": "Windows Central",
-"url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQaHcxMXdGYWtXNFFiZk02TVh3ajhTNE1qWmdneElfbDRUSlNYY2ozVmtFdHRJaXJFaFhtR2VLVllqckdvU01SQmlKQmxib2g1UDJob3JpcEwzMVlvV3h0OUx3b0Y5dktZLWlVbXk0T0lTT1RONXNnS1FZaTFtOGFHLUN5bFlEOU1PdWFiUEVvaW1IVWFLOXYyNkt3?oc=5",
-"ts": 1797260707,
-"cat": "Laptops"
-},
-{
 "t": "Best Tablet With Keyboard in India (2026): 7 Picks",
 "src": "Geekman",
 "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBta3ZNTjR3c19TdmN5ZFRVSVYxMzRmU1V1WGdRcFBocjhvTnh2QlVPci1mRWViZTM1MXNnVVQzbDFYWkNVSU5mOEdMZ1lqcXJrU19IYm92eENKSEI0aEE?oc=5",
@@ -156,6 +142,20 @@
 "src": "Gizmo Times",
 "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPUjdYOWh4MUVNS2ZWYlRod2ZucHViSmlIanVMb1h3OWxZd1BBMUdYaGw3alNYLTJ6Vy1GNTVhREJFLVNycnZPTVNtd1N4RHlaQ1NZUTVxckU5OG94allhdy1BZVltMVRqal95QzM4WUx5QWpWZnVHbkJMT3RyME1FTkJMTFhXOE9yd1U5SjBuNGRISFlwZkE?oc=5",
 "ts": 1797223523,
+"cat": "Laptops"
+},
+{
+"t": "The 40 best gadgets of 2026: TVs, smart glasses, laptops, AI wearables, and one duck robot",
+"src": "Mashable",
+"url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE03U25yYzAyeDRqTmZMRFZQOFJaaXlVQ2trSkxxa2RPMlBsS2lOWkFENnNIdFRUaTVKa0V1NDhHdk9OSHhHcV93VlR4TjBCYk15cmZscDhn?oc=5",
+"ts": 1797101196,
+"cat": "Laptops"
+},
+{
+"t": "8 Best Power Banks in India for Phones, Watches and Laptops",
+"src": "Gizmo Times",
+"url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE80d196QTBWZDNBbTQ4S0VRVDRFVDlKNXA3VklmWGl0c0JWRGxHdEtnRndycHUyZVUzNm4xZ0FSaXNCQW5DM1k2bEk2anB4SVlvY0tkbmdBSVd3ZVFGX3VpWVBua0M4SkRkUnFqQmVlY2ZDZ1Z2aUFiemJB?oc=5",
+"ts": 1797084772,
 "cat": "Laptops"
 },
 {
@@ -180,25 +180,11 @@
 "cat": "Phones"
 },
 {
-"t": "Best phones of 2026: GSMArena readers choose winners",
-"src": "KarloBag.eu",
-"url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOMzM5bjJWWlhwSTlWNjNzZGFOS1FzVXY0aEcwMk5uYWNFNmlsRTkxZlIyY2UtcnAtNHV4MzBRV1pZMUc3b2Q5eFl4N00waWRmcHB3enBZZzZjSmVkM0hrc0RNN252czRmVzhUU2kzRk82STZ2bm9xR1kxR09Vcm1jX1F3ZV9IQWx4OEhEd2JTQnRianl5UW9aXzBtWGhTN0FzN25vTG1VdDVDb3UxaEtLYjB2TGhyT1Z2OUQxOVF3?oc=5",
-"ts": 1797149734,
+"t": "Best smartphones under 12000 in India (December 2026)",
+"src": "Sportskeeda Tech",
+"url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB5Zm4zT0VUczJMVThWRWVRR0VyajczbkVFYnE0NENvSjhTTGM4WThyd3VOVXNHZ0RxeTdlbjVoRzZGV3c3OVlQU2wya1BOUnBFeTliOVpWTzlvUUJRRlhHb3NvX1hPYWZGMGF5X0JHRldURUU?oc=5",
+"ts": 1797124334,
 "cat": "Phones"
-},
-{
-"t": "Best 28 Black Friday noise-cancelling headphones deals, expert sourced",
-"src": "Mashable",
-"url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPcTVJazFuX0FmRF82MElHSEYyN3dnenRONm9OZU5taFh2YWxhWU54WDRiY0VEd1hlVnFxYldoWlQwZ1RmYWV1NXpRTm1PNXNBRFpQVFNBOUtYNTNXSC1mVFUzVFBHNWRUOVJsR0ExbFFnb0FjNG9FbUdZOHJXNk9vVl81QWVPclQ5WG5ReGU1WWI?oc=5",
-"ts": 1797293586,
-"cat": "Audio"
-},
-{
-"t": "Max Out Your Savings With 22% Off Apple's Newest Over-Ear Headphones at Best Buy",
-"src": "PCMag",
-"url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNVlo1THZQZUQ4LWV6VUhUYjVoOW5lQWVwWFRvQWhSMEFkSW43UmFtT2dpUF82ZURkR2pNckJGTWE3bEVXSkhtRGhCZHdJRWJjVE5tRDl3Q1JXTHhUN2F5b3VvbXp5NFlVU2JjY1BtNWpRSDZObUsxV0RrZWRmSGExamNuTTZmUGg2VW8yQ1U2eERHSDZFdlNXNw?oc=5",
-"ts": 1797285394,
-"cat": "Audio"
 },
 {
 "t": "Which JBL Headphones Have The Best Battery Life?",
@@ -212,6 +198,20 @@
 "src": "The Verge",
 "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSVdocXBXQk03QlE4QlZNWDgxakJTNVN0anV0YUtJaDh1empmc09JMkg4alVCVHRHZ3dVNHd4UnBrS0dvNkNWSDRMcVVPVjFVanYzdzJValg1UTM4Q01ITjYwQXROV3BHdl9VZEhpMFFTamlSdXQxc0ZrZ1lDMDRoUkNLcS1vQmVSbGc?oc=5",
 "ts": 1797272275,
+"cat": "Audio"
+},
+{
+"t": "The 9 best noise-canceling headphones you can buy right now",
+"src": "Digital Trends",
+"url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOWW1PMEN6SG1rRXJzSEpFVnpIRjJ1OWlTbS04aHBYWkFjVU9ydUFkcnZ6V3h6Q3R6SEV6LUpiVFJzRTlVQWdURXdIM3hWdzh6TXJZZ2FOUVhESEZSRzNlcjNnMXI5Y2dUQjlZMTA5X3BEQkpBVTRueXFpTFFVbGlJVTlhWHNWQQ?oc=5",
+"ts": 1797163577,
+"cat": "Audio"
+},
+{
+"t": "Best gadgets of 2026: Beats 360 turned out to be an all-rounder",
+"src": "India Today",
+"url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPWXRMcmN4elYtYUxqY1JuVVR3SmRnWmtjOEZFaEZoWkxucHR0cWZIOF85SmpZRVNyNkNyRGRTcGx4YmNlTUlvNUpaeXBHVFBuSnFKT2FvVS1GUDJXWmNRNndLWGFIeS1TYVNXSzd4bEhuSkd2eUptNE9VNHE1SDJrNmwzaXNNR0dEN1E3SmduNnM2VUVEV3R5MXpiZGFmTEw3UWt6eEZSejRVTTc5eWpQZnQzZlZaeWJJRmVxMnA0ZUtaeVNBd3pueEtHX2hsUdIB0wFBVV95cUxNYWZCNF9Yc0dldUxyV3ZxbmRYYmc5SG5WZUFPUm12YXU0VDJNUk05dGUwVklwZHowZHQxdTFzVGpQV0VlU29fc3Njbi1icktPWDhWQUNOeTJXVmY2X0k5SFVFMndaRWlyVlBTOW55QndFaFdFNXJzZjdvMXR5OFZXR3NhS0Yzd0phYTNxbnBkS044QzJnX0oxV2Z0Vm54aUJsalJjR3NvQmVJTUhyV0dzLVRtVGZYZkF2Q1YtRkk0MThIUFhRX1dOOEpfbE5NZ0hxSTVr?oc=5",
+"ts": 1796974367,
 "cat": "Audio"
 },
 {
@@ -259,24 +259,10 @@
 "cat": "How-to"
 },
 {
-"t": "How to Run Command Prompt as Administrator in Windows 11 (6 Easy Ways)",
-"src": "Online Tech Tips",
-"url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWkI5MEJlWE5BSENHTXBqaVRkbEo0d3hVd2c0d0hUcDUzdFFlWHI2dkxxUGl0eEpWZmRheEk3RnNGSzctdjV2LUNvS3pTckttc1FHYkw2UnZ1VzVmcHowM3hwSDNNa2FhSkhhQ3E4bFNVd0FlTmdneG9nNTlWS3Zqa01DSjc1eVE?oc=5",
-"ts": 1797310291,
-"cat": "How-to"
-},
-{
 "t": "ChatGPT Skydive: What It Is, Who Gets It and How to Use It on Mac",
 "src": "Fello AI",
 "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5NX0U1WVE4TllrNGs5SmMtUjdNRThiRUZKbWY2a2hnVnFrQ0pMcVZxemlyRnRNNTg1dnltekFCS0RNNTRBRmxWUG03NVE?oc=5",
 "ts": 1797289319,
-"cat": "How-to"
-},
-{
-"t": "iOS 27 on Android? It’s no joke—here’s how to get Apple’s latest features",
-"src": "Samsung Magazine",
-"url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAyTi1uRkpFR051T09SWjNPczc1bXVKbWwzQkt5UXJ3a1VqVThRRlVHMTZDZFJJb2Q5Qzd5akFQSV9OODZpb1FXbGJkMl85R2J6Uk1GeTJ2N3NRelJUQWFReE5LdWtKaExNaXE4RGoxd3U?oc=5",
-"ts": 1797281819,
 "cat": "How-to"
 },
 {
@@ -287,17 +273,31 @@
 "cat": "How-to"
 },
 {
-"t": "Windows 11 Gets a Modern Taskbar Search Experience With WinUI 3: Here’s How to Enable It Now",
-"src": "WinCentral",
-"url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBwWHk0MG1qLWVOR2tPMG83dkgyWGdjRXZIVHpZYkNCdFdCd29rWFBIQkpGRjYtc0x4SDRlbElYNUFPSTNYNXNYbzVTdklBWEEtMG1DNTk3RldFaWctTExycU9Wbms0Y1hwNFZya28zdXlXeHJxSDJscWliTjU3Zw?oc=5",
-"ts": 1797246386,
-"cat": "How-to"
-},
-{
 "t": "How to Transfer WhatsApp Chats from Android to iPhone",
 "src": "Techeconomy",
 "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPMnNyMVNvWHZkV1hHV0dyQkt1OE16VkYwZHg5UHV2QzdRS3N1end2UlNCdEZGei14WTY0Uk5ZOW5jRTVHcTZfRDhwb3N3eVBhdkF5cHNzTE15UXQzTzZRWkViYTRfR1BNNWhXRmFtb3N5MmVLMUhpTDlhNUhaNkpOZW5B?oc=5",
 "ts": 1797234416,
+"cat": "How-to"
+},
+{
+"t": "How to WhatsApp Problem Solve: Fix Hacked Account, Login Issues, OTP Errors and Recovery Problems",
+"src": "theopenpress.in",
+"url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOYTROc0VwYkkxcWpwaHBGQlhCRF9rd2tWaU9hcmd2dk5iMzVheU9IcjlBcUxHSkRZc3FRNnVDdnNRVnRaSlo0bHhoVWxtT1k2bk02X25WRnY1S1FRVXJVOHB3eXp2VnlhU1g1WFJxcmJ2UTZ2aDNjRWdOXzJXMlJhQ3Z3MlB1ZThLTzdwY0x2SWVvc05oR0dqYQ?oc=5",
+"ts": 1797227040,
+"cat": "How-to"
+},
+{
+"t": "Windows 11 Update Assistant: How to Use It and Fix a Refusal",
+"src": "Digital Boom",
+"url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBMLWF4OV8xVEZUY1pSZ3daY2RWOF9vTmZVWjJNZjJ0YU9WNDFEV0xjc3NfZ3ZfaEw5Q2t0RWx3WndxZzYzejNPUnpid2p6OTkwdTRBbmxNSVh4TUF4eE44VVRYelZxZ0F5ZF9JOA?oc=5",
+"ts": 1797226890,
+"cat": "How-to"
+},
+{
+"t": "Windows 11 Media Creation Tool: How to Make a USB Installer",
+"src": "Digital Boom",
+"url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1zejl6ZDFLQWpMSlRyZU9hVnFodERMUzlKUUtSNXVWTGYwUC1qU3ZCbmY5WVZnM0J4SHlFRWl0VWV4Z3BvcVYyOFUxTEp6YTF2c0ZoaWpDU09IUm1QQzVvUE4tNnpCbkkzamFHZlVEaUg?oc=5",
+"ts": 1797226887,
 "cat": "How-to"
 }
 ]
