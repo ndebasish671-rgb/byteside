@@ -95,8 +95,8 @@ nav.main a.on{background:var(--card);color:var(--or)}
           <rect x="58" y="52" width="180" height="8" rx="4" fill="#ffffff" opacity=".5"/>
           <rect x="58" y="68" width="150" height="8" rx="4" fill="#ffffff" opacity=".35"/>
           <g fill="#ff7a1a"><rect x="58" y="140" width="24" height="24" rx="3"/><rect x="88" y="118" width="24" height="46" rx="3"/><rect x="118" y="100" width="24" height="64" rx="3"/><rect x="148" y="86" width="24" height="78" rx="3"/></g>
-          <rect x="196" y="96" width="106" height="68" rx="8" fill="#4fb3e8" opacity=".3"/>
-          <text x="249" y="138" fill="#fff" font-family="Outfit" font-size="26" font-weight="700" text-anchor="middle">9.2</text>
+          <g id="hscore"><rect x="196" y="96" width="106" height="68" rx="8" fill="#4fb3e8" opacity=".3"/>
+          <text x="249" y="138" fill="#fff" font-family="Outfit" font-size="26" font-weight="700" text-anchor="middle">9.2</text></g>
           <path d="M0 196h360l-22 22H22z" fill="#c9d8e6"/><rect x="150" y="196" width="60" height="6" rx="3" fill="#9fb3c8"/>
         </g>
         <g transform="translate(372 150) rotate(8)">
@@ -392,6 +392,7 @@ function renderLive(){
   $('#stxt').innerHTML=`Live from ${esc(live.source||'Google News')} · updated ${ago(up)} <button type="button" id="refresh">Refresh</button>`;
   const top=live.items.filter(x=>x.cat==='Top');const pick=(top.length?top:live.items);
   const h=pick[0];
+  const hs=document.getElementById('hscore');if(hs)hs.style.display='none';
   if(h){
     $('#htag').textContent='Top story · '+ago(h.ts);
     $('#hh1').textContent=h.t;
@@ -409,7 +410,7 @@ async function loadNews(){
     if(!r.ok)throw new Error(r.status);
     const d=await r.json();
     if(!Array.isArray(d.items)||!d.items.length)throw new Error('empty');
-    d.items=d.items.filter(x=>x&&x.t&&/^https:\/\//.test(x.url));
+    d.items=d.items.filter(x=>x&&x.t&&/^https:\/\//.test(x.url));d.items.forEach(x=>{x.src=String(x.src||'').replace(/^www\./i,'').replace(/\s*[-|–]\s*$/,'')});
     live=d;
   }catch(e){if(!live)live=null}
   loadedAt=Date.now();renderLive();renderNews();
