@@ -24,7 +24,7 @@ FEEDS = {
     "AI": "artificial intelligence OR ChatGPT OR Gemini OR Claude AI",
     "Laptops": "laptop OR MacBook OR Windows PC",
     "Phones": "smartphone OR iPhone OR Android phone",
-    "Gaming": "gaming OR PlayStation OR Xbox OR Nintendo OR GPU",
+    "Gaming": "video games OR PlayStation OR Xbox OR Nintendo OR Steam OR graphics card -casino -betting -gambling -lottery -commission",
     "Security": "cybersecurity OR data breach OR malware OR hackers",
     "Audio": "earbuds OR headphones OR speakers",
 }
