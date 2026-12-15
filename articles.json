@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-15T10:43:55+00:00",
+"updated": "2026-12-15T10:48:10+00:00",
 "items": [
 {
 "id": "2026-12-15-briefing",
@@ -112,7 +112,58 @@
 "src": "TechEBlog",
 "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9keVp3Zks1S2RCZ3hCa19XajhWbG1KSmJQUENUMDdWdEZVRHR5amtFNWpCdm10UnJLU2djNTBFUmtYVmhVSWZNTGJBTlJfSHo5Q1lMRXZKbE8waFZPQ196NFFGVkJ3UkdfRnkwVXN5ODlnTWExSDhTN0tB?oc=5"
 }
-]
+],
+"reel": {
+"hook": "Can AI actually control your computer like a human?",
+"scenes": [
+{
+"voice": "Can AI actually control your computer like a human? Artificial intelligence is evolving past simple chatbots. A new class of systems is designed to directly operate computers the way a human user would.",
+"onscreen": "AI operating computers",
+"visual": "Animated AI icon clicking desktop buttons and menus"
+},
+{
+"voice": "This means clicking buttons, navigating menus, and completing tasks on a desktop interface just like you do every day.",
+"onscreen": "Clicking and navigating",
+"visual": "Cursor moving across a screen clicking icons"
+},
+{
+"voice": "OpenAI has launched a new offering called Skydive. Reports describe it as the fastest way for AI to operate a computer.",
+"onscreen": "Meet Skydive",
+"visual": "Rocket or fast motion icon next to a computer screen"
+},
+{
+"voice": "Skydive lets users control their Mac simply by speaking or typing in real-time.",
+"onscreen": "Control with your voice",
+"visual": "Microphone icon transforming into text commands"
+},
+{
+"voice": "Instead of opening multiple applications and clicking through settings manually, you can delegate complex workflows.",
+"onscreen": "Automate complex tasks",
+"visual": "Multiple app windows organizing themselves automatically"
+},
+{
+"voice": "These capabilities point to a future where software acts as a direct digital operator for everyday users.",
+"onscreen": "Your digital operator",
+"visual": "Robot hand assisting a user at a desktop"
+}
+],
+"cta": "Follow for a new explainer every day.",
+"caption": "Discover how new computer use AI tools like Skydive are changing the way we interact with our devices.",
+"hashtags": [
+"artificialintelligence",
+"computervuse",
+"openai",
+"skydive",
+"technews",
+"futuretech",
+"automation",
+"machinelearning",
+"digitalassistant",
+"innovation"
+],
+"seconds": 50,
+"model": "gemini-flash-lite-latest"
+}
 }
 ]
 }
