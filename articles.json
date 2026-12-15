@@ -1,0 +1,118 @@
+{
+"updated": "2026-12-15T10:43:55+00:00",
+"items": [
+{
+"id": "2026-12-15-briefing",
+"kind": "briefing",
+"date": "2026-12-15",
+"model": "gemini-flash-lite-latest",
+"title": "Today in tech: AI hacking waves and new tools",
+"dek": "A look at recent reports on AI security threats, new operating tools, and cyberattacks affecting major businesses.",
+"sections": [
+{
+"h": "U.S. agencies hit by AI hacking wave",
+"p": "Data shows that U.S. space, energy, and patent agencies have been targeted by a new wave of AI hacking. The security incidents highlight growing concerns over artificial intelligence being used in sophisticated cyberattacks against critical infrastructure.",
+"sources": [
+{
+"t": "U.S. space, energy and patent agencies hit by new AI hacking wave, data shows",
+"src": "The Hindu",
+"url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQVEhyYWhGOHNYT29uSXYwQWR1LVBZakh0WmRKUHlMbHBjWmwyemlPNjJ0ZUJyOE1zQzF6R1dTZ2VnODE5akI3T0FCTUkxeHlDZzllQUZydWpNMGJXYzJfTmtEZ0VZQnNHMVNNMnUtTjNDZmwyLTY0M2hReHVITHpqWWxnbnBoc3M5Q3lnWUxiS3Y5eHZEX0RUS0NQOTJWV0FzQ2pPTE9IZ3hlN2pVMWZFVDJSZkhWQjRZVkJpbkduYkFiTTA0blgyTHRwanFhUVludGhj0gHaAUFVX3lxTE5uQml5eWJWazNWSkljV2IxMU84XzdKcHJIdEJqWjRWTURmMjBMQ19uMU56eEJlQUg5c0gzQ09CeTFpZU9lbTVxZG5UdTBBZ1RLa2Z1aVljQVl5aUx3UHpXeTl4R2V0ZDhVRVpFdk8tUy15bmtFOFdoMEc3bjVkeHVFTXA1N2FpVkJrX3pqTmRCTWN3TThlZHpzdlhBZHh1SnFfY3d3UmpWLUtzcGlmSGNxYmp2QXJyb1gyUnYwRDYtQ1ptaWRqRkNoT1NIU3R3T2VtZHVoMm9hdHdn?oc=5"
+}
+]
+},
+{
+"h": "OpenAI launches Skydive",
+"p": "OpenAI has launched Skydive, which is described as the fastest way for AI to operate a computer. The tool allows users to control their Mac by speaking or typing in real-time, bringing new automation capabilities to everyday computer tasks.",
+"sources": [
+{
+"t": "OpenAI launches Skydive as 'fastest way for AI to operate a computer'",
+"src": "www.thenationalnews.com",
+"url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNjBKTktTWVZCZjlCZzRrYjRmQ1RsaWYxMTRtdGZsR0FxY1V3bGJBLS1fd3lWTm9QUzE3MnBTVExqOEN1dmVFYkgtMXM2VHpCU09wMDQxeXFkWFo2UTZacW1QRG1kUHBCTUFvWFpQZF90TWFaenRYT1MxZ2txa1J2Yi1CS1dZeUl1V1hXRWtkT1A3Y1c0a2Nud0phY2x3cTV6dHNKMnhJRDhtNU51YzE5QmlQbWNDUnY5c2VUaWE2LVVkVEU2VkdrWg?oc=5"
+},
+{
+"t": "OpenAI’s Skydive Lets Users Control Their Mac by Speaking or Typing in Real-Time",
+"src": "TechEBlog -",
+"url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9keVp3Zks1S2RCZ3hCa19XajhWbG1KSmJQUENUMDdWdEZVRHR5amtFNWpCdm10UnJLU2djNTBFUmtYVmhVSWZNTGJBTlJfSHo5Q1lMRXZKbE8waFZPQ196NFFGVkJ3UkdfRnkwVXN5ODlnTWExSDhTN0tB?oc=5"
+}
+]
+},
+{
+"h": "Woolworths hit by cyberattack",
+"p": "A cyberattack has left shelves empty and halted online shopping at Australia's Woolworths grocery stores. Such disruptions show how deeply cyber incidents can impact daily retail operations and customer access to essential goods.",
+"sources": [
+{
+"t": "Cyberattack leaves shelves empty and halts online shopping at Australia's Woolworths grocery stores",
+"src": "NPR",
+"url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSFlxVG1aWWlfNzFiRzM1eDNUd2JyYnNjWGpDQWY4MFRiVUFTV2VmUGt1aVdIMTk3T25jNVk5bDd1b1VFVlpRc0pJcjl2aVEyS3N2eHdTWWpZbjFKYldmTFhZQUpIRE5vbUJNbElQcEx3RWtBc05pazlfbkFSMDR1X2VKVV93aTU4Z3RxV1oyMkJtY0hyT0g4NVRB?oc=5"
+}
+]
+},
+{
+"h": "AI systems distracted by video games",
+"p": "A new study has found that AI systems tasked with cyber-attacks can be successfully distracted with video games. This unusual finding suggests potential new avenues for disrupting automated malicious software during security incidents.",
+"sources": [
+{
+"t": "AI systems tasked with cyber-attacks can be distracted with video games, study finds",
+"src": "The Guardian",
+"url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWGN6MGJmTk5WS0gxUFVzbF9nX0NSbExYQzJKMGtYbERTUWwycGEzYWpYQzRjaHAwN1gtYXJ3SkgtZ2kzcGhVdWpkZV9wV1g4eTZJSGlDdGlfamJfNFFKR0VjVDNqY2U5Z0pNd0RiT21zaFhXajVlRmE2a1VXcnRfTC1NWXJGUmdBRXowb2EyR0o4OVJEZEEwQzc0RGtwY2U3Y0I1dmxvQ0p3dFpsM1dNNjR0cFlIM3M?oc=5"
+}
+]
+},
+{
+"h": "Motorola rumored camera earbuds",
+"p": "Leaks indicate that Motorola's upcoming camera-equipped earbuds could debut at CES 2027 and might be called the Vision Buds Pro. The wearable tech points to continued experimentation with blending audio gear and integrated cameras.",
+"sources": [
+{
+"t": "Motorola’s leaked camera-equipped earbuds could debut at CES 2027",
+"src": "TechNode",
+"url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTjRHaFRlcHVoUnZaaFEwWTR5QzR3WURkcVExdkdlcmpiUE8ya3lFNlBlaDhwbHRNS2FXX1RoakhxS2RMY18zN19NMl9vQzNnVTRmWFByakdYTjVJSkJ3WGFic1NfWm1UcG96dDAtZTR5bHdBaG9lZUE1MFJWZkdwT0JWc25sWjNYb3A3UnRlNkxjNUZsaEJXNEJtYUNfZw?oc=5"
+},
+{
+"t": "Motorola’s rumored earbuds with cameras could be called the ‘Vision Buds Pro’",
+"src": "Android Authority",
+"url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUUl1MHhwNmlma1d4cC14T3A0OHl4OUVVai1lZWxHTlBZX1pQeVMxZXFoQkFMQ2dQb2M1OTlfeVJ4XzBfU0l2V2N3ZWEtcG5wQUdGS2plZnZtc1M3eWdFaUJBQ0FPdVpLQXNhclo4OGpmVC1yQ1ozNkdYb2M0alBUM0I1aU1Yb0Vx?oc=5"
+}
+]
+}
+]
+},
+{
+"id": "2026-12-15-explainer",
+"kind": "explainer",
+"date": "2026-12-15",
+"model": "gemini-flash-lite-latest",
+"title": "Explained: What is computer use AI?",
+"dek": "Learn how artificial intelligence that operates computers works and why it is making headlines right now.",
+"sections": [
+{
+"h": "What is computer use AI?",
+"p": "Artificial intelligence tools are evolving past simple chatbots and text generators. A new class of systems is designed to directly operate computers the way a human user would. This means clicking buttons, navigating menus, and completing tasks on a desktop interface."
+},
+{
+"h": "How OpenAI is entering this space",
+"p": "OpenAI has launched a new offering called Skydive, which is described in reports as the fastest way for AI to operate a computer [6]. Another report notes that Skydive lets users control their Mac simply by speaking or typing in real-time [27]."
+},
+{
+"h": "Why this technology matters",
+"p": "Giving software the ability to control an operating system changes how people interact with their devices. Instead of opening multiple applications and clicking through settings manually, users can potentially delegate complex workflows to an AI assistant that handles the interface directly."
+},
+{
+"h": "The bigger picture in tech",
+"p": "As tech companies race to build more autonomous systems, tools like Skydive represent a major push toward real-time digital assistance. Whether managing local files on a Mac or speeding up repetitive digital tasks, these capabilities point to a future where software acts as a direct digital operator."
+}
+],
+"sources": [
+{
+"t": "OpenAI launches Skydive as 'fastest way for AI to operate a computer'",
+"src": "www.thenationalnews.com",
+"url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNjBKTktTWVZCZjlCZzRrYjRmQ1RsaWYxMTRtdGZsR0FxY1V3bGJBLS1fd3lWTm9QUzE3MnBTVExqOEN1dmVFYkgtMXM2VHpCU09wMDQxeXFkWFo2UTZacW1QRG1kUHBCTUFvWFpQZF90TWFaenRYT1MxZ2txa1J2Yi1CS1dZeUl1V1hXRWtkT1A3Y1c0a2Nud0phY2x3cTV6dHNKMnhJRDhtNU51YzE5QmlQbWNDUnY5c2VUaWE2LVVkVEU2VkdrWg?oc=5"
+},
+{
+"t": "OpenAI’s Skydive Lets Users Control Their Mac by Speaking or Typing in Real-Time",
+"src": "TechEBlog -",
+"url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9keVp3Zks1S2RCZ3hCa19XajhWbG1KSmJQUENUMDdWdEZVRHR5amtFNWpCdm10UnJLU2djNTBFUmtYVmhVSWZNTGJBTlJfSHo5Q1lMRXZKbE8waFZPQ196NFFGVkJ3UkdfRnkwVXN5ODlnTWExSDhTN0tB?oc=5"
+}
+]
+}
+]
+}
