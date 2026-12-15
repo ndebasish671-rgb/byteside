@@ -31,8 +31,9 @@ IST = timezone(timedelta(hours=5, minutes=30))
 API = "https://generativelanguage.googleapis.com/v1beta"
 # Tried in order; the first one this key can use is picked. Google renames
 # models over time, so any other free "flash" model is the fallback.
-PREFERRED = ["gemini-flash-latest", "gemini-3.8-flash", "gemini-3.6-flash",
-             "gemini-flash-lite-latest", "gemini-3.5-flash-lite", "gemini-2.5-flash"]
+# Flash-Lite first: fastest, and the most generous free daily quota.
+PREFERRED = ["gemini-flash-lite-latest", "gemini-3.5-flash-lite", "gemini-3.1-flash-lite",
+             "gemini-flash-latest", "gemini-3.8-flash", "gemini-2.5-flash-lite", "gemini-2.5-flash"]
 
 RULES = """You write for Byteside, a tech news site for everyday readers in India and worldwide.
 Rules you must follow:
@@ -48,14 +49,14 @@ def log(msg):
     print(msg, file=sys.stderr)
 
 
-def call(path, key, body=None):
+def call(path, key, body=None, timeout=150):
     req = urllib.request.Request(
         f"{API}/{path}",
         data=json.dumps(body).encode() if body is not None else None,
         headers={"x-goog-api-key": key, "Content-Type": "application/json"},
         method="POST" if body is not None else "GET",
     )
-    with urllib.request.urlopen(req, timeout=120) as r:
+    with urllib.request.urlopen(req, timeout=timeout) as r:
         return json.loads(r.read())
 
 
@@ -68,35 +69,53 @@ def pick_models(key):
     ok = [m["name"].split("/", 1)[1] for m in listed
           if "generateContent" in m.get("supportedGenerationMethods", [])]
     order = [m for m in PREFERRED if m in ok]
-    order += [m for m in ok if "flash" in m and m not in order and not re.search(r"tts|image|live|audio|embed", m)]
-    return order or PREFERRED
+    order += [m for m in ok if "flash" in m and m not in order and not re.search(r"tts|image|live|audio|embed|preview|exp", m)]
+    return (order or PREFERRED)[:5]
 
 
 def generate(key, models, prompt):
-    body = {
+    base = {
         "systemInstruction": {"parts": [{"text": RULES}]},
         "contents": [{"role": "user", "parts": [{"text": prompt}]}],
-        "generationConfig": {"responseMimeType": "application/json", "temperature": 0.5},
+        "generationConfig": {"responseMimeType": "application/json", "temperature": 0.5,
+                             "maxOutputTokens": 4096},
     }
     last = None
     for model in models:
-        for attempt in range(3):
+        # ask for little or no "thinking" so the reply comes back fast; some models
+        # don't accept the setting, so fall back to sending none
+        variants = [{"thinkingLevel": "low"}, {"thinkingBudget": 0}, None]
+        busy = 0
+        while variants:
+            think = variants[0]
+            body = json.loads(json.dumps(base))
+            if think:
+                body["generationConfig"]["thinkingConfig"] = think
+            t0 = time.time()
             try:
                 res = call(f"models/{model}:generateContent", key, body)
-                parts = res["candidates"][0]["content"]["parts"]
+                cand = res["candidates"][0]
+                parts = cand.get("content", {}).get("parts", [])
                 text = "".join(p.get("text", "") for p in parts if not p.get("thought"))
                 text = re.sub(r"^```(?:json)?|```$", "", text.strip()).strip()
+                log(f"{model} answered in {time.time() - t0:.0f}s ({cand.get('finishReason')})")
                 return json.loads(text), model
             except urllib.error.HTTPError as e:
-                last = f"{model}: HTTP {e.code}"
-                if e.code in (429, 500, 503):
-                    time.sleep(20 * (attempt + 1))
+                detail = e.read().decode("utf-8", "replace")[:200].replace("\n", " ")
+                last = f"{model}: HTTP {e.code} {detail}"
+                log(f"warn: {last}")
+                if e.code == 400 and think:
+                    variants.pop(0)          # setting not supported: try the next one
                     continue
-                break  # 400/403/404: try the next model
-            except Exception as e:
-                last = f"{model}: {e}"
-                time.sleep(5)
-        log(f"warn: {last}")
+                if e.code in (429, 500, 503) and busy < 2:
+                    busy += 1
+                    time.sleep(25 * busy)    # busy or over the per-minute limit: wait, retry
+                    continue
+                break                        # anything else: next model
+            except Exception as e:           # timeout or bad JSON: next model, don't wait again
+                last = f"{model}: {e} after {time.time() - t0:.0f}s"
+                log(f"warn: {last}")
+                break
     raise RuntimeError(f"no model could write the article ({last})")
 
 
