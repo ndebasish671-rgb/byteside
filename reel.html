@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Today's Reel script · Byteside</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b1726);--ink:light-dark(#10223a,#e8f1f9);--mute:light-dark(#51627a,#9fb3c8);--card:light-dark(#f2f7fb,#13233a);--line:light-dark(#dbe6ef,#22364f);--sky:#4fb3e8;--or:#ff7a1a}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif}
+h1,h2{font-family:Outfit,Inter,sans-serif;line-height:1.1;margin:0}
+a{color:var(--or)}
+.top{background:#10223a;color:#fff;padding:22px 0 26px}
+.wrap{max-width:820px;margin:0 auto;padding:0 18px}
+.top a{color:#fff;font-weight:600;text-decoration:none}
+.top h1{font-size:clamp(28px,5vw,40px);margin:14px 0 8px}
+.top p{margin:0;color:#c9d8e6}
+.days{display:flex;gap:8px;overflow-x:auto;padding:16px 0 4px;scrollbar-width:none}
+.days button{flex:none;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:22px;min-height:44px;padding:0 14px;font:600 14px Inter,sans-serif;cursor:pointer}
+.days button[aria-pressed=true]{background:var(--or);border-color:var(--or);color:#fff}
+.box{background:var(--card);border-radius:14px;padding:18px 18px 20px;margin-top:18px}
+.box h2{font-size:21px;display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:10px}
+.copy{flex:none;border:0;background:var(--ink);color:var(--bg);border-radius:10px;min-height:40px;padding:0 14px;font:600 14px Inter,sans-serif;cursor:pointer}
+.copy.ok{background:#2fbf71;color:#fff}
+.hook{font:700 clamp(22px,4vw,28px)/1.2 Outfit,sans-serif;color:var(--or);margin:0}
+.meta{font-size:13px;color:var(--mute)}
+.vo p{margin:0 0 10px;font-size:17px}
+.scene{display:grid;grid-template-columns:34px minmax(0,1fr);gap:10px;padding:12px 0;border-top:1px solid var(--line)}
+.scene:first-of-type{border-top:0}
+.scene i{font:700 18px Outfit,sans-serif;font-style:normal;color:var(--sky)}
+.scene b{display:inline-block;background:var(--or);color:#fff;border-radius:6px;padding:1px 8px;font-size:14px;margin:4px 0}
+.scene small{display:block;color:var(--mute);font-size:14px}
+.cap{white-space:pre-wrap;margin:0}
+.tags{color:var(--sky);font-weight:600;word-break:break-word}
+.empty{padding:40px 0;color:var(--mute)}
+footer{padding:30px 0;font-size:13px;color:var(--mute)}
+</style>
+</head>
+<body>
+<div class="top"><div class="wrap">
+  <a href="./">← Byteside</a>
+  <h1 id="h1">Today's Reel script</h1>
+  <p id="sub">A 60-second explainer script, written every morning from Byteside's daily article.</p>
+</div></div>
+<div class="wrap">
+  <div class="days" id="days"></div>
+  <div id="out"><div class="empty">Loading…</div></div>
+  <footer>Written by AI from the day's Byteside explainer. Read it through before recording, and check the linked article if anything sounds off.</footer>
+</div>
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const day=d=>new Date(d+'T12:00:00').toLocaleDateString(undefined,{weekday:'short',day:'numeric',month:'short'});
+let list=[],cur=0,texts={};
+function show(i){
+  cur=i;const a=list[i],r=a.reel;
+  $('#days').innerHTML=list.map((x,j)=>`<button type="button" data-i="${j}" aria-pressed="${j===i}">${esc(day(x.date))}</button>`).join('');
+  $('#h1').textContent=a.title.replace(/^Explained:\s*/,'');
+  $('#sub').textContent=`${day(a.date)} · about ${r.seconds||60} seconds · ${r.scenes.length} scenes`;
+  const voice=[...r.scenes.map(s=>s.voice),r.cta].filter(Boolean);
+  texts.voice=voice.join('\n\n');
+  texts.caption=(r.caption||'')+'\n\n'+(r.hashtags||[]).map(t=>'#'+t).join(' ');
+  texts.all=`HOOK: ${r.hook}\n\n`+r.scenes.map((s,j)=>`SCENE ${j+1}\nVoice: ${s.voice}\nOn screen: ${s.onscreen}\nVisual: ${s.visual}`).join('\n\n')+`\n\nEND: ${r.cta}\n\nCAPTION:\n${texts.caption}`;
+  $('#out').innerHTML=`
+  <div class="box"><h2>Hook <button class="copy" data-c="all">Copy whole script</button></h2><p class="hook">${esc(r.hook)}</p><p class="meta">Say this in the first 2 seconds.</p></div>
+  <div class="box"><h2>Voiceover <button class="copy" data-c="voice">Copy</button></h2><div class="vo">${voice.map(v=>`<p>${esc(v)}</p>`).join('')}</div></div>
+  <div class="box"><h2>Scenes</h2>${r.scenes.map((s,j)=>`<div class="scene"><i>${j+1}</i><div>${esc(s.voice)}<br><b>${esc(s.onscreen)}</b><small>Visual: ${esc(s.visual)}</small></div></div>`).join('')}</div>
+  <div class="box"><h2>Caption and hashtags <button class="copy" data-c="caption">Copy</button></h2><p class="cap">${esc(r.caption)}</p><p class="tags">${(r.hashtags||[]).map(t=>'#'+esc(t)).join(' ')}</p></div>
+  <div class="box"><h2>Source article</h2><a href="./#story-ai-${esc(String(a.id).replace(/[^a-z0-9-]/gi,''))}">${esc(a.title)}</a></div>`;
+}
+document.addEventListener('click',async e=>{
+  const d=e.target.closest('[data-i]');if(d){show(+d.dataset.i);return}
+  const c=e.target.closest('[data-c]');if(!c)return;
+  try{await navigator.clipboard.writeText(texts[c.dataset.c]);c.textContent='Copied';c.classList.add('ok');setTimeout(()=>{c.textContent=c.dataset.c==='all'?'Copy whole script':'Copy';c.classList.remove('ok')},1600)}
+  catch(err){c.textContent='Select and copy by hand'}
+});
+fetch('articles.json?v='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():{items:[]}).then(d=>{
+  list=(d.items||[]).filter(a=>a.reel&&Array.isArray(a.reel.scenes)&&a.reel.scenes.length);
+  if(!list.length){$('#out').innerHTML='<div class="empty">No Reel script yet. One is written every morning at about 6:40 AM IST.</div>';return}
+  show(0);
+}).catch(()=>{$('#out').innerHTML='<div class="empty">Could not load the scripts. Try again in a minute.</div>'});
+}
+</script>
+</body>
+</html>

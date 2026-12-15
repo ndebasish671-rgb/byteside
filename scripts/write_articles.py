@@ -198,6 +198,55 @@ Use 4 to 6 sections."""
     }
 
 
+REEL_RULES = """You write scripts for @deba.venom, an Instagram account posting a daily animated
+computer and AI explainer Reel in English for everyday viewers.
+Rules you must follow:
+- Use ONLY facts in the article you are given. Never add numbers, names, dates or claims it does not contain.
+- 45 to 60 seconds spoken: about 120 to 150 words of voiceover in total.
+- Open with a hook in the first 2 seconds: a question or surprising angle, not "Hi guys".
+- Short spoken sentences, simple words, no jargon without explaining it.
+- On-screen text: 2 to 6 words per scene.
+- Visual ideas suit simple animation: icons, screens, arrows, diagrams. No real people's faces or logos.
+- End with a call to follow for a new explainer every day.
+- Reply with JSON only, in exactly the shape asked for."""
+
+
+def reel(key, models, art):
+    text = "\n".join(f"{x['h']}: {x['p']}" for x in art["sections"])
+    prompt = f"""Article: {art['title']}
+{art['dek']}
+
+{text}
+
+Turn this into a Reel script.
+JSON shape:
+{{"hook": "<first line spoken, under 12 words>",
+  "scenes": [{{"voice": "<what is said>", "onscreen": "<2-6 words>", "visual": "<animation idea>"}}],
+  "cta": "<closing line>",
+  "caption": "<Instagram caption, 1-3 short sentences, no hashtags>",
+  "hashtags": ["<8 to 12 relevant hashtags without the # sign>"]}}
+Use 5 to 7 scenes; the hook is spoken in scene 1."""
+    global RULES
+    saved, RULES = RULES, REEL_RULES
+    try:
+        data, model = generate(key, models, prompt)
+    finally:
+        RULES = saved
+    scenes = [{"voice": clean(x.get("voice"), 400), "onscreen": clean(x.get("onscreen"), 60), "visual": clean(x.get("visual"), 200)}
+              for x in data.get("scenes", [])[:8] if clean(x.get("voice"), 5)]
+    tags = []
+    for t in data.get("hashtags", [])[:14]:
+        t = re.sub(r"[^0-9A-Za-z_]", "", str(t))
+        if t and t.lower() not in [x.lower() for x in tags]:
+            tags.append(t)
+    if len(scenes) < 3:
+        raise RuntimeError("reel script was incomplete")
+    words = sum(len(x["voice"].split()) for x in scenes) + len(clean(data.get("cta"), 300).split())
+    return {"hook": clean(data.get("hook"), 160), "scenes": scenes, "cta": clean(data.get("cta"), 300),
+            "caption": clean(data.get("caption"), 600), "hashtags": tags,
+            "seconds": round(words / 2.5), "model": model}
+
+
 def main():
     key = os.environ.get("GEMINI_API_KEY", "").strip()
     if not key:
@@ -213,8 +262,9 @@ def main():
             pass
     done = {a["id"] for a in old.get("items", [])}
     force = "--force" in sys.argv
-    if not force and f"{day}-briefing" in done and f"{day}-explainer" in done:
-        print(f"Articles for {day} already written.")
+    today_ex = next((a for a in old.get("items", []) if a["id"] == f"{day}-explainer"), None)
+    if not force and f"{day}-briefing" in done and today_ex and today_ex.get("reel"):
+        print(f"Articles and Reel script for {day} already written.")
         return
 
     # freshest stories, Top first, with a cap per category so one topic doesn't dominate
@@ -241,6 +291,17 @@ def main():
             new.append(explainer(key, models, pool, day, recent))
         except Exception as e:
             log(f"warn: explainer failed: {e}")
+
+    # Reel script from today's explainer (new or already written earlier today)
+    ex = next((a for a in new if a["kind"] == "explainer"), None) or today_ex
+    if ex and (force or not ex.get("reel")):
+        time.sleep(15)
+        try:
+            ex["reel"] = reel(key, models, ex)
+            if ex not in new:
+                new.append(ex)
+        except Exception as e:
+            log(f"warn: reel script failed: {e}")
 
     if not new:
         print("error: no articles written today", file=sys.stderr)
