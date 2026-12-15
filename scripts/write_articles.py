@@ -243,7 +243,7 @@ Use 5 to 7 scenes; the hook is spoken in scene 1."""
         raise RuntimeError("reel script was incomplete")
     words = sum(len(x["voice"].split()) for x in scenes) + len(clean(data.get("cta"), 300).split())
     return {"hook": clean(data.get("hook"), 160), "scenes": scenes, "cta": clean(data.get("cta"), 300),
-            "caption": clean(data.get("caption"), 600), "hashtags": tags,
+            "caption": (clean(data.get("caption"), 560).rstrip() + "\n\nFull story on Byteside, link in bio."), "hashtags": tags,
             "seconds": round(words / 2.5), "model": model}
 
 
