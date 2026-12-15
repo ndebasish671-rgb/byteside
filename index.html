@@ -74,14 +74,14 @@ nav.main a.on{background:var(--card);color:var(--or)}
 <section class="hero" id="top">
   <div class="wrap hgrid">
     <div>
-      <span class="tag">Editors' Choice review</span>
-      <h1>The Aero 14 Pro is the thin laptop that finally lasts all day</h1>
-      <p>We ran it through two weeks of benchmarks, battery drains and travel. Twenty hours of video playback and a screen that holds up outdoors make it our new top ultraportable.</p>
+      <span class="tag" id="htag">Editors' Choice review</span>
+      <h1 id="hh1">The Aero 14 Pro is the thin laptop that finally lasts all day</h1>
+      <p id="hp">We ran it through two weeks of benchmarks, battery drains and travel. Twenty hours of video playback and a screen that holds up outdoors make it our new top ultraportable.</p>
       <div style="display:flex;gap:10px;flex-wrap:wrap">
-        <a class="btn" href="#story-a1">Read the review</a>
-        <a class="btn ghost" href="#reviews">All reviews</a>
+        <a class="btn" id="hbtn" href="#story-a1">Read the review</a>
+        <a class="btn ghost" id="hbtn2" href="#reviews">All reviews</a>
       </div>
-      <div class="note">Sample articles and products, written to show the layout. Swap in your own stories.</div>
+      <div class="note" id="hnote">Sample articles and products, written to show the layout. Swap in your own stories.</div>
     </div>
     <div class="hart">
       <svg viewBox="0 0 520 380" role="img" aria-label="Illustration of a laptop, phone and chip">
@@ -128,6 +128,13 @@ nav.main a.on{background:var(--card);color:var(--or)}
 .card:hover h3{color:var(--or)}
 .card p{margin:0;color:var(--mute);font-size:15px}
 .empty{color:var(--mute);padding:30px 0}
+.status{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-size:14px;color:var(--mute);margin:-8px 0 20px}
+.status i{flex:none;width:9px;height:9px;border-radius:50%;background:var(--mute)}
+.status span{flex:1}
+.status.live i{background:#2fbf71;box-shadow:0 0 0 4px rgba(47,191,113,.2)}
+.status button,.moreb{background:none;border:0;color:var(--or);font-weight:600;cursor:pointer;padding:0 6px;min-height:44px}
+.moreb{display:block;margin:24px auto 0;border:2px solid var(--or);border-radius:10px;padding:0 22px}
+.card .ext{font-size:13px;color:var(--or);font-weight:600}
 .empty button{background:none;border:0;color:var(--or);font-weight:600;cursor:pointer;padding:0;min-height:44px}
 .trend{align-self:start;position:sticky;top:var(--hh,80px)}
 .trend h2{font-size:24px;margin-bottom:12px}
@@ -143,7 +150,9 @@ nav.main a.on{background:var(--card);color:var(--or)}
   <div class="wrap lay">
     <div>
       <div class="sh"><h2 id="newsh">Latest news</h2><div class="chips" id="chips"></div></div>
+      <div class="status" id="status" aria-live="polite"><i></i><span id="stxt">Loading the latest headlines…</span></div>
       <div class="grid" id="grid"></div>
+      <button type="button" class="moreb" id="moreb" hidden>Show more stories</button>
     </div>
     <aside class="trend"><h2>Trending now</h2><ol id="trend"></ol></aside>
   </div>
@@ -246,7 +255,7 @@ footer a:hover{color:var(--or)}
       <div><h4>Topics</h4><ul id="ftop"></ul></div>
       <div><h4>About</h4><ul><li><a href="#story-about">About us</a></li><li><a href="#story-test">How we test</a></li><li><a href="#newsletter">Newsletter</a></li></ul></div>
     </div>
-    <div class="copy">© 2026 Byteside. All sample content.</div>
+    <div class="copy">© 2026 Byteside. Headlines from Google News link to each publisher. Reviews and guides are sample content.</div>
   </div>
 </footer>
 
@@ -326,16 +335,57 @@ $('#nav').innerHTML=SECS.map(([n,id])=>`<a href="#${id}" data-sec="${id}">${n}</
 $('#fsec').innerHTML=SECS.map(([n,id])=>`<li><a href="#${id}">${n}</a></li>`).join('');
 $('#ftop').innerHTML=CATS.slice(1).map(c=>`<li><a href="#news" data-cat="${c}">${c}</a></li>`).join('');
 
+// ---- live headlines: news.json is refreshed every 30 min by .github/workflows/news.yml
+let live=null,shown=12,lastKey='';
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const ICO={Top:'chip',AI:'chip',Laptops:'laptop',Phones:'phone',Gaming:'gpu',Security:'shield',Audio:'audio'};
+function ago(ts){const s=Math.max(0,Date.now()/1000-ts);if(s<90)return 'just now';const m=Math.round(s/60);if(m<60)return m+' min ago';const h=Math.round(m/60);if(h<24)return h+(h===1?' hour ago':' hours ago');const d=Math.round(h/24);return d+(d===1?' day ago':' days ago')}
+const liveCard=x=>`<a class="card" href="${esc(x.url)}" target="_blank" rel="noopener"><div class="th">${art({cat:x.cat==='Top'?'AI':x.cat,ico:ICO[x.cat]||'chip'})}</div><span class="tag">${esc(x.cat==='Top'?'Tech':x.cat)}</span><h3>${esc(x.t)}</h3><span class="meta">${esc(x.src)} · ${ago(x.ts)}</span><span class="ext">Read at ${esc(x.src||'source')} ↗</span></a>`;
+const ownCard=a=>`<a class="card" href="#story-${a.id}"><div class="th">${art(a)}</div><span class="tag">${a.k==='review'?'Review · ':a.k==='guide'?'How-to · ':''}${a.cat}</span><h3>${a.title}</h3><p>${a.dek}</p><span class="meta">${a.au} · ${a.t}</span></a>`;
 function renderNews(){
   $('#chips').innerHTML=CATS.map(c=>`<button type="button" data-cat="${c}" aria-pressed="${c===cat}">${c}</button>`).join('');
+  const k=cat+'|'+q;if(k!==lastKey){shown=12;lastKey=k}
   const ql=q.toLowerCase();
-  const pool=q?ART.filter(a=>a.k!=='page'):ART.filter(a=>a.k==='news'||a.k==='review');
-  const list=pool.filter(a=>(cat==='All'||a.cat===cat)&&(!ql||(a.title+' '+a.dek+' '+a.cat).toLowerCase().includes(ql)));
+  const own=(q||!live)?ART.filter(a=>q?a.k!=='page':(a.k==='news'||a.k==='review')).filter(a=>(cat==='All'||a.cat===cat)&&(!ql||(a.title+' '+a.dek+' '+a.cat).toLowerCase().includes(ql))):[];
+  const lv=live?live.items.filter(x=>(cat==='All'||x.cat===cat)&&(!ql||(x.t+' '+x.src+' '+x.cat).toLowerCase().includes(ql))):[];
+  const total=lv.length+own.length;
   $('#newsh').textContent=q?`Results for “${q}”`:cat==='All'?'Latest news':cat+' news';
-  $('#scount').textContent=q?`${list.length} found`:'';
-  $('#grid').innerHTML=list.length?list.map(a=>`<a class="card" href="#story-${a.id}"><div class="th">${art(a)}</div><span class="tag">${a.k==='review'?'Review · ':a.k==='guide'?'How-to · ':''}${a.cat}</span><h3>${a.title}</h3><p>${a.dek}</p><span class="meta">${a.au} · ${a.t}</span></a>`).join(''):'<div class="empty">No stories match. <button type="button" data-cat="All">Show all stories</button></div>';
+  $('#scount').textContent=q?`${total} found`:'';
+  const cards=[...lv.map(liveCard),...own.map(ownCard)];
+  $('#grid').innerHTML=cards.length?cards.slice(0,shown).join(''):'<div class="empty">No stories match. <button type="button" data-cat="All">Show all stories</button></div>';
+  $('#moreb').hidden=cards.length<=shown;
 }
-$('#trend').innerHTML=['a2','a4','a1','a5','a3'].map(id=>{const a=byId(id);return `<li><a href="#story-${id}"><span class="tag">${a.cat}</span><b>${a.title}</b></a></li>`}).join('');
+function renderLive(){
+  const st=$('#status');
+  if(!live){st.className='status';$('#stxt').textContent='Showing sample stories. Live headlines appear once the news updater has run.';return}
+  const up=Date.parse(live.updated)/1000;
+  st.className='status live';
+  $('#stxt').innerHTML=`Live from ${esc(live.source||'Google News')} · updated ${ago(up)} <button type="button" id="refresh">Refresh</button>`;
+  const top=live.items.filter(x=>x.cat==='Top');const pick=(top.length?top:live.items);
+  const h=pick[0];
+  if(h){
+    $('#htag').textContent='Top story · '+ago(h.ts);
+    $('#hh1').textContent=h.t;
+    $('#hp').textContent=`Reported by ${h.src||'the publisher'}. Headlines on Byteside update automatically through the day.`;
+    const b=$('#hbtn');b.textContent='Read at '+(h.src||'source')+' ↗';b.href=h.url;b.target='_blank';b.rel='noopener';
+    const b2=$('#hbtn2');b2.textContent='More headlines';b2.href='#news';
+    $('#hnote').textContent=`Headlines from ${live.source||'Google News'}. Each one links to the publisher's full story.`;
+  }
+  $('#trend').innerHTML=pick.slice(1,6).map(x=>`<li><a href="${esc(x.url)}" target="_blank" rel="noopener"><span class="tag">${esc(x.src)}</span><b>${esc(x.t)}</b></a></li>`).join('');
+}
+let loadedAt=0;
+async function loadNews(){
+  try{
+    const r=await fetch('news.json?v='+Date.now(),{cache:'no-store'});
+    if(!r.ok)throw new Error(r.status);
+    const d=await r.json();
+    if(!Array.isArray(d.items)||!d.items.length)throw new Error('empty');
+    d.items=d.items.filter(x=>x&&x.t&&/^https:\/\//.test(x.url));
+    live=d;
+  }catch(e){if(!live)live=null}
+  loadedAt=Date.now();renderLive();renderNews();
+}
+const sampleTrend=()=>$('#trend').innerHTML=['a2','a4','a1','a5','a3'].map(id=>{const a=byId(id);return `<li><a href="#story-${id}"><span class="tag">${a.cat}</span><b>${a.title}</b></a></li>`}).join('');sampleTrend();
 $('#rgrid').innerHTML=REV.map((r,i)=>`<div class="rc"><div class="rtop"><div><span class="meta">${r.c}</span><h3>${r.n}</h3>${r.s>=8.5?'<div class="ec">Editors\' Choice</div>':''}</div><div class="score ${i===0?'top':''}">${r.s}</div></div><div>${r.v}</div><div class="pc"><div><b>Pros</b><ul>${r.pro.map(x=>`<li>${x}</li>`).join('')}</ul></div><div><b>Cons</b><ul>${r.con.map(x=>`<li>${x}</li>`).join('')}</ul></div></div><div class="price">From ${r.p}</div><a class="btn" href="#story-${r.id}">Read the review</a></div>`).join('');
 $('#bestl').innerHTML=BEST.map(b=>`<div class="bl"><h3>${b.h}</h3>${b.l.map((x,i)=>`<a class="row" href="#story-${x[3]||b.id}"><i>${i+1}</i><div><b>${x[0]}</b> <small>${x[1]}</small><div class="bar"><span style="width:${x[2]*10}%"></span></div></div><b>${x[2]}</b></a>`).join('')}<a class="more" href="#story-${b.id}">Read the full guide →</a></div>`).join('');
 $('#steps').innerHTML=ART.filter(a=>a.k==='guide').map((h,i)=>`<a class="st" href="#story-${h.id}"><span class="tag">Guide ${i+1}</span><h3>${h.title.replace('How to ','').replace(/^./,c=>c.toUpperCase())}</h3><p>${h.dek}</p></a>`).join('');
@@ -415,6 +465,12 @@ $('#sform').addEventListener('submit',e=>{e.preventDefault();q=qi.value.trim();c
 $('#nlf').addEventListener('submit',e=>{e.preventDefault();$('#nlmsg').textContent='Thanks! Newsletter signups open soon.';e.target.reset()});
 
 renderNews();
+loadNews();
+setInterval(()=>{if(!document.hidden)loadNews()},10*60*1000);
+document.addEventListener('visibilitychange',()=>{if(!document.hidden&&Date.now()-loadedAt>5*60*1000)loadNews()});
+setInterval(()=>{if(live)renderLive()},60*1000);
+$('#moreb').addEventListener('click',()=>{shown+=12;renderNews()});
+document.addEventListener('click',e=>{if(e.target.id==='refresh'){$('#stxt').textContent='Refreshing…';loadNews()}});
 if(location.hash)setTimeout(route,50);
 }
 </script>
