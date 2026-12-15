@@ -11,6 +11,10 @@ A tech news site whose headlines update automatically from Google News, hosted f
 
 Each headline links to the publisher's full article. Until `news.json` exists, the page shows its sample stories.
 
+## Daily sections
+
+Every morning at 6:07 AM IST, `.github/workflows/pages.yml` runs `scripts/fetch_news.py --pages`. It saves fresh **reviews**, **best-picks buying guides** and **how-to guides** from Google News to `pages.json`, and the page fills those sections from it. If a section finds nothing one day, it keeps the previous day's stories. To edit what they search for, change `REVIEWS`, `BEST` and `HOWTO` in the script.
+
 ## Set it up (once)
 
 1. Upload everything in this folder to your GitHub repository, keeping the folder structure. The `.github` folder is hidden on some computers, so make sure it is included.

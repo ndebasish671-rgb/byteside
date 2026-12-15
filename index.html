@@ -175,7 +175,7 @@ nav.main a.on{background:var(--card);color:var(--or)}
 </style>
 <section class="sec rev" id="reviews">
   <div class="wrap">
-    <div class="sh"><h2>Latest reviews</h2><span class="meta">Scored out of 10 after hands-on testing</span></div>
+    <div class="sh"><h2>Latest reviews</h2><span class="meta" id="rmeta">Scored out of 10 after hands-on testing</span></div>
     <div class="rgrid" id="rgrid"></div>
   </div>
 </section>
@@ -191,12 +191,13 @@ nav.main a.on{background:var(--card);color:var(--or)}
 .bar span{display:block;height:100%;border-radius:4px;background:var(--sky)}
 .row:first-of-type .bar span{background:var(--or)}
 .row small{color:var(--mute);font-size:13px}
+.row .go{color:var(--or);font-weight:700}
 .more{display:inline-flex;align-items:center;min-height:44px;font-weight:600;color:var(--or)}
 @media(max-width:800px){.best{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="sec" id="best">
   <div class="wrap">
-    <div class="sh"><h2>Best picks for 2026</h2><span class="meta">Ranked by our overall test score</span></div>
+    <div class="sh"><h2 id="bh2">Best picks for 2026</h2><span class="meta" id="bmeta">Ranked by our overall test score</span></div>
     <div class="best" id="bestl"></div>
   </div>
 </section>
@@ -212,7 +213,7 @@ nav.main a.on{background:var(--card);color:var(--or)}
 </style>
 <section class="sec how" id="howto">
   <div class="wrap">
-    <div class="sh"><h2>How-to guides</h2><span>Quick fixes, explained step by step</span></div>
+    <div class="sh"><h2>How-to guides</h2><span id="hmeta">Quick fixes, explained step by step</span></div>
     <div class="steps" id="steps"></div>
   </div>
 </section>
@@ -465,7 +466,36 @@ $('#sform').addEventListener('submit',e=>{e.preventDefault();q=qi.value.trim();c
 $('#nlf').addEventListener('submit',e=>{e.preventDefault();$('#nlmsg').textContent='Thanks! Newsletter signups open soon.';e.target.reset()});
 
 renderNews();
+// ---- daily sections: pages.json is refreshed every morning by .github/workflows/pages.yml
+const ext=u=>`href="${esc(u)}" target="_blank" rel="noopener"`;
+function roundRobin(list){const g={};list.forEach(x=>(g[x.cat]=g[x.cat]||[]).push(x));const ks=Object.keys(g),out=[];for(let i=0;out.length<list.length;i++)ks.forEach(k=>{if(g[k][i])out.push(g[k][i])});return out}
+function renderPages(d){
+  const day=new Date(Date.parse(d.updated)).toLocaleDateString(undefined,{day:'numeric',month:'short'});
+  const okUrl=x=>x&&x.t&&/^https:\/\//.test(x.url);
+  const rv=roundRobin((d.reviews||[]).filter(okUrl)).slice(0,9);
+  if(rv.length){
+    $('#rmeta').textContent=`Fresh reviews from around the web · updated ${day}`;
+    $('#rgrid').innerHTML=rv.map(x=>`<div class="rc"><div><span class="meta">${esc(x.cat)} review</span><h3>${esc(x.t)}</h3></div><div class="meta">${esc(x.src)} · ${ago(x.ts)}</div><a class="btn" ${ext(x.url)}>Read at ${esc(x.src||'source')} ↗</a></div>`).join('');
+  }
+  const bs=(d.best||[]).filter(okUrl);
+  if(bs.length){
+    const g={};bs.forEach(x=>(g[x.cat]=g[x.cat]||[]).push(x));
+    $('#bh2').textContent='Best picks for '+new Date().getFullYear();
+    $('#bmeta').textContent=`Top buying guides from tech publishers · updated ${day}`;
+    $('#bestl').innerHTML=Object.entries(g).map(([c,l])=>`<div class="bl"><h3>Best ${esc(c.toLowerCase())}</h3>${l.map((x,i)=>`<a class="row" ${ext(x.url)}><i>${i+1}</i><div><b>${esc(x.t)}</b><br><small>${esc(x.src)} · ${ago(x.ts)}</small></div><span class="go">↗</span></a>`).join('')}</div>`).join('');
+  }
+  const hw=(d.howto||[]).filter(okUrl).slice(0,8);
+  if(hw.length){
+    $('#hmeta').textContent=`New tips every day · updated ${day}`;
+    $('#steps').innerHTML=hw.map(x=>`<a class="st" ${ext(x.url)}><span class="tag">${esc(x.src)}</span><h3>${esc(x.t)}</h3><p>${ago(x.ts)} · read the guide ↗</p></a>`).join('');
+  }
+}
+async function loadPages(){
+  try{const r=await fetch('pages.json?v='+Date.now(),{cache:'no-store'});if(!r.ok)return;renderPages(await r.json())}catch(e){}
+}
+
 loadNews();
+loadPages();
 setInterval(()=>{if(!document.hidden)loadNews()},10*60*1000);
 document.addEventListener('visibilitychange',()=>{if(!document.hidden&&Date.now()-loadedAt>5*60*1000)loadNews()});
 setInterval(()=>{if(live)renderLive()},60*1000);

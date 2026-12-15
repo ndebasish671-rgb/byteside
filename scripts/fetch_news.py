@@ -1,6 +1,8 @@
-"""Fetch the latest tech headlines from Google News RSS and save them to news.json.
+"""Fetch tech headlines from Google News RSS for the Byteside site.
 
-Runs on a schedule in GitHub Actions (see .github/workflows/news.yml).
+  python scripts/fetch_news.py          -> news.json (every 30 min, .github/workflows/news.yml)
+  python scripts/fetch_news.py --pages  -> pages.json: reviews, best picks and how-to guides
+                                           (daily, .github/workflows/pages.yml)
 Uses only the Python standard library, so nothing needs installing.
 Only headlines, source names, times and links are saved: every story links
 out to the publisher's own page.
@@ -30,14 +32,35 @@ FEEDS = {
 }
 PER_FEED = 15          # stories kept per category
 MAX_AGE_HOURS = 72     # drop anything older than this
-OUT = Path(__file__).resolve().parent.parent / "news.json"
+ROOT = Path(__file__).resolve().parent.parent
+OUT = ROOT / "news.json"
+PAGES_OUT = ROOT / "pages.json"
+
+# Daily sections: (category, search words, days to look back, word the title must contain)
+REVIEWS = [
+    ("Laptops", "laptop review", 10, "review"),
+    ("Phones", "smartphone review OR phone review", 10, "review"),
+    ("Audio", "earbuds review OR headphones review OR speaker review", 14, "review"),
+    ("Gaming", "monitor review OR graphics card review OR gaming review", 10, "review"),
+    ("Wearables", "smartwatch review OR fitness tracker review", 14, "review"),
+    ("Tablets", "tablet review OR iPad review", 14, "review"),
+]
+BEST = [
+    ("Laptops", "best laptops", 30, "best"),
+    ("Phones", "best phones OR best smartphones", 30, "best"),
+    ("Audio", "best earbuds OR best headphones", 30, "best"),
+    ("Gaming", "best gaming monitors OR best graphics cards OR best games", 30, "best"),
+]
+HOWTO = [
+    ("How-to", "how to iPhone OR Android OR Windows OR Mac OR WhatsApp OR Gmail OR ChatGPT", 7, "how to"),
+]
 
 
-def feed_url(cat, q):
+def feed_url(cat, q, days=2):
     params = urllib.parse.urlencode({"hl": HL, "gl": GL, "ceid": CEID})
     if q.startswith("http"):
         return f"{q}?{params}"
-    query = urllib.parse.quote_plus(f"({q}) when:2d")
+    query = urllib.parse.quote_plus(f"({q}) when:{days}d")
     return f"https://news.google.com/rss/search?q={query}&{params}"
 
 
@@ -110,5 +133,54 @@ def main():
     print(f"saved {len(items)} stories to {OUT.name}")
 
 
+def section(specs, per_cat, seen):
+    out = []
+    for cat, q, days, must in specs:
+        try:
+            got = parse(get(feed_url(cat, q, days)), cat)
+        except Exception as e:
+            print(f"warn: {cat} ({q}) failed: {e}", file=sys.stderr)
+            continue
+        got = [x for x in got if must in x["t"].lower()]
+        got.sort(key=lambda x: -x["ts"])
+        kept = 0
+        for x in got:
+            k = key(x["t"])
+            if k in seen:
+                continue
+            seen.add(k)
+            out.append(x)
+            kept += 1
+            if kept >= per_cat:
+                break
+        time.sleep(1)
+    return out
+
+
+def pages():
+    seen = set()
+    data = {
+        "updated": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+        "source": "Google News",
+        "reviews": section(REVIEWS, 3, seen),
+        "best": section(BEST, 4, seen),
+        "howto": section(HOWTO, 8, seen),
+    }
+    counts = {k: len(data[k]) for k in ("reviews", "best", "howto")}
+    if not any(counts.values()):
+        print("error: nothing fetched; pages.json left unchanged", file=sys.stderr)
+        sys.exit(1)
+    if PAGES_OUT.exists():  # a section that came back empty keeps yesterday's stories
+        try:
+            old = json.loads(PAGES_OUT.read_text(encoding="utf-8"))
+            for k, n in counts.items():
+                if not n and old.get(k):
+                    data[k] = old[k]
+        except Exception:
+            pass
+    PAGES_OUT.write_text(json.dumps(data, ensure_ascii=False, indent=0), encoding="utf-8")
+    print(f"saved pages.json: {counts}")
+
+
 if __name__ == "__main__":
-    main()
+    pages() if "--pages" in sys.argv else main()
