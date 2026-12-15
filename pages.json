@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-15T10:44:48+00:00",
+"updated": "2026-12-15T11:50:53+00:00",
 "source": "Google News",
 "reviews": [
 {
@@ -87,6 +87,13 @@
 "cat": "Gaming"
 },
 {
+"t": "Xiaomi Smart Band 11 Review: A Lightweight Fitness Band for Everyday Activity",
+"src": "Root-Nation.com",
+"url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQS0JLRU5iNlpxQ0FJUFpvUU1HVFJSSjR6RWZ6ZVJ0UHRYUDZSeVRMOHBYR3FSRzgzSnlXSXgtX2pzeEZCakNYcmpzNmpuTkVHSnE5clVCN1VwX0NMR0NrMURLRDhpTi1JNmRaa25fQzNScGh3SVlnTWtoQTdYZG50SDNwbXRVaTZsdXc?oc=5",
+"ts": 1797331557,
+"cat": "Wearables"
+},
+{
 "t": "Fastrack FT_38086 (Fastrack Smart) review: A promising screen let down by clunky software and a rocky start",
 "src": "HT Tech",
 "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZGNtZHQ0aXV4WEtXRl9NQXZfeTROLXFQemdYUTRfbnh0dkFIb1BJaURScGppWFh4SjVhaVNtTnpaR0R6WGgwenZZaFVGNUVXVjl4b3BRbW5aclVRU0JENTBkM3NSYnhldUdsSzZrbmVSOTl1MFotMWpXdmw0YmF4bEk3YVdPb0RYMW5XYUpZM2FJc1Y2UWlPcGktSHphZ2JhUlJDTzhQMGdyOFRWUzZHVzlaTQ?oc=5",
@@ -101,11 +108,11 @@
 "cat": "Wearables"
 },
 {
-"t": "Xiaomi Smart Band 10 Pro Review",
-"src": "techbuzzireland.com",
-"url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNR0ZVdS1kWTdHaGlRWVU5OWtfSHIyUWlNX2tGRUM2TTEyOUlJSUMwbHFqMDlHN3R6VHctXzlsWW1CSnoxcWE4Z2lvaG5fVlBRcXl0b3Q2U1J3SElUQ0dWb2I3ZC1LMG1EYmpxVll2dTRVQjN0bVZuOW1xMkszVmdtNldGeElEZw?oc=5",
-"ts": 1797183085,
-"cat": "Wearables"
+"t": "Review Consolidates Key Findings From Landmark DREAM Study",
+"src": "Review of Optometry",
+"url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQOUNmby02ZGlrRDY2SVZSWW1GZHVfN2MxaXkwajRjenl5c28zbG5IMVQydk51X0s4eDdCVmkxLXhEbzRrZWJzdUxsb0FLQlhLUlZsTXc3dnVuM3RTU0c0b3l1SWtBWWNLWXlNUUVRLVl5NkFhMzhhZGx3ZjE2akY1cGFjVmZxSTV1UjlURmxQOTNvSlBCTnlkSy1GTkRqREkzQ1d1LUdMaHg?oc=5",
+"ts": 1797332424,
+"cat": "Tablets"
 },
 {
 "t": "Samsung Galaxy Tab S12 Ultra And Galaxy Tab S12+ Review: How Do The New Tablets Perform?",
@@ -120,16 +127,23 @@
 "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbEFoMG5pVGpidGlqWGFMUmR3TldpOTRITDdOWWJWRDgzVlRod2xaMTZ1YzFoeGtTMERKNHFXeWRMZU15V3JYYkt0RXp6NUJBb1hJeUstVGpPZmpzOGNOSjNzNWp1YlRYVFM2djl1d0Q2YXB3R0hFNTZQQnBEZTVtUjNXMkt2THdrMjNLVWpXbmhROWpQOXpuaWJwdVNLZElpcDZ6cmpEMzhOZXJfeFhRbWN3cFhYNjA?oc=5",
 "ts": 1797327996,
 "cat": "Tablets"
-},
-{
-"t": "'Avengers: Doomsday' Early Reviews: 'The Worst Movie In The MCU'",
-"src": "Forbes",
-"url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbGhYRjVKVXA0N3cyWVlDeFF0VjdHRjB2Y1pjRWxXUjhPSFRPa2tRWlVLVG94enFFekZpU0g4SGh2cDIxLVJsZVpZdlo1UjB3S1RQUW1yMjFncHU3UFZ3RndSTTF5Sm9xbGRoNkExazRiSzJxTW5nR1lHd3hSQWptanhuYnBuaXBuTVVTZHhYOXk0MTAxMFdNcERGc2pBSTBiWjRiYUN4U1BSSEFnYUpSVQ?oc=5",
-"ts": 1797317471,
-"cat": "Tablets"
 }
 ],
 "best": [
+{
+"t": "Best Laptops Under Rs 80,000: Top Options From ASUS, Lenovo, HP, Acer And Apple",
+"src": "News18",
+"url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1hS2dVSEpwVUFfUk1XNndJcnJTekI3Z3NBM253Q2dEZDF5RFpOMXM0QWpkUEN3dVlOMkxheE5PeW9ESjNxdzYzRHJEenVXZFpkc2d3UXItS09jSkhURWxmSUdjZ2R2bk5lT0xNM3c3QdIBb0FVX3lxTE1hS2dVSEpwVUFfUk1XNndJcnJTekI3Z3NBM253Q2dEZDF5RFpOMXM0QWpkUEN3dVlOMkxheE5PeW9ESjNxdzYzRHJEenVXZFpkc2d3UXItS09jSkhURWxmSUdjZ2R2bk5lT0xNM3c3QQ?oc=5",
+"ts": 1797335029,
+"cat": "Laptops"
+},
+{
+"t": "Best Laptops Under Rs 80,000: Top Options From ASUS, Lenovo, HP, Acer And Apple | Tech News",
+"src": "News18",
+"url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE92V0E3M1NHOVEyNzVrbjFMR0F3MFVrdFVvdXJYMG1iOFNYNkZQNnNSb0UtdFY3YTFnZ19yYzJJejREYk1yY2dtU0ctblZmTENyLUd4ZlhUcU55Z0twZWJtXzVXTGZ3UFBlaEE?oc=5",
+"ts": 1797335029,
+"cat": "Laptops"
+},
 {
 "t": "Best Tablet With Keyboard in India (2026): 7 Picks",
 "src": "Geekman",
@@ -142,20 +156,6 @@
 "src": "Gizmo Times",
 "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPUjdYOWh4MUVNS2ZWYlRod2ZucHViSmlIanVMb1h3OWxZd1BBMUdYaGw3alNYLTJ6Vy1GNTVhREJFLVNycnZPTVNtd1N4RHlaQ1NZUTVxckU5OG94allhdy1BZVltMVRqal95QzM4WUx5QWpWZnVHbkJMT3RyME1FTkJMTFhXOE9yd1U5SjBuNGRISFlwZkE?oc=5",
 "ts": 1797223523,
-"cat": "Laptops"
-},
-{
-"t": "The 40 best gadgets of 2026: TVs, smart glasses, laptops, AI wearables, and one duck robot",
-"src": "Mashable",
-"url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE03U25yYzAyeDRqTmZMRFZQOFJaaXlVQ2trSkxxa2RPMlBsS2lOWkFENnNIdFRUaTVKa0V1NDhHdk9OSHhHcV93VlR4TjBCYk15cmZscDhn?oc=5",
-"ts": 1797101196,
-"cat": "Laptops"
-},
-{
-"t": "8 Best Power Banks in India for Phones, Watches and Laptops",
-"src": "Gizmo Times",
-"url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE80d196QTBWZDNBbTQ4S0VRVDRFVDlKNXA3VklmWGl0c0JWRGxHdEtnRndycHUyZVUzNm4xZ0FSaXNCQW5DM1k2bEk2anB4SVlvY0tkbmdBSVd3ZVFGX3VpWVBua0M4SkRkUnFqQmVlY2ZDZ1Z2aUFiemJB?oc=5",
-"ts": 1797084772,
 "cat": "Laptops"
 },
 {
@@ -245,6 +245,13 @@
 ],
 "howto": [
 {
+"t": "How to Make Custom iPhone Widgets With Claude: Setup, Limits, and Costs",
+"src": "TechRepublic",
+"url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOaTlGajd2d2Zub0ZhNW0yTmdHTXRZTUhCcF94c2RSdGVsZUVJMTR3ODRLWFV3azV5Q2l4WENhNWFwSktoY25wcElPN2VkUmtNX0JzSUlOUC1KcGlKellYR3RIbjVCTE5ZS3h2Q252cS1VbkY0dHVVUWwxMFQ3Z2tXNVBsRVg?oc=5",
+"ts": 1797333079,
+"cat": "How-to"
+},
+{
 "t": "How to Use Kindle Author Notes on iPhone: Step-by-Step Guide",
 "src": "Gadget Hacks",
 "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcGgtbGFxZlhYMzRiNDVVNEFDQlNMLVhxX0Qya0RMajRRRHpfQkh6TG1wU2FJZUozX2N5QWhuRThUOFQ2LWluNTQzN0VVSnl1QjZEWVh5MkZMNE1kU3I0b2cyWVA4aWJJWjlFemNCcjFJLWhLNVJfU3ZWUlVBSEhGQ0hDZDlyMURvVkZRLXNaTFRuY183SnUwMS1WZnNZQQ?oc=5",
@@ -280,24 +287,17 @@
 "cat": "How-to"
 },
 {
+"t": "How to use OpenAI Skydive on Mac and what it costs",
+"src": "Kingy AI",
+"url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5iYkdmdnpHUkVYWm9KZS1QOENCY3VfMUlYZVZ1d0hZcERuMnFBS01MdDBnbGFIVEZlS3V1UUFBNnBGV0VmMEJJM0VrQUNsZw?oc=5",
+"ts": 1797302397,
+"cat": "How-to"
+},
+{
 "t": "ChatGPT Skydive: What It Is, Who Gets It and How to Use It on Mac",
 "src": "Fello AI",
 "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5NX0U1WVE4TllrNGs5SmMtUjdNRThiRUZKbWY2a2hnVnFrQ0pMcVZxemlyRnRNNTg1dnltekFCS0RNNTRBRmxWUG03NVE?oc=5",
 "ts": 1797289319,
-"cat": "How-to"
-},
-{
-"t": "ChatGPT Skydive: What It Is, Who Gets It and How to Use It",
-"src": "Digital Boom",
-"url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1nSVM0SFFyWFZZb0pJbE1DbGxoV1pQRUFpQmV2OFV5QXpKQXdrbWtSNDVEYmFwWEhsdUlpNG5kV3lWaWxLOHNscjktdmd4eGREcy1kQU01MUtPdw?oc=5",
-"ts": 1797279061,
-"cat": "How-to"
-},
-{
-"t": "How to Transfer WhatsApp Chats from Android to iPhone",
-"src": "Techeconomy",
-"url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPMnNyMVNvWHZkV1hHV0dyQkt1OE16VkYwZHg5UHV2QzdRS3N1end2UlNCdEZGei14WTY0Uk5ZOW5jRTVHcTZfRDhwb3N3eVBhdkF5cHNzTE15UXQzTzZRWkViYTRfR1BNNWhXRmFtb3N5MmVLMUhpTDlhNUhaNkpOZW5B?oc=5",
-"ts": 1797234416,
 "cat": "How-to"
 }
 ]
