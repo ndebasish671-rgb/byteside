@@ -78,6 +78,7 @@ def parse(xml_bytes, cat):
         link = (it.findtext("link") or "").strip()
         src_el = it.find("source")
         src = (src_el.text or "").strip() if src_el is not None else ""
+        src = re.sub(r"\s*[-|–]\s*$", "", src)
         if src and title.endswith(" - " + src):
             title = title[: -len(src) - 3].strip()
         try:

@@ -40,7 +40,7 @@ Rules you must follow:
 - Use ONLY what the numbered headlines say, plus widely known background that will not have changed (how a technology works, what a company makes).
 - Never invent facts, numbers, prices, dates, quotes, specs or names that are not in the headlines.
 - When a headline is a claim, rumour or report, say so ("reportedly", "according to"); do not state it as settled fact.
-- Cite the headlines you use by their numbers in "refs".
+- Cite the headlines you use by their numbers in "refs" only; never put numbers like [3] in the text.
 - Plain, friendly English. Short sentences. No hype, no emojis, no clickbait, no markdown.
 - Reply with JSON only, in exactly the shape asked for."""
 
@@ -122,6 +122,7 @@ def generate(key, models, prompt):
 def clean(s, n):
     s = re.sub(r"\s+", " ", str(s or "")).strip()
     s = re.sub(r"[*#_`]+", "", s)
+    s = re.sub(r"\s*\[\d+(?:\s*[,-]\s*\d+)*\]", "", s)  # citation numbers belong in refs, not the text
     return s[:n]
 
 
