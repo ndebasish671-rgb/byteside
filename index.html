@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Byteside tech news</title>
+<meta name="description" content="Byteside: independent tech news, lab-tested reviews and plain-English guides.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--sky:#4fb3e8;--bg:light-dark(#ffffff,#0b1726);--ink:light-dark(#10223a,#e8f1f9);--mute:light-dark(#51627a,#9fb3c8);--card:light-dark(#f2f7fb,#13233a);--line:light-dark(#dbe6ef,#22364f);--or:#ff7a1a;--band:light-dark(#4fb3e8,#0f2c48);--bandink:light-dark(#10223a,#e8f1f9)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+body.lock{overflow:hidden}
+h1,h2,h3,.logo{font-family:Outfit,Inter,sans-serif;line-height:1.08;margin:0}
+a{color:inherit;text-decoration:none}button,input{font:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+.tag{display:inline-block;font-size:13px;font-weight:600;color:var(--or)}
+.meta{font-size:13px;color:var(--mute)}
+:focus-visible{outline:3px solid var(--or);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
+.top{display:flex;align-items:center;gap:16px;min-height:64px}
+.logo{font-size:28px;font-weight:700;display:flex;align-items:center;gap:8px;min-height:44px}
+.logo b{width:30px;height:30px;border-radius:8px;background:var(--or);display:grid;place-items:center;color:#fff;font-size:18px}
+nav.main{display:flex;gap:4px;flex:1;overflow-x:auto;scrollbar-width:none}
+nav.main::-webkit-scrollbar{display:none}
+nav.main a{font-weight:600;padding:0 12px;border-radius:8px;white-space:nowrap;min-height:44px;display:flex;align-items:center}
+nav.main a:hover{background:var(--card)}
+nav.main a.on{background:var(--card);color:var(--or)}
+.sbtn{flex:none;width:44px;height:44px;border-radius:50%;border:0;background:var(--card);color:var(--ink);display:grid;place-items:center;cursor:pointer}
+.sbtn[aria-expanded=true]{background:var(--or);color:#fff}
+.sbar{border-top:1px solid var(--line);padding:10px 0}
+.sbar .wrap{display:flex;gap:10px;align-items:center}
+.sbar input{flex:1;min-height:44px;border:2px solid var(--line);border-radius:22px;padding:0 16px;font-size:16px;background:var(--bg);color:var(--ink)}
+.sbar input:focus{border-color:var(--or);outline:none}
+#scount{font-size:13px;color:var(--mute);white-space:nowrap}
+@media(max-width:820px){.top{flex-wrap:wrap;gap:4px;padding-top:6px}.logo{flex:1}nav.main{order:3;flex-basis:100%;margin:0 -8px}}
+</style>
+<header id="hdr">
+  <div class="wrap top">
+    <a class="logo" href="#top" aria-label="Byteside home"><b>B</b>Byteside</a>
+    <nav class="main" id="nav" aria-label="Sections"></nav>
+    <button class="sbtn" id="sbtn" aria-label="Search" aria-expanded="false" aria-controls="sbar"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg></button>
+  </div>
+  <div class="sbar" id="sbar" hidden>
+    <form class="wrap" id="sform" role="search">
+      <input id="q" type="search" placeholder="Search stories, reviews and guides" aria-label="Search">
+      <span id="scount"></span>
+      <button class="btn">Go</button>
+    </form>
+  </div>
+</header>
+
+<style>
+.hero{background:var(--band);color:var(--bandink)}
+.hgrid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:40px;align-items:center;padding:44px 20px 48px}
+.hero h1{font-size:clamp(32px,4.6vw,52px);font-weight:700;margin:10px 0 14px}
+.hero p{font-size:17px;max-width:560px;margin:0 0 22px}
+.hero .tag{background:var(--or);color:#fff;padding:4px 10px;border-radius:6px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 20px;border-radius:10px;border:0;background:var(--or);color:#fff;font-weight:600;cursor:pointer}
+.btn.ghost{background:transparent;color:var(--bandink);border:2px solid currentColor}
+.hero svg{width:100%;height:auto;display:block}
+.note{font-size:13px;opacity:.85;margin-top:18px}
+@media(max-width:820px){.hgrid{grid-template-columns:minmax(0,1fr);padding-top:28px;gap:20px}.hart{order:-1}}
+</style>
+<section class="hero" id="top">
+  <div class="wrap hgrid">
+    <div>
+      <span class="tag">Editors' Choice review</span>
+      <h1>The Aero 14 Pro is the thin laptop that finally lasts all day</h1>
+      <p>We ran it through two weeks of benchmarks, battery drains and travel. Twenty hours of video playback and a screen that holds up outdoors make it our new top ultraportable.</p>
+      <div style="display:flex;gap:10px;flex-wrap:wrap">
+        <a class="btn" href="#story-a1">Read the review</a>
+        <a class="btn ghost" href="#reviews">All reviews</a>
+      </div>
+      <div class="note">Sample articles and products, written to show the layout. Swap in your own stories.</div>
+    </div>
+    <div class="hart">
+      <svg viewBox="0 0 520 380" role="img" aria-label="Illustration of a laptop, phone and chip">
+        <circle cx="270" cy="190" r="170" fill="#ffffff" opacity=".18"/>
+        <circle cx="270" cy="190" r="110" fill="#ffffff" opacity=".18"/>
+        <g transform="translate(70 90)">
+          <rect x="30" y="0" width="300" height="190" rx="14" fill="#10223a"/>
+          <rect x="42" y="12" width="276" height="166" rx="6" fill="#0b1726"/>
+          <rect x="58" y="30" width="120" height="12" rx="6" fill="#4fb3e8"/>
+          <rect x="58" y="52" width="180" height="8" rx="4" fill="#ffffff" opacity=".5"/>
+          <rect x="58" y="68" width="150" height="8" rx="4" fill="#ffffff" opacity=".35"/>
+          <g fill="#ff7a1a"><rect x="58" y="140" width="24" height="24" rx="3"/><rect x="88" y="118" width="24" height="46" rx="3"/><rect x="118" y="100" width="24" height="64" rx="3"/><rect x="148" y="86" width="24" height="78" rx="3"/></g>
+          <rect x="196" y="96" width="106" height="68" rx="8" fill="#4fb3e8" opacity=".3"/>
+          <text x="249" y="138" fill="#fff" font-family="Outfit" font-size="26" font-weight="700" text-anchor="middle">9.2</text>
+          <path d="M0 196h360l-22 22H22z" fill="#c9d8e6"/><rect x="150" y="196" width="60" height="6" rx="3" fill="#9fb3c8"/>
+        </g>
+        <g transform="translate(372 150) rotate(8)">
+          <rect width="96" height="180" rx="16" fill="#10223a"/><rect x="7" y="10" width="82" height="160" rx="10" fill="#ff7a1a"/>
+          <circle cx="48" cy="70" r="22" fill="#fff" opacity=".9"/><rect x="20" y="110" width="56" height="8" rx="4" fill="#fff" opacity=".7"/><rect x="28" y="126" width="40" height="8" rx="4" fill="#fff" opacity=".5"/>
+        </g>
+        <g transform="translate(36 40)">
+          <rect width="78" height="78" rx="12" fill="#10223a"/><rect x="16" y="16" width="46" height="46" rx="6" fill="#4fb3e8"/>
+          <text x="39" y="45" fill="#10223a" font-family="Outfit" font-size="14" font-weight="700" text-anchor="middle">AI</text>
+          <g stroke="#10223a" stroke-width="4"><path d="M20 0v-10M39 0v-10M58 0v-10M20 78v10M39 78v10M58 78v10M0 20h-10M0 39h-10M0 58h-10M78 20h10M78 39h10M78 58h10"/></g>
+        </g>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<style>
+.sec{padding:44px 0}
+.sh{display:flex;align-items:end;justify-content:space-between;gap:16px;margin-bottom:22px;flex-wrap:wrap}
+.sh h2{font-size:clamp(26px,3vw,34px);font-weight:700}
+.lay{display:grid;grid-template-columns:minmax(0,2.2fr) minmax(0,1fr);gap:40px}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chips button{border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:22px;padding:0 16px;min-height:44px;font-weight:600;cursor:pointer}
+.chips button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:24px}
+.card{display:flex;flex-direction:column;gap:8px}
+.card .th{border-radius:12px;overflow:hidden;aspect-ratio:16/10}
+.card .th svg{width:100%;height:100%;display:block}
+.card h3{font-size:20px;font-weight:600}
+.card:hover h3{color:var(--or)}
+.card p{margin:0;color:var(--mute);font-size:15px}
+.empty{color:var(--mute);padding:30px 0}
+.empty button{background:none;border:0;color:var(--or);font-weight:600;cursor:pointer;padding:0;min-height:44px}
+.trend{align-self:start;position:sticky;top:var(--hh,80px)}
+.trend h2{font-size:24px;margin-bottom:12px}
+.trend ol{list-style:none;margin:0;padding:0;counter-reset:t}
+.trend li{counter-increment:t;display:grid;grid-template-columns:40px minmax(0,1fr);gap:8px;border-bottom:1px solid var(--line)}
+.trend li::before{content:counter(t);font:700 30px/1 Outfit,sans-serif;color:var(--sky);padding-top:14px}
+.trend a{display:block;padding:14px 0}
+.trend a:hover b{color:var(--or)}
+.trend b{display:block;font-weight:600;line-height:1.3}
+@media(max-width:900px){.lay{grid-template-columns:minmax(0,1fr)}.trend{position:static}}
+</style>
+<section class="sec" id="news">
+  <div class="wrap lay">
+    <div>
+      <div class="sh"><h2 id="newsh">Latest news</h2><div class="chips" id="chips"></div></div>
+      <div class="grid" id="grid"></div>
+    </div>
+    <aside class="trend"><h2>Trending now</h2><ol id="trend"></ol></aside>
+  </div>
+</section>
+
+<style>
+.rev{background:var(--card)}
+.rgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:20px}
+.rc{background:var(--bg);border-radius:14px;padding:20px;display:flex;flex-direction:column;gap:10px}
+.rtop{display:flex;justify-content:space-between;gap:12px;align-items:start}
+.rc h3{font-size:21px}
+.score{flex:none;width:56px;height:56px;border-radius:50%;display:grid;place-items:center;font:700 20px Outfit,sans-serif;color:#fff;background:var(--sky)}
+.score.top{background:var(--or)}
+.ec{font-size:13px;font-weight:600;color:var(--or)}
+.pc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px;font-size:14px}
+.pc ul{margin:4px 0 0;padding-left:18px}
+.pc b{font-size:13px}
+.price{font-weight:600}
+.rc .btn{align-self:start;background:var(--ink);color:var(--bg);margin-top:auto}
+</style>
+<section class="sec rev" id="reviews">
+  <div class="wrap">
+    <div class="sh"><h2>Latest reviews</h2><span class="meta">Scored out of 10 after hands-on testing</span></div>
+    <div class="rgrid" id="rgrid"></div>
+  </div>
+</section>
+
+<style>
+.best{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px}
+.bl h3{font-size:22px;margin-bottom:6px}
+.row{display:grid;grid-template-columns:28px minmax(0,1fr) auto;gap:12px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}
+.row i{font:700 20px Outfit,sans-serif;font-style:normal;color:var(--sky)}
+.row:first-of-type i{color:var(--or)}
+.row:hover b{color:var(--or)}
+.bar{height:8px;border-radius:4px;background:var(--line);margin-top:6px}
+.bar span{display:block;height:100%;border-radius:4px;background:var(--sky)}
+.row:first-of-type .bar span{background:var(--or)}
+.row small{color:var(--mute);font-size:13px}
+.more{display:inline-flex;align-items:center;min-height:44px;font-weight:600;color:var(--or)}
+@media(max-width:800px){.best{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="sec" id="best">
+  <div class="wrap">
+    <div class="sh"><h2>Best picks for 2026</h2><span class="meta">Ranked by our overall test score</span></div>
+    <div class="best" id="bestl"></div>
+  </div>
+</section>
+
+<style>
+.how{background:var(--band);color:var(--bandink)}
+.steps{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:20px}
+.st{display:block;background:rgba(255,255,255,.18);border-radius:14px;padding:20px}
+.st:hover{background:rgba(255,255,255,.28)}
+.st h3{font-size:19px;margin:8px 0}
+.st p{margin:0;font-size:15px}
+.st .tag{color:inherit;opacity:.8}
+</style>
+<section class="sec how" id="howto">
+  <div class="wrap">
+    <div class="sh"><h2>How-to guides</h2><span>Quick fixes, explained step by step</span></div>
+    <div class="steps" id="steps"></div>
+  </div>
+</section>
+
+<style>
+.nl{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center}
+.nl h2{font-size:clamp(28px,3.4vw,40px)}
+.nl p{color:var(--mute)}
+.nlf{display:flex;gap:10px;flex-wrap:wrap}
+.nlf input{flex:1 1 220px;min-height:48px;border:2px solid var(--line);border-radius:10px;padding:0 14px;font-size:16px;background:var(--bg);color:var(--ink)}
+#nlmsg{margin-top:10px;font-weight:600;color:var(--or);min-height:24px}
+@media(max-width:800px){.nl{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="sec" id="newsletter">
+  <div class="wrap nl">
+    <div><h2>The tech week, in one email</h2><p>Every Friday: the five stories that mattered, our newest reviews and one deal worth your money.</p></div>
+    <div>
+      <form class="nlf" id="nlf"><input type="email" id="em" required placeholder="you@example.com" aria-label="Email address"><button class="btn">Subscribe</button></form>
+      <div id="nlmsg" aria-live="polite"></div>
+    </div>
+  </div>
+</section>
+
+<style>
+footer{background:#10223a;color:#c9d8e6;padding:44px 0 30px}
+.fg{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(3,minmax(0,1fr));gap:30px}
+footer .logo{color:#fff;margin-bottom:10px}
+footer h4{color:#fff;margin:0 0 6px;font-size:15px}
+footer ul{list-style:none;margin:0;padding:0;font-size:15px}
+footer li a{display:flex;align-items:center;min-height:36px}
+footer a:hover{color:var(--or)}
+.copy{border-top:1px solid #22364f;margin-top:30px;padding-top:18px;font-size:13px}
+@media(max-width:800px){.fg{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+</style>
+<footer>
+  <div class="wrap">
+    <div class="fg">
+      <div><a class="logo" href="#top"><b>B</b>Byteside</a><p style="margin:0;font-size:15px">Independent tech news, lab-tested reviews and plain-English guides.</p></div>
+      <div><h4>Sections</h4><ul id="fsec"></ul></div>
+      <div><h4>Topics</h4><ul id="ftop"></ul></div>
+      <div><h4>About</h4><ul><li><a href="#story-about">About us</a></li><li><a href="#story-test">How we test</a></li><li><a href="#newsletter">Newsletter</a></li></ul></div>
+    </div>
+    <div class="copy">© 2026 Byteside. All sample content.</div>
+  </div>
+</footer>
+
+<style>
+dialog{border:0;border-radius:16px;padding:0;max-width:760px;width:calc(100% - 24px);background:var(--bg);color:var(--ink);max-height:90vh;overflow:auto;overscroll-behavior:contain}
+dialog::backdrop{background:rgba(11,23,38,.7)}
+.dbar{position:sticky;top:0;z-index:2;display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 10px 8px 20px;background:var(--bg);border-bottom:1px solid var(--line)}
+.dbar span{font-weight:600;font-size:14px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.x{flex:none;width:44px;height:44px;border-radius:50%;border:0;background:var(--card);color:var(--ink);font-size:24px;line-height:1;cursor:pointer}
+.dh{aspect-ratio:21/9}.dh svg{width:100%;height:100%;display:block}
+.db{padding:24px 28px 30px}
+.db h2{font-size:clamp(26px,3.6vw,36px);margin:8px 0 10px}
+.db p,.db li{font-size:17px;max-width:66ch}
+.db ol{padding-left:22px}
+.next{display:flex;flex-direction:column;gap:2px;margin-top:22px;padding-top:16px;border-top:1px solid var(--line)}
+.next a{font-weight:600;color:var(--or);min-height:44px;display:flex;align-items:center}
+</style>
+<dialog id="dlg" aria-labelledby="dtitle"><div class="dbar"><span id="dcat"></span><button class="x" id="x" aria-label="Close article">×</button></div><div id="dc"></div></dialog>
+
+<script>
+{
+const CATS=['All','AI','Laptops','Phones','Gaming','Security','Audio'];
+// kind: news (shows in Latest news), review, guide, page
+const ART=[
+{id:'a1',k:'review',cat:'Laptops',ico:'laptop',title:'Aero 14 Pro review: the thin laptop that finally lasts all day',dek:'Twenty hours of video playback and a bright 120Hz screen earn it our Editors\' Choice.',au:'Maya Chen',t:'2h ago',body:['The Aero 14 Pro weighs 1.2kg and is 14mm thin, yet in our rundown test it played local video for 20 hours and 12 minutes, the longest of any ultraportable we tested this year.','Its 14-inch OLED panel reached 610 nits in HDR, enough to stay readable on a sunny train platform. The keyboard has 1.4mm of travel and a firm, quiet bottom.','Performance sits just behind larger 16-inch machines in multi-core work, and fans stay silent under typical office loads. The weak spot is ports: two USB-C and a headphone jack only.','Verdict: if you want one laptop for work and travel, this is the one to beat.']},
+{id:'a2',k:'news',cat:'AI',ico:'chip',title:'On-device AI assistants are getting fast enough to skip the cloud',dek:'New laptop and phone chips now run capable language models offline. Here is what that changes.',au:'Ravi Kapoor',t:'4h ago',body:['Neural processors in this year\'s chips run small language models at reading speed without an internet connection.','That means summaries, transcription and photo edits can happen privately on the device, with no wait for a server.','The trade-off is size: on-device models are smaller and still lean on the cloud for long, complex tasks.','Our advice: look for at least 16GB of memory if local AI features matter to you.']},
+{id:'a3',k:'review',cat:'Phones',ico:'phone',title:'Nova X2 review: a mid-range phone with a flagship camera',dek:'A 1-inch-type sensor lands in a phone that costs half what flagships do.',au:'Lena Ortiz',t:'5h ago',body:['The Nova X2 pairs a large main sensor with a clean, fast interface and five years of promised updates.','Low-light shots hold detail that usually needs a far pricier phone. The zoom lens is the compromise, softening past 3x.','Battery lasted 15 hours in our streaming test, comfortably a full day of heavy use.']},
+{id:'a4',k:'news',cat:'Security',ico:'shield',title:'Passkeys are now the default at most big sites. Should you switch?',dek:'They block phishing and replace passwords. Here is how they work and what to watch for.',au:'Sam Doyle',t:'7h ago',body:['A passkey is a pair of keys: one stays on your device, one sits with the website. There is no password to steal or reuse.','Because the key is tied to the real site, a lookalike phishing page cannot use it.','Keep a backup sign-in method and make sure your passkeys sync through your password manager or phone account.']},
+{id:'a5',k:'news',cat:'Gaming',ico:'gpu',title:'Budget graphics cards finally make 1440p gaming affordable',dek:'Cards around the price of a console now hold 60fps at 1440p in most new games.',au:'Jordan Pike',t:'9h ago',body:['Upscaling and frame generation have closed much of the gap between budget and enthusiast cards.','In our test suite, current budget cards averaged 64fps at 1440p with upscaling on.','Memory still matters: pick a card with at least 12GB to stay comfortable for the next few years.']},
+{id:'a6',k:'review',cat:'Audio',ico:'audio',title:'Pulse Buds 3 review: noise cancelling that beats pricier rivals',dek:'Deep bass, eight-hour battery and ANC that silences a plane cabin.',au:'Maya Chen',t:'1d ago',body:['Pulse Buds 3 cut low-frequency engine noise better than any earbuds in their price range in our test.','Sound is warm with punchy bass; an app EQ lets you calm it down.','The case is bulky, and there is no wireless charging, but at this price that is easy to forgive.']},
+{id:'a7',k:'news',cat:'AI',ico:'chip',title:'How AI image tools label what they make, and why it matters',dek:'Content credentials are spreading across cameras, apps and social networks.',au:'Ravi Kapoor',t:'1d ago',body:['Content credentials attach a signed record of how an image was made or edited.','More cameras and editing apps now add them automatically, and some platforms display a small label.','They are not foolproof: a screenshot strips them. Treat a label as a clue, not proof.']},
+{id:'a8',k:'news',cat:'Laptops',ico:'laptop',title:'Best time of year to buy a laptop, according to our price tracking',dek:'Prices dip at three predictable points each year.',au:'Jordan Pike',t:'2d ago',body:['Back-to-school, late-November sales and the weeks after new models launch show the deepest discounts.','Last year\'s model often drops 20 to 30 percent when its replacement arrives.','If you need a machine now, buy now; waiting a few weeks rarely saves more than a few percent outside those windows.']},
+{id:'a9',k:'news',cat:'Phones',ico:'phone',title:'Phone makers promise longer software support. Here is who offers what',dek:'Five to seven years of updates is becoming normal, even on mid-range models.',au:'Lena Ortiz',t:'3d ago',body:['Longer update promises mean a phone can stay secure for most of its useful life.','Check two numbers before you buy: years of system updates and years of security patches. They are not always the same.','A cheaper phone with long support can be better value than a pricier one that stops getting patches sooner.']},
+{id:'r4',k:'review',cat:'Security',ico:'wifi',title:'Mesh 6 Home review: fast, simple whole-home Wi-Fi',dek:'Three units covered our 230 square-metre test house with no dead spots.',au:'Sam Doyle',t:'2d ago',body:['Setup took under ten minutes in the app, and the system picked channels on its own.','Speeds held above 600Mbps two rooms away from the main unit.','The catch: you need to create an account to use the app, and some parental controls cost extra.']},
+{id:'r5',k:'review',cat:'Gaming',ico:'monitor',title:'Vista 27 QHD review: a sharp, accurate monitor for work and play',dek:'Good color out of the box and a 165Hz panel at a fair price.',au:'Jordan Pike',t:'3d ago',body:['The 27-inch 1440p panel covered 98 percent of sRGB in our tests with no calibration.','At 165Hz, games feel smooth, and overdrive keeps blur low without visible halos.','The stand only tilts, so budget for a monitor arm if you need height adjustment.']},
+{id:'r6',k:'review',cat:'Audio',ico:'watch',title:'Core Watch S review: solid fitness tracking, average battery',dek:'Accurate GPS and a light build, but you will charge it every other day.',au:'Maya Chen',t:'4d ago',body:['GPS tracks matched our reference device within 1 percent on runs and rides.','At 32g it disappears on the wrist during sleep tracking.','Battery lasted two days with the always-on display, short of rivals that manage a week.']},
+{id:'h1',k:'guide',cat:'Phones',ico:'phone',title:'How to free up storage on your phone',dek:'Find the apps and videos eating space and clear them safely.',au:'Lena Ortiz',t:'Guide',steps:['Open Settings and go to Storage to see what is using space.','Delete or offload apps you have not opened in months.','Move old videos to cloud storage or a computer, then delete them from the phone.','Clear large message attachments and downloaded podcasts or playlists.']},
+{id:'h2',k:'guide',cat:'Security',ico:'shield',title:'How to set up passkeys',dek:'Replace your passwords at the sites you use most.',au:'Sam Doyle',t:'Guide',steps:['Sign in to an account and open its security or sign-in settings.','Choose Create a passkey and confirm with your fingerprint, face or screen lock.','Make sure your password manager or phone account syncs the passkey to your other devices.','Keep one backup sign-in method, such as a recovery code, somewhere safe.']},
+{id:'h3',k:'guide',cat:'Security',ico:'wifi',title:'How to update your router',dek:'Patch the firmware and lock down the admin login.',au:'Sam Doyle',t:'Guide',steps:['Open your router\'s app, or type its address (often printed on the label) into a browser.','Find the Firmware or Update section and install anything available.','Turn on automatic updates if offered.','Change the default admin password. If the router no longer gets updates, plan to replace it.']},
+{id:'h4',k:'guide',cat:'AI',ico:'chip',title:'How to run AI tools offline',dek:'What you need to keep summaries and transcripts on-device.',au:'Ravi Kapoor',t:'Guide',steps:['Check that your device has a neural processor and at least 16GB of memory.','Turn on the on-device or offline option in your assistant\'s settings, where offered.','Download the offline language and voice packs you need.','Test it in airplane mode to confirm nothing is sent to the cloud.']},
+{id:'b1',k:'page',cat:'Laptops',ico:'laptop',title:'The best laptops for 2026',dek:'Our top picks after testing 40 machines.',au:'Byteside reviews team',t:'Buying guide',body:['Aero 14 Pro is our best overall pick for its battery life and screen.','Forge 16 suits video editors and designers who need a big, color-accurate display.','Lite 13 is the one to get under $700, and Titan 18 is the pick for serious gaming.']},
+{id:'b2',k:'page',cat:'Phones',ico:'phone',title:'The best phones for 2026',dek:'Our top picks after a year of daily use and lab tests.',au:'Byteside reviews team',t:'Buying guide',body:['Orbit 9 Ultra is the best all-round phone we have tested.','Nova X2 gives you a flagship-grade camera for about half the price.','Fold Air is the foldable to get, and Pixelate 3a is the best pick under $400.']},
+{id:'about',k:'page',cat:'About',ico:'chip',title:'About Byteside',dek:'Independent tech news, reviews and guides.',au:'Byteside',t:'',body:['Byteside covers the technology people actually use: laptops, phones, AI tools, games and home networks.','We buy or borrow every product we review and test it ourselves. Companies never see a review before it runs.']},
+{id:'test',k:'page',cat:'About',ico:'gpu',title:'How we test',dek:'The same lab tests for every product in a category.',au:'Byteside',t:'',body:['Laptops and phones run a fixed set of benchmarks, a battery rundown and a screen brightness and color test.','Audio gear is measured for noise cancelling and battery life, then worn daily for at least a week.','Scores are out of 10. Anything 8.5 or above earns our Editors\' Choice.']}
+];
+const REV=[
+{n:'Aero 14 Pro',c:'Laptop',s:9.2,p:'$1,299',v:'The best all-day ultraportable we have tested.',pro:['20-hour battery','Bright OLED screen'],con:['Only two USB-C ports'],id:'a1'},
+{n:'Pulse Buds 3',c:'Earbuds',s:8.7,p:'$149',v:'Class-leading noise cancelling for the money.',pro:['Excellent ANC','Rich bass'],con:['Bulky case'],id:'a6'},
+{n:'Nova X2',c:'Phone',s:8.4,p:'$549',v:'A flagship-grade main camera at half the price.',pro:['Great low light','5 years of updates'],con:['Soft zoom'],id:'a3'},
+{n:'Mesh 6 Home',c:'Wi-Fi system',s:8.1,p:'$329',v:'Fast, simple whole-home coverage.',pro:['Easy setup','Strong range'],con:['App needs an account'],id:'r4'},
+{n:'Vista 27 QHD',c:'Monitor',s:7.8,p:'$279',v:'A sharp, accurate screen for work and play.',pro:['Good color','165Hz'],con:['Tilt-only stand'],id:'r5'},
+{n:'Core Watch S',c:'Smartwatch',s:7.4,p:'$199',v:'Solid fitness tracking, average battery.',pro:['Accurate GPS','Light'],con:['Two-day battery'],id:'r6'}
+];
+const BEST=[
+{h:'Best laptops',id:'b1',l:[['Aero 14 Pro','Best overall',9.2,'a1'],['Forge 16','Best for creators',8.9],['Lite 13','Best under $700',8.3],['Titan 18','Best for gaming',8.1]]},
+{h:'Best phones',id:'b2',l:[['Orbit 9 Ultra','Best overall',9.0],['Nova X2','Best value',8.4,'a3'],['Fold Air','Best foldable',8.2],['Pixelate 3a','Best under $400',7.9]]}
+];
+const PAL={AI:['#4fb3e8','#10223a'],Laptops:['#10223a','#4fb3e8'],Phones:['#ff7a1a','#10223a'],Gaming:['#10223a','#ff7a1a'],Security:['#1f6f9c','#ffffff'],Audio:['#ff7a1a','#ffffff'],About:['#4fb3e8','#10223a']};
+const SH={
+laptop:'<rect x="90" y="50" width="140" height="90" rx="8" fill="F"/><rect x="98" y="58" width="124" height="74" rx="4" fill="B" opacity=".35"/><path d="M76 144h168l-10 10H86z" fill="F"/>',
+phone:'<rect x="130" y="30" width="60" height="120" rx="12" fill="F"/><rect x="136" y="40" width="48" height="100" rx="6" fill="B" opacity=".35"/><circle cx="160" cy="80" r="12" fill="F"/>',
+chip:'<rect x="115" y="45" width="90" height="90" rx="10" fill="F"/><rect x="135" y="65" width="50" height="50" rx="6" fill="B" opacity=".4"/><g stroke="F" stroke-width="5"><path d="M135 45v-12M160 45v-12M185 45v-12M135 135v12M160 135v12M185 135v12M115 70h-12M115 110h-12M205 70h12M205 110h12"/></g>',
+shield:'<path d="M160 30l55 20v40c0 35-25 55-55 65-30-10-55-30-55-65V50z" fill="F"/><path d="M138 92l15 15 30-32" stroke="B" stroke-width="8" fill="none" opacity=".6"/>',
+gpu:'<rect x="70" y="60" width="180" height="70" rx="8" fill="F"/><circle cx="120" cy="95" r="24" fill="B" opacity=".35"/><circle cx="195" cy="95" r="24" fill="B" opacity=".35"/><rect x="80" y="130" width="70" height="10" fill="F"/>',
+audio:'<path d="M110 110v-20a50 50 0 0 1 100 0v20" stroke="F" stroke-width="10" fill="none"/><rect x="96" y="100" width="30" height="50" rx="10" fill="F"/><rect x="194" y="100" width="30" height="50" rx="10" fill="F"/>',
+wifi:'<g stroke="F" stroke-width="10" fill="none" stroke-linecap="round"><path d="M100 90a85 85 0 0 1 120 0"/><path d="M120 110a55 55 0 0 1 80 0"/></g><circle cx="160" cy="132" r="10" fill="F"/>',
+monitor:'<rect x="80" y="35" width="160" height="100" rx="8" fill="F"/><rect x="88" y="43" width="144" height="84" rx="4" fill="B" opacity=".35"/><rect x="150" y="135" width="20" height="18" fill="F"/><rect x="125" y="150" width="70" height="8" rx="4" fill="F"/>',
+watch:'<rect x="140" y="20" width="40" height="140" rx="10" fill="F" opacity=".6"/><rect x="122" y="50" width="76" height="80" rx="18" fill="F"/><circle cx="160" cy="90" r="24" fill="B" opacity=".4"/>'
+};
+const art=a=>{const[b,f]=PAL[a.cat]||PAL.AI;return `<svg viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="320" height="180" fill="${b}"/><circle cx="260" cy="30" r="70" fill="${f}" opacity=".12"/><circle cx="40" cy="170" r="60" fill="${f}" opacity=".1"/>${SH[a.ico].replaceAll('"F"','"'+f+'"').replaceAll('"B"','"'+b+'"')}</svg>`};
+const $=s=>document.querySelector(s);
+const byId=id=>ART.find(x=>x.id===id);
+const SECS=[['News','news'],['Reviews','reviews'],['Best picks','best'],['How-to','howto'],['Newsletter','newsletter']];
+let cat='All',q='';
+
+$('#nav').innerHTML=SECS.map(([n,id])=>`<a href="#${id}" data-sec="${id}">${n}</a>`).join('');
+$('#fsec').innerHTML=SECS.map(([n,id])=>`<li><a href="#${id}">${n}</a></li>`).join('');
+$('#ftop').innerHTML=CATS.slice(1).map(c=>`<li><a href="#news" data-cat="${c}">${c}</a></li>`).join('');
+
+function renderNews(){
+  $('#chips').innerHTML=CATS.map(c=>`<button type="button" data-cat="${c}" aria-pressed="${c===cat}">${c}</button>`).join('');
+  const ql=q.toLowerCase();
+  const pool=q?ART.filter(a=>a.k!=='page'):ART.filter(a=>a.k==='news'||a.k==='review');
+  const list=pool.filter(a=>(cat==='All'||a.cat===cat)&&(!ql||(a.title+' '+a.dek+' '+a.cat).toLowerCase().includes(ql)));
+  $('#newsh').textContent=q?`Results for “${q}”`:cat==='All'?'Latest news':cat+' news';
+  $('#scount').textContent=q?`${list.length} found`:'';
+  $('#grid').innerHTML=list.length?list.map(a=>`<a class="card" href="#story-${a.id}"><div class="th">${art(a)}</div><span class="tag">${a.k==='review'?'Review · ':a.k==='guide'?'How-to · ':''}${a.cat}</span><h3>${a.title}</h3><p>${a.dek}</p><span class="meta">${a.au} · ${a.t}</span></a>`).join(''):'<div class="empty">No stories match. <button type="button" data-cat="All">Show all stories</button></div>';
+}
+$('#trend').innerHTML=['a2','a4','a1','a5','a3'].map(id=>{const a=byId(id);return `<li><a href="#story-${id}"><span class="tag">${a.cat}</span><b>${a.title}</b></a></li>`}).join('');
+$('#rgrid').innerHTML=REV.map((r,i)=>`<div class="rc"><div class="rtop"><div><span class="meta">${r.c}</span><h3>${r.n}</h3>${r.s>=8.5?'<div class="ec">Editors\' Choice</div>':''}</div><div class="score ${i===0?'top':''}">${r.s}</div></div><div>${r.v}</div><div class="pc"><div><b>Pros</b><ul>${r.pro.map(x=>`<li>${x}</li>`).join('')}</ul></div><div><b>Cons</b><ul>${r.con.map(x=>`<li>${x}</li>`).join('')}</ul></div></div><div class="price">From ${r.p}</div><a class="btn" href="#story-${r.id}">Read the review</a></div>`).join('');
+$('#bestl').innerHTML=BEST.map(b=>`<div class="bl"><h3>${b.h}</h3>${b.l.map((x,i)=>`<a class="row" href="#story-${x[3]||b.id}"><i>${i+1}</i><div><b>${x[0]}</b> <small>${x[1]}</small><div class="bar"><span style="width:${x[2]*10}%"></span></div></div><b>${x[2]}</b></a>`).join('')}<a class="more" href="#story-${b.id}">Read the full guide →</a></div>`).join('');
+$('#steps').innerHTML=ART.filter(a=>a.k==='guide').map((h,i)=>`<a class="st" href="#story-${h.id}"><span class="tag">Guide ${i+1}</span><h3>${h.title.replace('How to ','').replace(/^./,c=>c.toUpperCase())}</h3><p>${h.dek}</p></a>`).join('');
+
+// header height drives scroll offsets so headings never hide under the sticky bar
+const hdr=$('#hdr');
+const setH=()=>{const h=hdr.offsetHeight;document.documentElement.style.scrollPaddingTop=(h+12)+'px';document.documentElement.style.setProperty('--hh',(h+16)+'px')};
+const hro=new ResizeObserver(setH);hro.observe(hdr);setH();
+const reduce=matchMedia('(prefers-reduced-motion: reduce)');
+function goTo(id){const el=document.getElementById(id);if(!el)return;const y=id==='top'?0:el.getBoundingClientRect().top+scrollY-hdr.offsetHeight-12;scrollTo({top:y,behavior:reduce.matches?'auto':'smooth'})}
+
+// article reader, routed by #story-id so each story has its own link and Back closes it
+const dlg=$('#dlg');let pushed=false,lastSec='';
+function related(a){return ART.filter(x=>x.id!==a.id&&x.cat===a.cat&&x.k!=='page').slice(0,3)}
+function openStory(id){
+  const a=byId(id);if(!a){clearHash();return}
+  $('#dcat').textContent=a.k==='review'?'Review':a.k==='guide'?'How-to guide':a.k==='page'?a.t||'Byteside':a.cat+' news';
+  const rel=related(a);
+  $('#dc').innerHTML=`<div class="dh">${art(a)}</div><div class="db"><span class="tag">${a.cat}</span><h2 id="dtitle">${a.title}</h2><div class="meta">By ${a.au}${a.t&&a.k!=='guide'?' · '+a.t:''}</div>${a.body?a.body.map(p=>`<p>${p}</p>`).join(''):''}${a.steps?`<ol>${a.steps.map(s=>`<li>${s}</li>`).join('')}</ol>`:''}${rel.length?`<div class="next"><b>More in ${a.cat}</b>${rel.map(r=>`<a href="#story-${r.id}">${r.title}</a>`).join('')}</div>`:''}</div>`;
+  if(!dlg.open){dlg.showModal();document.body.classList.add('lock')}
+  dlg.scrollTop=0;
+}
+function clearHash(){history.replaceState(null,'',location.pathname+location.search)}
+function closeStory(){if(!dlg.open)return;if(pushed){pushed=false;history.back()}else{dlg.close()}}
+dlg.addEventListener('close',()=>{document.body.classList.remove('lock');if(location.hash.startsWith('#story-')){pushed?(pushed=false,history.back()):clearHash()}});
+$('#x').addEventListener('click',closeStory);
+dlg.addEventListener('click',e=>{if(e.target===dlg)closeStory()});
+
+function route(){
+  const h=decodeURIComponent(location.hash.slice(1));
+  if(h.startsWith('story-')){openStory(h.slice(6));return}
+  if(dlg.open)dlg.close();
+  if(h&&h!==lastSec&&document.getElementById(h))goTo(h);
+  lastSec='';
+}
+addEventListener('hashchange',route);
+
+document.addEventListener('click',e=>{
+  const c=e.target.closest('[data-cat]');
+  if(c){cat=c.dataset.cat;q='';$('#q').value='';renderNews();if(c.tagName==='A'){e.preventDefault();goTo('news')}return}
+  const a=e.target.closest('a[href^="#"]');if(!a)return;
+  const id=a.getAttribute('href').slice(1);
+  if(id.startsWith('story-')){
+    e.preventDefault();
+    if(dlg.open){history.replaceState(null,'','#'+id);openStory(id.slice(6))}
+    else{pushed=true;location.hash=id}
+    return;
+  }
+  // sections: scroll ourselves (works in embedded viewers), keep hash in sync without a jump
+  e.preventDefault();
+  if(dlg.open)dlg.close();
+  closeSearch(false);
+  lastSec=id;
+  if(id!=='top'){hold=Date.now()+900;mark(id)}
+  if(location.hash!=='#'+id)history.pushState(null,'','#'+id);
+  goTo(id);
+});
+addEventListener('popstate',()=>{lastSec='';route()});
+
+// active section in the menu
+const links=[...document.querySelectorAll('#nav a')];
+const navEl=$('#nav');let hold=0;
+function mark(id){links.forEach(l=>l.classList.toggle('on',l.dataset.sec===id));const on=links.find(l=>l.dataset.sec===id);if(on){const l=on.offsetLeft-navEl.offsetLeft,r=l+on.offsetWidth;if(l<navEl.scrollLeft||r>navEl.scrollLeft+navEl.clientWidth)navEl.scrollLeft=l-16}}
+const spy=new IntersectionObserver(es=>{if(Date.now()<hold)return;for(const en of es)if(en.isIntersecting)mark(en.target.id)},{rootMargin:'-45% 0px -50% 0px'});
+document.querySelectorAll('section[id]').forEach(s=>spy.observe(s));
+const topSpy=new IntersectionObserver(es=>{if(es[0].isIntersecting)links.forEach(l=>l.classList.remove('on'))},{rootMargin:'-45% 0px -50% 0px'});topSpy.observe($('#top'));
+
+// search: a toggle bar that works on phones and desktops
+const sbtn=$('#sbtn'),sbar=$('#sbar'),qi=$('#q');
+function openSearch(){sbar.hidden=false;sbtn.setAttribute('aria-expanded','true');qi.focus()}
+function closeSearch(clear){sbar.hidden=true;sbtn.setAttribute('aria-expanded','false');if(clear&&q){q='';qi.value='';renderNews()}}
+sbtn.addEventListener('click',()=>sbar.hidden?openSearch():closeSearch(true));
+qi.addEventListener('input',()=>{q=qi.value.trim();cat='All';renderNews()});
+qi.addEventListener('keydown',e=>{if(e.key==='Escape')closeSearch(true)});
+$('#sform').addEventListener('submit',e=>{e.preventDefault();q=qi.value.trim();cat='All';renderNews();qi.blur();goTo('news')});
+
+$('#nlf').addEventListener('submit',e=>{e.preventDefault();$('#nlmsg').textContent='Thanks! Newsletter signups open soon.';e.target.reset()});
+
+renderNews();
+if(location.hash)setTimeout(route,50);
+}
+</script>
+</body>
+</html>
