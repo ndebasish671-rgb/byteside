@@ -1,6 +1,173 @@
 {
-"updated": "2026-12-15T10:48:10+00:00",
+"updated": "2026-12-16T12:19:10+00:00",
 "items": [
+{
+"id": "2026-12-16-briefing",
+"kind": "briefing",
+"date": "2026-12-16",
+"model": "gemini-flash-lite-latest",
+"title": "Today in tech: Microsoft plans to drop BIOS support and new data breaches emerge",
+"dek": "A look at upcoming changes to Windows PCs, recent corporate data breaches, and developments in AI infrastructure and hardware.",
+"sections": [
+{
+"h": "Microsoft to end legacy BIOS support",
+"p": "Microsoft is reportedly preparing to phase out BIOS support in Windows releases starting in 2027. This change means older hardware will eventually need UEFI firmware to run newer versions of the operating system.",
+"sources": [
+{
+"t": "Microsoft prepares to ditch BIOS PCs in Windows releases starting in 2027",
+"src": "Notebookcheck",
+"url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOUUZFeUhzOVFIV0JhT1l0RmEyLTRHdmVuZHdLSkMtZXJYWnB6MzRaVjRfSnJHWndDNmsxM25TeEVUcDVFX3E5ekR5UDBTb1Z4U0xpZUlNTHI3NDFvZjVXYWk0ZTBiR1FHSUZYX3BIMWRBUDRTOGN1X2YwdkJhZUlGenp5Zy16RHBabWhqWlBTVzJPNzdrMC1RTm1PQmduUnJ6NXdDLTJlbndDa1J0c1RxUi04bzkyNUtMZnc?oc=5"
+},
+{
+"t": "Microsoft Ends Legacy BIOS Support: How to Check Your PC",
+"src": "Techloy",
+"url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5uZm9PdWROMEQyS2NEdEhYcE1qZkotaFlRYUsxZXYzeVlyd21sM1NPSXhJbWpJQ3I4bElCRUZsbjB3bWFGYXhWVUFkaUUxMk5HcXJCTVNIdWd5aVpvMVFXd044d2h5LThLNHZZYVJXMA?oc=5"
+}
+]
+},
+{
+"h": "Recent security incidents hit multiple companies",
+"p": "Several businesses, including Swee Lee, Chan Brothers, and KMD Brands, have reportedly experienced customer data breaches. Investigations are underway to determine the full scope of the exposed information, though companies note payment details show no sign of compromise so far.",
+"sources": [
+{
+"t": "Swee Lee hit by data breach, says ‘no indication’ customers’ payment details were compromised",
+"src": "The Straits Times",
+"url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQRG8tdURublEzVzF2MzF5X3NFRzQ5QXBCUlBSN3JmdTcwcGlnWnNqbG9tOE1aQW9sdTczSUtKMng1VVlqTjJiZWJ6cHRQdF9YMkdiVnFFTklGUlNPdmpWZndIWlhwMzJBeFNmNU5QN3hLcW1oNWZ4OE1Yay1xa1ZSbVVRT0NwVW5wQU8zWjJPOVNzOFJFSFFiSlk3OTVYaU5VMjJNYjZoVDduODRta3VOTXd3QThQNXBYY3ItclJ0dG5sTmkzRkZn?oc=5"
+},
+{
+"t": "Chan Brothers hit by data breach; PDPC probing incident which potentially exposed customers’ details",
+"src": "The Straits Times",
+"url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPTG1pUG5FVi13NTc0R0pCU3I5N3BHS0V0Q3R5d2x2TE1JRmlvcGZTdFZrSXprZXBaUmlpOTlLMHdyNFU1TE4wTjNmZFpMYW9aYnIyS1djblZqM3JucFEzQTRJalZDMjhTcGlaeXprYWV6YzZzUW50cXZnRlBBQk5zZ0tQS0k4Z0ZQbXdxR1JzaTZPSktVSEY4VV9PeUMzZHAxRU1Sd24yV1hCNDJxMzRycl8yWk9nWjI5OTFZeTNZMnRLckZ1Q0d0c2lpV0NCT05leC1fMnA0S3F6eXAtMkt3Vm53?oc=5"
+},
+{
+"t": "Rip Curl owner KMD Brands flags customer data breach",
+"src": "Capital Brief",
+"url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNTnc4cVNrdXBYTWpkN0lOYTVQTXlscEtybm1pdzcwc1hCTTJZSnR6VW1RNDlFMTRpUVJCVDlQU3BsN2Y0ZVNUVWo3R0psT3BRQnhWZVZwWVlKVTVuUVB4Q093WGdfZDloSHl3TV96TjNsTzR4N1hQWmhqX24tTVV2OGUwZlhmOXdYNXZfY0ViN2tJRG02Rm1vSmtwU2dwenYwWktKWndDdUp5VDVHeDN0Y3dPWVFoTTU5dDBPVDE5QUp3dTY3WW9j?oc=5"
+}
+]
+},
+{
+"h": "Financing secured for Mistral AI infrastructure",
+"p": "Legal Desire reports that Linklaters acted as common counsel for a second limited-recourse financing project supporting Mistral AI's artificial intelligence infrastructure development. The funding helps expand the computational resources needed for advanced AI models.",
+"sources": [
+{
+"t": "Linklaters acts as common counsel to commercial lenders and BPIAE on a second limited-recourse financing for the development of Mistral AI's artificial intelligence infrastructure",
+"src": "Legal Desire",
+"url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxQLWs0eTU4bFpSTEJvMm8tdlZYSTRkbzBKMkRNWWUwREdRVUl6M05ZTE9UTUdnQ290TWtqRGlOQk53ZzN4ZlNjeXJydk9Kd2VIVU1MTGFlZXRxbEE4LXNsblNnUElnbWI4bHhfVGZjX19jZ0ZzT0dwWkcwQnQxTFZuZzl4Y0ZJYTVPZUJkTHJVU2ZRWFMyWlBRSUwxQVhLNkx1VUlKYmoxU3JBTUdEb1FMSmFROW15ZGQ3N2xuX212ajdaRnV4cE5odXdNemdKVkpVR09uWE1SRW5FRWdkNmJCVDRHMFp5UWZXX1JkMDcxYTZvLWxkT2hQbGJHUnJ4R0NyQkgteDluX1R3UEdNZDBORXk1bXpuTUttQVQ1LXNRV2YxdG1OZ0VMeXpKWQ?oc=5"
+}
+]
+},
+{
+"h": "Motorola previews camera-equipped earbuds",
+"p": "Motorola has reportedly introduced the Vision Buds Pro, featuring built-in cameras on clip-on earbuds ahead of potential similar moves by competitors. This unusual design brings new capabilities directly to wearable audio devices.",
+"sources": [
+{
+"t": "Motorola Vision Buds Pro Place Cameras on Clip On Earbuds Ahead of Apple - TechEBlog -",
+"src": "TechEBlog",
+"url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNbDRzN0dOeTVMZ2t0VzJWQ2oxbmhkV2p1QzM4eW1FVkhVTHJVV1RpdWF5ZXpscjZocnFkaE05OWRhVjVZcEE3RVAyN1VrclZjWFJBUzJGaVRHdm1nUWN2SndFNkxQVi0xZXIxQ2RPM3VaVUcwWTZqU08yanhYaW1fTXdvTWpXdXkxU0E?oc=5"
+}
+]
+},
+{
+"h": "Smartphones may soon feature refurbished parts",
+"p": "Future smartphones might increasingly include refurbished components according to recent reports. This shift could impact how devices are repaired and manufactured in the consumer market.",
+"sources": [
+{
+"t": "Your Next Smartphone Might Actually Have Refurbished Parts",
+"src": "Yahoo Tech",
+"url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTk5YTnhXdEVQRS1pTFozZE9HYVpldHpoTFU1NUswYkpzcEJzb2NERk9rNHdnRXJPUzhoY0pweV9Qd0JGZ0pxQTBRZzNUV0QwUUh2QzlwZTdWd2FQNmE5V0FaV0o5OWlZam9nRG1VdWhCS0lOWEFvZndJUHZZcnpXa211aU0tOWtibGU4NDlaWFFTbWV0ajZEYWpCMFY?oc=5"
+}
+]
+}
+]
+},
+{
+"id": "2026-12-16-explainer",
+"kind": "explainer",
+"date": "2026-12-16",
+"model": "gemini-flash-lite-latest",
+"title": "Explained: Video Virtual Try-On Technology",
+"dek": "Discover how new mask-free video technology lets you see clothing items move naturally on video.",
+"sections": [
+{
+"h": "What is video virtual try-on?",
+"p": "Virtual try-on technology allows shoppers to see how clothing items look on a person without physically wearing them. Traditional methods often require complex image editing or static photos. Recent research published in Nature describes a new approach called mask-free video virtual try-on, which uses keyframe guidance to make the process smoother in videos."
+},
+{
+"h": "How keyframe guidance works",
+"p": "Videos present a challenge because clothing must move realistically as a person changes position. Keyframe guidance acts as a roadmap for the software. Instead of processing every single frame from scratch, the system identifies key moments in the video and uses them to anchor the digital clothing item, ensuring it follows the body's movements naturally."
+},
+{
+"h": "Why the mask-free aspect matters",
+"p": "Older virtual try-on tools often relied on digital masks to isolate the body and paste clothing over it. These masks could slip, look unnatural, or cut off awkwardly during fast movements. By going mask-free, the new method aims to blend the digital clothing into the video footage seamlessly, reducing artifacts and visual glitches."
+},
+{
+"h": "Where this technology is heading",
+"p": "As online shopping continues to grow, tools that bridge the gap between physical stores and digital storefronts are in high demand. Technologies like mask-free video virtual try-on could soon change how clothing is marketed online, giving everyday shoppers a much clearer idea of fit and fabric movement before they make a purchase."
+}
+],
+"sources": [
+{
+"t": "MFKP-VVTO: mask-free video virtual try-on via keyframe guidance",
+"src": "Nature",
+"url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBqTWZQVmpEa2J0NDMtTFM5a09YejNwckpOUUdMZ19FTEpFT2huMjR1MUM4YmktWXBtWml4dXFMb0pQZFhOSjBMdU00U21wWC1xTXpJaTd5N3psMXBPZU8w?oc=5"
+}
+],
+"reel": {
+"hook": "Ever wondered how to try on clothes without wearing them?",
+"scenes": [
+{
+"voice": "Ever wondered how to try on clothes without wearing them? Virtual try-on technology lets shoppers see clothing move on a person without physically putting it on.",
+"onscreen": "Try clothes virtually",
+"visual": "Icon of a shirt transforming into a digital wave"
+},
+{
+"voice": "Traditional methods needed complex image editing or static photos. But new research describes a mask-free video approach using keyframe guidance.",
+"onscreen": "New mask-free video",
+"visual": "Diagram showing a video timeline with key moments"
+},
+{
+"voice": "Videos are tricky because clothing must move realistically as a person changes position. Keyframe guidance acts as a roadmap for the software.",
+"onscreen": "Roadmap for software",
+"visual": "Path arrows guiding digital fabric over a moving figure"
+},
+{
+"voice": "Instead of processing every frame from scratch, the system identifies key moments to anchor the digital clothing so it follows body movements naturally.",
+"onscreen": "Anchors digital clothing",
+"visual": "Grid lines locking clothing onto a moving body outline"
+},
+{
+"voice": "Older tools relied on digital masks that could slip, look unnatural, or cut off during fast movements. Going mask-free blends digital clothing seamlessly.",
+"onscreen": "No more slips",
+"visual": "Comparing a glitchy masked image with a smooth seamless transition"
+},
+{
+"voice": "This technology could soon change how clothing is marketed online, giving everyday shoppers a clearer idea of fit and fabric movement before buying.",
+"onscreen": "Clearer fit online",
+"visual": "Shopping cart icon merging with a clothing rack animation"
+},
+{
+"voice": "Want the full story? It's on Byteside, link in bio. Follow for a new explainer every day.",
+"onscreen": "Full story: Byteside · link in bio",
+"visual": "End card: Byteside logo, the site address and an arrow pointing up to the profile link"
+}
+],
+"cta": "Want the full story? It's on Byteside, link in bio. Follow for a new explainer every day.",
+"caption": "Discover how new mask-free video technology lets you see clothing items move naturally on video.\n\n📰 Daily tech news on Byteside, link in bio.",
+"hashtags": [
+"VirtualTryOn",
+"AITechnology",
+"OnlineShopping",
+"FutureTech",
+"FashionTech",
+"ArtificialIntelligence",
+"TechNews",
+"DigitalFashion"
+],
+"seconds": 55,
+"model": "gemini-flash-lite-latest"
+}
+},
 {
 "id": "2026-12-15-briefing",
 "kind": "briefing",
