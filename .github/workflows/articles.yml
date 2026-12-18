@@ -3,6 +3,7 @@ name: Write daily articles
 on:
   schedule:
     - cron: "7 1 * * *"      # every day at 01:07 UTC (6:37 AM IST), after the morning news
+    - cron: "23 7 * * *"     # 12:53 PM IST catch-up: writes anything the morning run missed, else does nothing
   workflow_dispatch:
     inputs:
       force:

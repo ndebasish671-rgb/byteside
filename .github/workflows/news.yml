@@ -2,7 +2,7 @@ name: Update news
 
 on:
   schedule:
-    - cron: "*/30 * * * *"   # every 30 minutes (GitHub may run it a few minutes late)
+    - cron: "17,47 * * * *"  # twice an hour; off the :00/:30 rush, when GitHub skips the most scheduled runs
   workflow_dispatch:          # adds a "Run workflow" button in the Actions tab
   push:
     paths:

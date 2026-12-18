@@ -4,7 +4,7 @@ A tech news site whose headlines update automatically from Google News, hosted f
 
 ## How the live news works
 
-1. Every 30 minutes, GitHub runs `.github/workflows/news.yml`.
+1. Twice an hour (at :17 and :47), GitHub runs `.github/workflows/news.yml`.
 2. It runs `scripts/fetch_news.py`, which reads Google News feeds for Tech, AI, Laptops, Phones, Gaming, Security and Audio.
 3. The headlines are saved to `news.json` and committed to the repository, and GitHub Pages republishes the site.
 4. `index.html` loads `news.json`, shows the newest stories first, and checks again every 10 minutes while the page is open.
@@ -32,7 +32,7 @@ Open `scripts/fetch_news.py`:
 - `FEEDS` holds the search words for each category. Edit them, or add a category (also add it to `CATS` in `index.html`).
 - `PER_FEED` is how many stories each category keeps.
 
-To change how often it runs, edit the `cron` line in `.github/workflows/news.yml`. `*/30` means every 30 minutes, and `0 * * * *` means hourly.
+To change how often it runs, edit the `cron` line in `.github/workflows/news.yml`. `17,47 * * * *` means twice an hour, and `17 * * * *` means hourly. Avoid minute 0 and 30: GitHub skips more runs then.
 
 ## Byteside Daily (AI-written articles)
 
@@ -49,5 +49,7 @@ The AI sees only real headlines and is told not to invent facts, numbers or quot
 2. In this repository on GitHub, open **Settings → Secrets and variables → Actions → New repository secret**.
 3. Name it `GEMINI_API_KEY`, paste the key, and save.
 4. Open **Actions → Write daily articles → Run workflow** to write today's articles right away.
+
+A second run at 12:53 PM IST writes anything the morning run missed (for example if Gemini was busy); if both articles already exist it does nothing.
 
 Until the key is added, the job skips quietly and the Daily section stays hidden. The free tier allows far more than the 2 requests a day this uses. Google may use free-tier prompts to improve its models, which is fine here because the prompts are public headlines.

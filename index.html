@@ -4,7 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Byteside tech news</title>
-<meta name="description" content="Byteside: independent tech news, lab-tested reviews and plain-English guides.">
+<meta name="description" content="Byteside: the latest tech news, the best reviews from around the web and plain-English guides, updated through the day.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%278%27 fill=%27%23ff7a1a%27/%3E%3Ctext x=%2716%27 y=%2723%27 font-family=%27Arial%27 font-weight=%27700%27 font-size=%2720%27 fill=%27%23fff%27 text-anchor=%27middle%27%3EB%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -285,12 +286,12 @@ footer a:hover{color:var(--or)}
 <footer>
   <div class="wrap">
     <div class="fg">
-      <div><a class="logo" href="#top"><b>B</b>Byteside</a><p style="margin:0;font-size:15px">Independent tech news, lab-tested reviews and plain-English guides.</p></div>
+      <div><a class="logo" href="#top"><b>B</b>Byteside</a><p style="margin:0;font-size:15px">Tech news, top reviews and plain-English guides, updated through the day.</p></div>
       <div><h4>Sections</h4><ul id="fsec"></ul></div>
       <div><h4>Topics</h4><ul id="ftop"></ul></div>
-      <div><h4>About</h4><ul><li><a href="#story-about">About us</a></li><li><a href="#story-test">How we test</a></li><li><a href="#newsletter">Newsletter</a></li></ul></div>
+      <div><h4>About</h4><ul><li><a href="#story-about">About us</a></li><li><a href="#story-test">How Byteside works</a></li><li><a href="#newsletter">Newsletter</a></li></ul></div>
     </div>
-    <div class="copy">© 2026 Byteside. Headlines from Google News link to each publisher. Reviews and guides are sample content.</div>
+    <div class="copy">© <span id="yr">2026</span> Byteside. Headlines, reviews and guides from Google News link to each publisher. Byteside Daily is written by AI.</div>
   </div>
 </footer>
 
@@ -375,8 +376,8 @@ const ART=[
 {id:'h4',k:'guide',cat:'AI',ico:'chip',title:'How to run AI tools offline',dek:'What you need to keep summaries and transcripts on-device.',au:'Ravi Kapoor',t:'Guide',steps:['Check that your device has a neural processor and at least 16GB of memory.','Turn on the on-device or offline option in your assistant\'s settings, where offered.','Download the offline language and voice packs you need.','Test it in airplane mode to confirm nothing is sent to the cloud.']},
 {id:'b1',k:'page',cat:'Laptops',ico:'laptop',title:'The best laptops for 2026',dek:'Our top picks after testing 40 machines.',au:'Byteside reviews team',t:'Buying guide',body:['Aero 14 Pro is our best overall pick for its battery life and screen.','Forge 16 suits video editors and designers who need a big, color-accurate display.','Lite 13 is the one to get under $700, and Titan 18 is the pick for serious gaming.']},
 {id:'b2',k:'page',cat:'Phones',ico:'phone',title:'The best phones for 2026',dek:'Our top picks after a year of daily use and lab tests.',au:'Byteside reviews team',t:'Buying guide',body:['Orbit 9 Ultra is the best all-round phone we have tested.','Nova X2 gives you a flagship-grade camera for about half the price.','Fold Air is the foldable to get, and Pixelate 3a is the best pick under $400.']},
-{id:'about',k:'page',cat:'About',ico:'chip',title:'About Byteside',dek:'Independent tech news, reviews and guides.',au:'Byteside',t:'',body:['Byteside covers the technology people actually use: laptops, phones, AI tools, games and home networks.','We buy or borrow every product we review and test it ourselves. Companies never see a review before it runs.']},
-{id:'test',k:'page',cat:'About',ico:'gpu',title:'How we test',dek:'The same lab tests for every product in a category.',au:'Byteside',t:'',body:['Laptops and phones run a fixed set of benchmarks, a battery rundown and a screen brightness and color test.','Audio gear is measured for noise cancelling and battery life, then worn daily for at least a week.','Scores are out of 10. Anything 8.5 or above earns our Editors\' Choice.']}
+{id:'about',k:'page',cat:'About',ico:'chip',title:'About Byteside',dek:'Tech news, reviews and guides in one place.',au:'Byteside',t:'',body:['Byteside covers the technology people actually use: laptops, phones, AI tools, games and home networks.','We gather the newest headlines, reviews, buying guides and how-tos from tech publishers, and every story links to the publisher\'s full article.','Byteside Daily articles are written by AI from the day\'s headlines and are labelled as AI-written, with links to the original reports.']},
+{id:'test',k:'page',cat:'About',ico:'gpu',title:'How Byteside works',dek:'Where our headlines, reviews and guides come from.',au:'Byteside',t:'',body:['Headlines come from Google News and refresh about twice an hour.','Reviews, best-picks buying guides and how-to guides are picked each morning from tech publishers. Reviews and scores belong to the publisher that wrote them; tap through to read the full test.','Byteside Daily is written by AI each morning using only that day\'s real headlines, and every point links to its source.']}
 ];
 const REV=[
 {n:'Aero 14 Pro',c:'Laptop',s:9.2,p:'$1,299',v:'The best all-day ultraportable we have tested.',pro:['20-hour battery','Bright OLED screen'],con:['Only two USB-C ports'],id:'a1'},
@@ -544,6 +545,7 @@ $('#sform').addEventListener('submit',e=>{e.preventDefault();q=qi.value.trim();c
 
 $('#nlf').addEventListener('submit',e=>{e.preventDefault();$('#nlmsg').textContent='Thanks! Newsletter signups open soon.';e.target.reset()});
 
+$('#yr').textContent=new Date().getFullYear();
 renderNews();
 // ---- daily sections: pages.json is refreshed every morning by .github/workflows/pages.yml
 const ext=u=>`href="${esc(u)}" target="_blank" rel="noopener"`;
@@ -662,7 +664,7 @@ function answer(q){
   if(/\bthank|\bthx\b|\bthanks\b/.test(t))return {html:'<p>You\'re welcome! Ask me anything else about tech.</p>'};
   if(/\bwho are you\b|\bwhat can you do\b|^help\b|\bhow does this work\b/.test(t))return {html:'<p>I search everything on Byteside: live headlines (updated every 30 minutes), reviews, buying guides, how-to guides and the AI-written Daily articles.</p><p>Try “latest AI news”, “best phones”, “how to free up storage” or “today\'s briefing”.</p>'};
   if(/newsletter|subscribe/.test(t))return {html:'<p>Byteside\'s weekly email is coming soon. <a class="link" href="#newsletter">Leave your email here</a> to be first.</p>'};
-  if(/\babout (byteside|you|us|this (site|website))\b|^about$|who (made|runs|owns)|\bcontact\b/.test(t))return {html:'<p>Byteside is an independent tech news site. <a class="link" href="#story-about">About us</a> · <a class="link" href="#story-test">How we test</a></p>'};
+  if(/\babout (byteside|you|us|this (site|website))\b|^about$|who (made|runs|owns)|\bcontact\b/.test(t))return {html:'<p>Byteside is an independent tech news site. <a class="link" href="#story-about">About us</a> · <a class="link" href="#story-test">How Byteside works</a></p>'};
   if(/instagram|\breels?\b|deba/.test(t))return {html:'<p>Byteside\'s daily 60-second tech explainers are on Instagram: <a class="link" href="https://www.instagram.com/deba.venom/" target="_blank" rel="noopener">@deba.venom ↗</a></p>'};
   const u=understand(q);
   if(!u.intent&&!u.cats.length&&!u.kws.length)return {html:'<p>Tell me a topic, like “AI”, “iPhone”, “gaming” or “cybersecurity”, and I\'ll find the latest on it.</p>'};

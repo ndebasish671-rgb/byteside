@@ -99,7 +99,7 @@ def generate(key, models, prompt):
                 text = "".join(p.get("text", "") for p in parts if not p.get("thought"))
                 text = re.sub(r"^```(?:json)?|```$", "", text.strip()).strip()
                 log(f"{model} answered in {time.time() - t0:.0f}s ({cand.get('finishReason')})")
-                return json.loads(text), model
+                return as_object(json.loads(text)), model
             except urllib.error.HTTPError as e:
                 detail = e.read().decode("utf-8", "replace")[:200].replace("\n", " ")
                 last = f"{model}: HTTP {e.code} {detail}"
@@ -119,6 +119,20 @@ def generate(key, models, prompt):
     raise RuntimeError(f"no model could write the article ({last})")
 
 
+def as_object(data):
+    """The model sometimes wraps its answer in a list ([{...}]). Unwrap it so the
+    article isn't lost; anything that still isn't an object is a bad reply."""
+    while isinstance(data, list) and data:
+        data = next((d for d in data if isinstance(d, (dict, list))), None)
+    if not isinstance(data, dict):
+        raise ValueError("reply was not a JSON object")
+    return data
+
+
+def dicts(v):
+    return [x for x in (v if isinstance(v, list) else []) if isinstance(x, dict)]
+
+
 def clean(s, n):
     s = re.sub(r"\s+", " ", str(s or "")).strip()
     s = re.sub(r"[*#_`]+", "", s)
@@ -128,7 +142,7 @@ def clean(s, n):
 
 def refs_to_sources(refs, pool):
     out, seen = [], set()
-    for r in refs or []:
+    for r in (refs if isinstance(refs, list) else [refs] if refs is not None else []):
         try:
             i = int(r) - 1
         except (TypeError, ValueError):
@@ -155,7 +169,7 @@ JSON shape:
   "items": [{{"heading": "<short plain headline>", "text": "<2-3 sentences: what was reported, then why it matters to readers>", "refs": [<headline numbers>]}}]}}"""
     data, model = generate(key, models, prompt)
     items = []
-    for it in data.get("items", [])[:7]:
+    for it in dicts(data.get("items"))[:7]:
         src = refs_to_sources(it.get("refs"), pool)
         if not src:
             continue  # nothing we can link to: drop it rather than publish unsourced text
@@ -187,7 +201,7 @@ JSON shape:
 Use 4 to 6 sections."""
     data, model = generate(key, models, prompt)
     secs = [{"h": clean(s.get("heading"), 120), "p": clean(s.get("text"), 1600)}
-            for s in data.get("sections", [])[:7] if clean(s.get("text"), 10)]
+            for s in dicts(data.get("sections"))[:7] if clean(s.get("text"), 10)]
     sources = refs_to_sources(data.get("refs"), pool)
     if len(secs) < 3 or not sources:
         raise RuntimeError("explainer was incomplete or unsourced")
@@ -240,9 +254,9 @@ Use 5 to 7 scenes; the hook is spoken in scene 1."""
     finally:
         RULES = saved
     scenes = [{"voice": clean(x.get("voice"), 400), "onscreen": clean(x.get("onscreen"), 60), "visual": clean(x.get("visual"), 200)}
-              for x in data.get("scenes", [])[:8] if clean(x.get("voice"), 5)]
+              for x in dicts(data.get("scenes"))[:8] if clean(x.get("voice"), 5)]
     tags = []
-    for t in data.get("hashtags", [])[:14]:
+    for t in (data.get("hashtags") if isinstance(data.get("hashtags"), list) else [])[:14]:
         t = re.sub(r"[^0-9A-Za-z_]", "", str(t))
         if t and t.lower() not in [x.lower() for x in tags]:
             tags.append(t)

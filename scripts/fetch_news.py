@@ -31,6 +31,7 @@ FEEDS = {
     "Audio": "earbuds OR headphones OR speakers",
 }
 PER_FEED = 15          # stories kept per category
+PER_SOURCE = 3         # at most this many stories per publisher in one category
 MAX_AGE_HOURS = 72     # drop anything older than this
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "news.json"
@@ -51,6 +52,14 @@ BEST = [
     ("Audio", "best earbuds OR best headphones", 30, "best"),
     ("Gaming", "best gaming monitors OR best graphics cards OR best games", 30, "best"),
 ]
+# Google's Technology feed also carries sport, medical papers and puzzles: drop them.
+JUNK_SRC = {"cricinfo", "espncricinfo", "plos", "urotoday", "news-medical", "medical xpress",
+            "cricbuzz", "sportstar", "crictracker", "youtube", "nature", "mdpi",
+            "springer", "sciencedirect", "frontiers", "wiley", "biorxiv", "medrxiv"}
+JUNK = re.compile(r"\bwordle\b|\bconnections hints?\b|\bstrands hints?\b|\bcrossword\b|\bhoroscope\b"
+                  r"|\bt20i?\b|\bodi\b|\bwickets?\b|\bmatch squads?\b|\bipl\b|\bpatients\b|\bclinical\b"
+                  r"|\bcasino\b|\bbetting\b|\bgambling\b|\blottery\b|\bexpression of concern\b", re.I)
+
 HOWTO = [
     ("How-to", "how to iPhone OR Android OR Windows OR Mac OR WhatsApp OR Gmail OR ChatGPT", 7, "how to"),
 ]
@@ -64,10 +73,44 @@ def feed_url(cat, q, days=2):
     return f"https://news.google.com/rss/search?q={query}&{params}"
 
 
-def get(url):
+def get(url, tries=3):
+    """Fetch a feed. Google News sometimes answers 503/429 to GitHub's servers
+    for a minute or two, so wait and try again before giving up."""
     req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (Byteside news bot)"})
-    with urllib.request.urlopen(req, timeout=20) as r:
-        return r.read()
+    for n in range(tries):
+        try:
+            with urllib.request.urlopen(req, timeout=20) as r:
+                return r.read()
+        except Exception as e:
+            code = getattr(e, "code", None)
+            if n == tries - 1 or (code is not None and code not in (429, 500, 502, 503, 504)):
+                raise
+            wait = 20 * (n + 1)
+            print(f"  retry in {wait}s ({e})", file=sys.stderr)
+            time.sleep(wait)
+
+
+def norm(s):
+    return re.sub(r"[^a-z0-9]+", "", re.sub(r"^www\.", "", s.strip().lower()))
+
+
+def strip_source(title, src):
+    """Remove trailing " - Publisher" tags, including doubled ones such as
+    "... - GSMArena.com news - GSMArena.com"."""
+    n = norm(src)
+    while n:
+        m = re.search(r"\s+[-|–]\s+([^-|–]{2,60})$", title)
+        if not m:
+            break
+        tail = norm(m.group(1))
+        if not tail or not (tail.startswith(n) or n.startswith(tail)):
+            break
+        title = title[: m.start()].strip()
+    return title
+
+
+def is_junk(x):
+    return norm(x["src"]) in {norm(j) for j in JUNK_SRC} or bool(JUNK.search(x["t"]))
 
 
 def parse(xml_bytes, cat):
@@ -79,9 +122,8 @@ def parse(xml_bytes, cat):
         src_el = it.find("source")
         src = (src_el.text or "").strip() if src_el is not None else ""
         src = re.sub(r"\s*[-|–]\s*$", "", src)
+        title = strip_source(title, src)
         src = re.sub(r"^www\.", "", src, flags=re.I)
-        if src and title.endswith(" - " + src):
-            title = title[: -len(src) - 3].strip()
         try:
             ts = int(parsedate_to_datetime(it.findtext("pubDate")).timestamp())
         except Exception:
@@ -95,6 +137,21 @@ def key(title):
     return re.sub(r"[^a-z0-9]+", " ", title.lower()).strip()[:80]
 
 
+def give_up(path, max_hours, msg):
+    """Google News being briefly unavailable is not worth a failed run (and an
+    email): keep the last file and warn. Fail only if the file is getting stale."""
+    age = None
+    try:
+        age = (time.time() - datetime.fromisoformat(json.loads(path.read_text(encoding="utf-8"))["updated"]).timestamp()) / 3600
+    except Exception:
+        pass
+    if age is not None and age < max_hours:
+        print(f"::warning::{msg} (Google News unavailable; last update {age:.1f} h ago)")
+        return
+    print(f"error: {msg}", file=sys.stderr)
+    sys.exit(1)
+
+
 def main():
     now = time.time()
     seen, items, failed = set(), [], []
@@ -104,15 +161,19 @@ def main():
         except Exception as e:  # one bad feed should not sink the rest
             failed.append(cat)
             print(f"warn: {cat} feed failed: {e}", file=sys.stderr)
+            if len(failed) >= 2 and not items:
+                print("warn: Google News looks unavailable; stopping early", file=sys.stderr)
+                break
             continue
-        got = [x for x in got if now - x["ts"] < MAX_AGE_HOURS * 3600]
+        got = [x for x in got if now - x["ts"] < MAX_AGE_HOURS * 3600 and not is_junk(x)]
         got.sort(key=lambda x: -x["ts"])
-        kept = 0
+        kept, per_src = 0, {}
         for x in got:
             k = key(x["t"])
-            if k in seen:
+            if k in seen or per_src.get(x["src"], 0) >= PER_SOURCE:
                 continue
             seen.add(k)
+            per_src[x["src"]] = per_src.get(x["src"], 0) + 1
             items.append(x)
             kept += 1
             if kept >= PER_FEED:
@@ -121,8 +182,8 @@ def main():
 
     if not items:
         # keep the last good file instead of publishing an empty page
-        print("error: no stories fetched; news.json left unchanged", file=sys.stderr)
-        sys.exit(1)
+        give_up(OUT, 12, "no stories fetched; news.json left unchanged")
+        return
 
     items.sort(key=lambda x: -x["ts"])
     data = {
@@ -136,14 +197,17 @@ def main():
 
 
 def section(specs, per_cat, seen):
-    out = []
+    out, fails = [], 0
     for cat, q, days, must in specs:
+        if fails >= 2 and not out:
+            break  # Google News looks unavailable: don't spend minutes retrying every feed
         try:
             got = parse(get(feed_url(cat, q, days)), cat)
         except Exception as e:
+            fails += 1
             print(f"warn: {cat} ({q}) failed: {e}", file=sys.stderr)
             continue
-        got = [x for x in got if must in x["t"].lower()
+        got = [x for x in got if must in x["t"].lower() and not is_junk(x)
                and not (must == "best" and re.search(r"\bdeals?\b|% off|\$\d+ off|price drop", x["t"].lower()))]
         got.sort(key=lambda x: -x["ts"])
         kept = 0
@@ -171,8 +235,8 @@ def pages():
     }
     counts = {k: len(data[k]) for k in ("reviews", "best", "howto")}
     if not any(counts.values()):
-        print("error: nothing fetched; pages.json left unchanged", file=sys.stderr)
-        sys.exit(1)
+        give_up(PAGES_OUT, 72, "nothing fetched; pages.json left unchanged")
+        return
     if PAGES_OUT.exists():  # a section that came back empty keeps yesterday's stories
         try:
             old = json.loads(PAGES_OUT.read_text(encoding="utf-8"))
