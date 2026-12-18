@@ -1,6 +1,174 @@
 {
-"updated": "2026-12-17T07:09:27+00:00",
+"updated": "2026-12-18T03:37:56+00:00",
 "items": [
+{
+"id": "2026-12-18-briefing",
+"kind": "briefing",
+"date": "2026-12-18",
+"model": "gemini-flash-lite-latest",
+"title": "Today in tech: Windows updates, AI upgrades, and device leaks",
+"dek": "A look at the latest updates from Microsoft, Google, Anthropic, Samsung, and security alerts.",
+"sections": [
+{
+"h": "Microsoft offers Windows 11 update fixes",
+"p": "Microsoft has offered mitigation steps for users experiencing Windows 11 update installation failures, including suggestions for updates failing at 99 percent. These steps help users resolve frustrating system update roadblocks on their computers.",
+"sources": [
+{
+"t": "Microsoft offers mitigation for Windows 11 update install failures",
+"src": "Neowin",
+"url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZm5XQTlXZjlkTTRjODI2c0pLbkdWVzZPanl2eGZ6SmRvOGNhWmhicW1QM3ZIM25NZkFUYmM1dkZUaERzMnlhU3NGaTNmbkE0WGYyaWxqRi1KMnFIOFpiamo4MzNnY0txTGlldXR2ZWhuMXhaMFNBaG9ORFhtc2dfWDZVYy1Na1dVQjhFMGgydWlSVGJ1bDR5aDJGOA?oc=5"
+},
+{
+"t": "If Your Windows 11 Update Fails at 99%, Microsoft Suggests a Reinstall",
+"src": "TechPowerUp",
+"url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMFA3OTI2YjFfajJ0VUIxUW51aWFzVE1PLTNkcUthRzlJaC1oejZxQWNnX1IxOC05eElPRmdwdTEyMWhxSk9TZzNuWkZROTVQTGNFUDB4WGZqeWhkVnJXcmhrM0ZvRGlQWktXaVg1RXNZcGtEcVdzQ2dSNnBMUG5jOVJfR3JYb2lPV0FLck01RnByNHVzTFhPbkUzTnFTMFlfbktCNTdn0gGrAUFVX3lxTE1zZXUxSnRpZHJNMC1nU3lndjYwc0RNNHNPQVZtMGpKQ0NrbXJzQWFaeldEMl8xX2pEN243dW1NQUVOWWxaM2dmVXJra0tPMnNqOUxuaGNuY0RJb2tsYUp5NDV1eExlYlUzcW05OW1xX01xelhpYlB6NzVBcV9OMFpRdU0tMjl6ME12aVp1STZRMUZFMjRQY2ZkWktzdlN4RTNIVFRTVXM3RE5nYw?oc=5"
+}
+]
+},
+{
+"h": "Anthropic updates Claude with voice and languages",
+"p": "Anthropic has updated its Claude assistant to include voice commands and multilingual support, making the AI more useful for everyday tasks. These additions expand how users can interact with the AI across different languages and hands-free scenarios.",
+"sources": [
+{
+"t": "Anthropic makes Claude more useful with voice commands and multilingual support",
+"src": "The Indian Express",
+"url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQVnViQXFfVjIyYzRQUGxXYnBPMjlpZlJCVW9ETG9HUTlaWE14MC1TckNFZGpJQ1ZNRGR2cWQxMjNldkJLZ2xaMFJGTHozNHNQLWVwdV90R1lISDFTTERlWlF4a0M2b0ZiOEFZZkl1ekx0eFE0U0dJNkxGYVhXTEJoUHVacmhjanFmS0E3UVA3ZnV3SzQyNjV5amhLSlZ4N25TaGFwRl8xM0c3RmZSVFVZSEo4T1ZPUDJFQU1WQURDNVh6Q3libXA4UzB1dmhRUVNCcWc0UHNvWEVIMVNqZlpRSkN4YjZBQk1pekFlakp6ONIB9gFBVV95cUxQRnZzcWtzS2tKeV9PRlRpWUFPc3FKaVJJSS1FOGJtS3ZkU3RoMU1TeXJaQXJXZFFidjEtNFQ2ei1hVXpSd29IT1Jid05WZXBVN2ZrQmxGSVJqaFJiQm4xMnFjLVZSR2Q1WDdOU2lwYXdIMlc3dC13N2VNdlhyMFd4TDI1SjBxV2FBUUpVVmFKWW92cjhUNUJuVkptQnRKUDlxSUJ4cnIyRTdEbWViZXdEYlZwR1RFbk05R2hnVDZsZGR4TVBrVEV5MC1ud201UmI2Z3l2YTVPOFpqTUNzeTNOdGprOFYyMXk4dUdxMGc5SG9uUTZCT3c?oc=5"
+}
+]
+},
+{
+"h": "Google works on Pixel fixes and features",
+"p": "Google is reportedly fixing a major issue with the Pixel 11 Magic Capture feature. Meanwhile, Android 18 Beta 2 is preparing new tools like Pixel HiLight functionality and options for forgotten PINs.",
+"sources": [
+{
+"t": "Google is fixing a major issue with Pixel 11 Magic Capture",
+"src": "Mashable",
+"url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQcmlBUUx5aC0ydkhiazVlZnFWN2dSZ0lxU0tORjE4WEg1alVCOWVZWXFKQllCRlR6eWd5X0dMdmhZbnRjMkJBUXpUdGh0ZVdENElSS1k3dWU5U3RlM2xyM09CN1RhU09IYVlaUTlMSGRTeW9OOHd5Zkhvd1JIemU0QzNPN1k?oc=5"
+},
+{
+"t": "Android 18 Beta 2 prepares new Pixel HiLight functionality, tools for forgotten PINs, and more",
+"src": "Android Authority",
+"url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE55Q29IemVKeE1lT0VITHp3SDV1MnRBZ2VEOVM0RVhOQUZqX3hsZWtpcWs0LXVSVVR6UExyYVJVU0FUZUh0cVV4eVZsYTIyaXN5U2oxR1lyT0g4Vlh3UFRicEJnNW9HUGpjTDVFTDZudDVIMkRjOWo5Tg?oc=5"
+}
+]
+},
+{
+"h": "Samsung Galaxy S27 Pro details leak",
+"p": "The dimensions and screen size of the upcoming Samsung Galaxy S27 Pro have reportedly leaked via production CAD files. These early leaks give us an early look at what to expect from Samsung's future hardware designs.",
+"sources": [
+{
+"t": "Samsung Galaxy S27 Pro dimensions and screen size leak via production CAD files",
+"src": "GSMArena.com",
+"url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPU1FBbTRFM05wU2MtWVRQU3lNcldPNEJVdVJvRWQ0VldzTXRCR21PYTZIRUFHcTFoVlI3V2hFVDNQX2FlQnN2ejZhRXl4RDEtbTJ6OHZtY2lYVWZsNWZwVExkS0JzYmhqVzZlamd0SEdQRDBabXNQelNSZE85WUVlRW5Jekh5cllyMkZXMHA0LWxuQnFtdUpzVjhJU0U4c3NxMDk0NmgxYTFEYnBtdHl1bTlVLVZzdnNELWfSAbYBQVVfeXFMTTZtVGVtU0hvNTh4MkM1cGhicERYV0Fmcmo2MkRTZm9rSG5vdS1wTjdYUTdEODE5SE5jYUxKU3Q1eGxVSDM2YVN2NHY2aW9GWnlTdzNQbW5CVFNsZ25RemNKX2FCY215bURtd3lwdnF1RmwwSTlkNGNKMklTRTgyQ1FIUFRsc0h5YUhudXBpYUlZMGtqNmE4V0w3UEFnX21uaWhyZENXS2ZRRjFsNW1OQXh6eG1kZVE?oc=5"
+}
+]
+},
+{
+"h": "US State Department takes systems offline",
+"p": "The US State Department has taken multiple computer systems offline amid concerns over a cyber breach. This cautious step highlights ongoing security challenges faced by government networks.",
+"sources": [
+{
+"t": "US State Department takes multiple computer systems offline amid cyber breach concerns",
+"src": "Anadolu Ajansı",
+"url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNU1ZTempJTDVLVVI5UGlxZnN2eUZucEhLeW91WWpIMWxKNVoxMDdMRnlrVVdSaDRXZ1dzcmh2WTdQQVVnd1RVSXNFU2hOd1hGTVpXX1NhMUJJcFhJNHN0aEJJODE3NWxpSTBLZmhDanVoNk9aOHB2b0FFUk5CTDN4T3VjbW03WGVKMjhlYWpIOUptcXVGX1ZQTXJsemtCMGpBMzJoekVYano3ZEtxbGxJbDN1V01idGE3UW9WRkE2SnJkc05zeVRB?oc=5"
+}
+]
+}
+]
+},
+{
+"id": "2026-12-18-explainer",
+"kind": "explainer",
+"date": "2026-12-18",
+"model": "gemini-flash-lite-latest",
+"title": "Explained: Silicon Qubits With Moving Electrons",
+"dek": "Learn how a fresh approach to manipulating quantum bits could change the future of powerful computers.",
+"sections": [
+{
+"h": "Understanding Silicon Qubits",
+"p": "Quantum computers promise to solve complex problems much faster than traditional computers. Instead of normal bits that are either zeros or ones, quantum computers use quantum bits, or qubits. These special bits can exist in multiple states at once thanks to the strange laws of quantum mechanics. Silicon has become a popular and promising material for building these qubits. This is largely because the global semiconductor industry already knows how to manufacture silicon chips cheaply, reliably, and at a massive scale."
+},
+{
+"h": "The Challenge of Control",
+"p": "Building a quantum processor is only half the battle. Controlling individual qubits inside the processor is notoriously difficult. To perform accurate calculations, scientists must precisely manipulate the state of each qubit without accidentally disturbing the others around it. Doing this in a silicon environment has historically required complex physical wiring and intricate control mechanisms packed tightly onto the chip. As researchers try to scale up and build larger quantum processors with thousands or even millions of qubits, this dense wiring creates a major engineering bottleneck."
+},
+{
+"h": "Moving Electrons to Make Magic",
+"p": "A new method focuses on controlling silicon qubits by physically moving electrons across the chip. Instead of relying entirely on fixed control lines for every single qubit, researchers are developing techniques to shuttle electrons around the silicon structure deliberately. As the electrons travel through specific pathways, their quantum states can be manipulated, interacted with, and read. This clever approach reduces the need for complicated static wiring, opening up cleaner layouts for future quantum processor designs."
+},
+{
+"h": "Why This Matters for the Future",
+"p": "Better control mechanisms bring practical quantum computing one step closer to reality. While quantum technology remains largely confined to research laboratories and specialized industrial environments, ongoing hardware innovations lay the groundwork for future commercial viability. Technology companies continue to invest heavily in quantum research, planning major showcases where these next-generation systems will sit alongside artificial intelligence and advanced storage solutions."
+}
+],
+"sources": [
+{
+"t": "A New Way To Control Silicon Qubits With Moving Electrons",
+"src": "Quantum Zeitgeist",
+"url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBiNjQ2Yk1FNGtkRTh6RFZqdFVRNTNvYXlNYUhlOFhVNHBBRkdrVTc1Zl9HbFpUVlIwOUo2ZU9ycGl5WnJaejVVSTliQmlUcVlVS08xU3REY1dlcWszYWstSE1CTVh0eERNeTRacE85OGx3SG1FdEwyeVZn?oc=5"
+},
+{
+"t": "Toshiba To Showcase Quantum, AI And Storage At CES 2027",
+"src": "Quantum Zeitgeist",
+"url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9ZQktPa2liSVg5ZzFzOTdwUGRhczNNcVZ1VWZrZzRHSFB4dVVublFOUmhIajk0NDVzekRBYjY3alNJSGplY0JqZ2daZzRSMHMxSHBPZ2d3ZjA2cHp5SFRFUVVsSHFHOFotMVAzQWFnTlVvTWdC?oc=5"
+}
+],
+"reel": {
+"hook": "What if moving electrons inside silicon is the secret to quantum computers?",
+"scenes": [
+{
+"voice": "What if moving electrons inside silicon is the secret to quantum computers? Quantum computers promise to solve complex problems much faster than normal computers.",
+"onscreen": "Moving electrons in silicon",
+"visual": "Icon of a computer chip with glowing pathways"
+},
+{
+"voice": "Instead of normal bits that are zeros or ones, they use quantum bits, or qubits. These can exist in multiple states at once.",
+"onscreen": "Qubits hold multiple states",
+"visual": "A bit flipping between zero and one, transforming into a glowing qubit sphere"
+},
+{
+"voice": "Silicon is a popular material because the semiconductor industry already knows how to manufacture silicon chips cheaply and at a massive scale.",
+"onscreen": "Built on cheap silicon",
+"visual": "Stack of microchips multiplying on screen"
+},
+{
+"voice": "But controlling individual qubits is difficult. Scientists must manipulate each qubit without disturbing others, which traditionally required complex wiring.",
+"onscreen": "The wiring bottleneck",
+"visual": "A dense web of tangled lines over a processor chip"
+},
+{
+"voice": "A new method solves this by physically moving electrons across the chip. As electrons travel through specific pathways, their quantum states are manipulated.",
+"onscreen": "Shuttling electrons across chips",
+"visual": "An electron glowing and moving smoothly along a designated track"
+},
+{
+"voice": "This clever approach reduces the need for complicated static wiring, opening up cleaner layouts for future quantum processors.",
+"onscreen": "Cleaner layouts ahead",
+"visual": "Tangled wiring disappearing to reveal a neat, simple chip design"
+},
+{
+"voice": "Want the full story? It's on Byteside, link in bio. Follow for a new explainer every day.",
+"onscreen": "Full story: Byteside · link in bio",
+"visual": "End card: Byteside logo, the site address and an arrow pointing up to the profile link"
+}
+],
+"cta": "Want the full story? It's on Byteside, link in bio. Follow for a new explainer every day.",
+"caption": "Discover how moving electrons through silicon is changing the future of quantum computing.\n\n📰 Daily tech news on Byteside, link in bio.",
+"hashtags": [
+"quantumcomputing",
+"siliconqubits",
+"technology",
+"computers",
+"science",
+"innovation",
+"semiconductors",
+"futuretech",
+"physics"
+],
+"seconds": 52,
+"model": "gemini-flash-lite-latest"
+}
+},
 {
 "id": "2026-12-17-briefing",
 "kind": "briefing",
