@@ -1,6 +1,163 @@
 {
-"updated": "2026-12-18T03:37:56+00:00",
+"updated": "2026-12-19T06:06:57+00:00",
 "items": [
+{
+"id": "2026-12-19-briefing",
+"kind": "briefing",
+"date": "2026-12-19",
+"model": "gemini-flash-lite-latest",
+"title": "Today in tech: Deloitte data breach exposes employee details",
+"dek": "A look at major security breaches, new AI developments, and hardware updates from the tech world.",
+"sections": [
+{
+"h": "Deloitte data breach exposes hundreds of thousands of employee records",
+"p": "A recent filing shows that a data breach at Deloitte exposed the payroll and banking details of nearly 390,000 employees, according to reports. Security incidents like this highlight the ongoing risks large organizations face regarding sensitive employee data.",
+"sources": [
+{
+"t": "Deloitte data breach: Payroll, banking details of 390,000 employees exposed",
+"src": "NewsBytes",
+"url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONndLel9EajJaX3phY0NnU21qTVJoUWpNamhHUjVkZGRKNXdCcUMzallUTnFVbnhhbklkUkNLUzZ5UWFMUWdHTlY2aUp2ZG1XRm8yS3N5UEk4YVkyV3c3Z21PT2pSNW0zd2oyNldQUnZMRVFaNVdPMURYUFVkNnIyRkpILTRJOUEyRWZlOTlOTm5fS2ZHMk9GVjJwaG5JcWlXTlg2a1ZsOExqTDdMUTEwY0VzaGVYWTkwVnc?oc=5"
+},
+{
+"t": "Deloitte breach exposed payroll data of nearly 390,000 employees, filing shows",
+"src": "CEO Economy",
+"url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTFNZVEY4aUJyVHd4ZlQtd0JTcnRLT2NaaURKRl9URzU2aW45R0FwVDZaMm5TN1Q1VzBtZ243UHVoOWVHaG9VREtJTGEzRkdsMV9lWHdWdWdjd1FrcnFRYUhOQm5kMjhISzc4SGhDQVRheTAxaENtOWtSWTFGZ3hWR1V6eU1Sa1pUX09MM2N4S1F6bkdwMWxjeVBIaXpqVE1Ba3dV?oc=5"
+}
+]
+},
+{
+"h": "Google releases Gemini Helium for high-volume AI workloads",
+"p": "Google has released Gemini Helium to help manage high-volume artificial intelligence workloads. This release aims to improve efficiency for demanding AI tasks as adoption continues to grow across industries.",
+"sources": [
+{
+"t": "Google Releases Gemini Helium for High-Volume AI Workloads",
+"src": "Unite.AI",
+"url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPcnptZE1QVW9UR3F2cWItSVZTcUNiZmowaUpqaHl1bWV6MGlmTlZlNGxfYmhwMk1OWTVxamp3OGpXMDIwdW5lVEduR2pWaGs1WXhBWWZUZHRHd1NrcEVuTHRmZl9QdGdGaS04QW9hNjkxLXR5MEQ4ZzAyck9XamtaTDhGOERQLUE?oc=5"
+}
+]
+},
+{
+"h": "Samsung and Nvidia partner to bring HDR10+ Gaming to the cloud",
+"p": "Samsung and Nvidia have teamed up to bring HDR10+ Gaming support to cloud platforms, according to recent reports. This collaboration is designed to enhance visual quality for cloud-based gamers.",
+"sources": [
+{
+"t": "Samsung and Nvidia team up to bring HDR10+ Gaming to the cloud",
+"src": "GSMArena.com",
+"url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZWQzTG9JX29VanRaQVprWG5HOHBpVjJnVlFqTGRLNVAyejhlT2Z6UFNfTEdLaVNBZWc5WEdIU29BNTlDVFR5NlRMTWFNRndlb0E4eTlJck5sLTFuT2FkNk15LUUwX2wxV2dEVHVSZzdRVXN1Nlp5NVBzNjdKaDhfVWM4VnFSQVlUQkstYU5fQXVsazVvb2lKVG9wRWlXU1JhQ2xV0gGfAUFVX3lxTE9wVjlsN1dZcVNDSjR3dlEza2ljQkpiUUo3Yy1ORkNmWFJrbXZKeGtJejF5NGN4SVc4RkNwTlUzV0FLS3V3NjZnTHNJWUJuLXhvWUlvb05oakUzLUotaWZiZlZZMzlCbWp5SzRBdGpSX0FnZHZqSWRaTlg4LV9DMmJoT2pNZktUOTRqbkpJeGxnZWRXV2l1OWZDcVRWU3FfNA?oc=5"
+}
+]
+},
+{
+"h": "Google DeepMind researcher resigns over safety concerns",
+"p": "A Google DeepMind researcher has reportedly quit over safety fears regarding artificial intelligence development. The departure brings renewed attention to ongoing debates about safety protocols within the AI industry.",
+"sources": [
+{
+"t": "Are we heading towards an ‘AI Chernobyl’? Google DeepMind researcher quits over safety fears",
+"src": "The Statesman",
+"url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNUFBtaW4tanFSMnB3b0pGUWdUUnQ0S0VVcXZTcGprRUdUbFE4Y2JQcFY2MExmcHhOUGpkS0tMd0lzTVh5YUw3Yi1tamFfMHhMaGFseTNLWWxYdG96WVByRG5uMGk0Z1JfRmhhMXhxbC1IRndPRkp2Uk9sRS1yNnVFeWw1aTZIU0pKVjl2d3hvSWo0eDNBcU1XeXV5UXVVdU5KdnRZaDV3eU5YWXBvREQ3YjlDUzFPZHpfNXdvRnVaYlRjdDRTS2RwMU5iaF9kUdIB0wFBVV95cUxOMmJtTEJySElMYWJ6MXM3ZGg3SHJhR3M4ZzBrX1NqamJPcU1XZFc3dGNqVVRyYTV5YnhyaGxkMEdvS0FIXzBTODZwVjduNFpCVlBvczU2ekxVeEJaazh3bHFjaEI5RHlldmFRQzhBTVBib0pNQ2loSjBoMUEwY0hZSDNQcnNIZ3RhampfQXc3YmVKbXUzSVFRWXdfNmhzak82OHlWZ0pNYU5ZdlgwXzJIUGVaTElpSDdLUUJrNTdmWThLVVd5bms4UWFKamZRWHJHWFFV?oc=5"
+}
+]
+},
+{
+"h": "Sony revives classic Walkman-era headphones",
+"p": "Sony has revived a lightweight wired headphone model 47 years after the original Walkman era, with the new version quickly selling out. The retro release shows the enduring appeal of classic audio gear for everyday listeners.",
+"sources": [
+{
+"t": "Sony Revives Walkman-Era Headphones 47 Years Later: 38g Wired Model Sells Out",
+"src": "BigGo Finance",
+"url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9xS3dQVUpyMngtc3hjalJhMXo0NlNVb1A2blg2cXdsNGs4djlocUYxUHNEOF9WVldPekU1SEJEMHIxUG1ZblBUZ2MtbWNNQjVYbGpBTXlBcmRER3oxNk5haml6SVdiejU5NHdTWWU1UlFYVDM3Wmc?oc=5"
+}
+]
+}
+]
+},
+{
+"id": "2026-12-19-explainer",
+"kind": "explainer",
+"date": "2026-12-19",
+"model": "gemini-flash-lite-latest",
+"title": "Explained: High-Severity Browser Vulnerabilities",
+"dek": "Learn how software flaws in web browsers can put your digital assets at risk and why timely security updates matter.",
+"sections": [
+{
+"h": "What is a browser vulnerability",
+"p": "A web browser is the main window most people use to access the internet. Because browsers handle complex code, graphics, and interactions every time you visit a website, mistakes or gaps can sometimes slip into their underlying software. These software flaws are known as vulnerabilities. If bad actors find these weak spots, they can potentially use them to run unauthorized code on your computer, view your private data, or cause other security issues."
+},
+{
+"h": "The risk to digital assets",
+"p": "When security researchers or tech reports label certain software flaws as high-severity, it means those weaknesses could lead to serious security breaches if left unaddressed. Recent reports indicate that several high-severity vulnerabilities discovered in the Chrome browser could enable attacks specifically targeting crypto wallets. Because web browsers often connect to digital finance tools and extensions, attackers look for ways to exploit browser flaws to access sensitive financial data or personal credentials stored within the browser environment."
+},
+{
+"h": "Why timely updates matter",
+"p": "Software companies regularly release security patches and updates to fix newly discovered flaws before bad actors can exploit them. Keeping your browser updated to the latest version is one of the most effective ways to protect your personal device. When tech companies issue warnings about high-severity security issues, they usually deploy fixes quickly to secure user data and prevent potential exploits from spreading."
+},
+{
+"h": "Staying safe online",
+"p": "Protecting your information requires a few simple habits. Always allow your browser and operating system to update automatically so you receive security fixes as soon as they are available. Be cautious when interacting with unfamiliar web extensions or clicking links from untrusted sources, especially when dealing with financial services or crypto wallets. Simple digital hygiene helps keep your personal details secure against emerging online threats."
+}
+],
+"sources": [
+{
+"t": "Five High-Severity Vulnerabilities in Chrome Could Enable Attacks Targeting Crypto Wallets",
+"src": "BigGo Finance",
+"url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9vd1VQVmV3UzZjYWhrem5SUGpOOWM0bGE1RFpsakZ2UnhpZGMzaTBQUjRvOS1XVjlaTlZIWHY0aG9CUmFiVUNvV3ppMXRTLVhRVlJFZ0ltUkNuN0xQb21oVHN5NktPbldzaFdicktPV2VPbFVWSnc?oc=5"
+}
+],
+"reel": {
+"hook": "Could your web browser be putting your crypto at risk?",
+"scenes": [
+{
+"voice": "Could your web browser be putting your crypto at risk?",
+"onscreen": "Browser risks?",
+"visual": "A web browser icon with a glowing warning symbol."
+},
+{
+"voice": "Browsers handle a lot of complex code every time you visit a website. Sometimes, mistakes slip into the software, creating weak spots called vulnerabilities.",
+"onscreen": "Hidden software flaws",
+"visual": "Code lines scrolling down with a red bug icon appearing."
+},
+{
+"voice": "When bad actors find these weak spots, they can run unauthorized code or view your private data.",
+"onscreen": "Private data at risk",
+"visual": "An icon of a lock opening with a shadowy figure silhouette."
+},
+{
+"voice": "Recent reports show high-severity flaws in Chrome could enable attacks targeting crypto wallets and sensitive financial data.",
+"onscreen": "Crypto wallet targets",
+"visual": "A crypto wallet icon connected to a browser window with warning pulses."
+},
+{
+"voice": "That is why tech companies release security patches and updates to fix these flaws before hackers can use them.",
+"onscreen": "Security patches arrive",
+"visual": "A shield icon appearing over a software update progress bar."
+},
+{
+"voice": "Always allow your browser to update automatically and stay cautious with untrusted links and extensions to keep your digital assets safe.",
+"onscreen": "Update automatically",
+"visual": "A checkmark appearing next to an auto-update settings toggle."
+},
+{
+"voice": "Want the full story? It's on Byteside, link in bio. Follow for a new explainer every day.",
+"onscreen": "Full story: Byteside · link in bio",
+"visual": "End card: Byteside logo, the site address and an arrow pointing up to the profile link"
+}
+],
+"cta": "Want the full story? It's on Byteside, link in bio. Follow for a new explainer every day.",
+"caption": "Learn how browser vulnerabilities can impact your digital assets and why timely updates are crucial for online safety.\n\n📰 Daily tech news on Byteside, link in bio.",
+"hashtags": [
+"browsersecurity",
+"cybersecurity",
+"cryptowallet",
+"technews",
+"softwareupdates",
+"onlinesafety",
+"digitalsecurity",
+"techexplainers"
+],
+"seconds": 43,
+"model": "gemini-3.5-flash-lite"
+}
+},
 {
 "id": "2026-12-18-briefing",
 "kind": "briefing",
