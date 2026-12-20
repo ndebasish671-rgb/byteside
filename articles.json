@@ -1,6 +1,193 @@
 {
-"updated": "2026-12-19T06:06:57+00:00",
+"updated": "2026-12-20T06:11:29+00:00",
 "items": [
+{
+"id": "2026-12-20-briefing",
+"kind": "briefing",
+"date": "2026-12-20",
+"model": "gemini-flash-lite-latest",
+"title": "Today in tech: AI advancements and Windows updates",
+"dek": "A look at new artificial intelligence tools, cybersecurity breaches, and recent software changes.",
+"sections": [
+{
+"h": "Google's Cogentic claims new math proofs",
+"p": "Google's Cogentic reportedly claims to have found new math proofs across six different fields. This highlights the growing capability of AI systems to tackle complex theoretical problems.",
+"sources": [
+{
+"t": "Google's Cogentic claims new math proofs across six fields",
+"src": "AI Weekly",
+"url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPOEp6QzYwVUhERFNuQ1FJQll0YzBOVnJDV3dSR2V0c2JMY01BR2cxcVdQN3FZdFd6U0hKYUhrT0tzak9id2czWGRnRnBpSmI3Y19uRjVocnRkSFE0a2lPdmtiSGVVQUZISHR1d0k2VS1QNjlkNVlNTW05YU85N1JTdTA4bGVDc1NPVDRaSw?oc=5"
+}
+]
+},
+{
+"h": "Windows 11 laptops wake up faster",
+"p": "Microsoft says its old hibernate rule was not serving people well, so Windows 11 laptops now wake up faster and are less likely to lose battery in sleep mode. This change makes daily laptop use much more reliable for everyday users.",
+"sources": [
+{
+"t": "Windows 11 laptops now wake up faster and are less likely to die in sleep, as Microsoft says its old hibernate rule \"wasn't serving people well\"",
+"src": "Windows Latest",
+"url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPQ1libGRRV0RSSkVQRUtDenNucHlsUlk3ZzNveno3ZDBXZ1BITjdqWHYybWhwU21OMElkbW4zLUk1TGJnbDU4V0FHTFplb1dQNGZDNWd6cUZkOXVUYllzT2lkczRCb2o2aG5ZUmpkQWY4YUpIVDd0dUdZUmRESlZaeHgxdDQza1cxbUJtbmVvT0p0OEtBeEVWUVF5eGZMMlpSSm9zd2FtRm1VVWx4WllvQlpXRnIxdHdYV2ttQS1ESG1ZOUtMTUJmSzVOd0NSei1kZUtTZjVJTzZ6d0xONGxaZ0JCaXQ5WWQ4SFFxbS1lck42SkNxNDJRRmRhNDJvbjFwQURxSlc0bTRhNC13ZGNF?oc=5"
+}
+]
+},
+{
+"h": "AI hacking surges and causes concern",
+"p": "Reports indicate that AI hacking has surged significantly, prompting CEOs to hire negotiators. Cybersecurity breaches are also affecting organizations like the US DOJ and businesses in Hong Kong as AI lowers the barrier for attackers.",
+"sources": [
+{
+"t": "Breach Roundup: US DOJ Blames AI Attacks for Outage",
+"src": "BankInfoSecurity",
+"url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQeURqaVJYdVRpd3gwbXl2MXRWVGhYRGVmRzdDSUVlTldfNkI3ZWRhSXJMMVZiUFU2NVAxRloxY1dDMnB1OGNhRHJ5bTAwQzU1NkRsWnF1SGdLWDJWTFBmMHQ2aW15YW1wNkVUREg5a2lfNEQxdFcxWjU0TngyUXR1MUtRVlNhWkJvRFNEdjh1QjFWWkdjUmc?oc=5"
+},
+{
+"t": "Hong Kong cyberattacks show how AI has lowered the bar for hackers",
+"src": "The Business Times",
+"url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTENOODhKSGMtTFVrdm9fWDZGUk9qQlhfQWhfRzFTZTA1bjNZT2hPUzRJby13b3ZsS1JKemZ4cG14SEJVdF9razItaFlJMmpycldPUk12TnBZeGZFVngzTllGU2tNX0cxalBQNGNULWxrU3A1dUpYbUR2WjBKNUNZZEZtMm5CTDFiZko4OXdqYlI4SHFPbFVZN24yUklYZUpHaVoyZEFtQnNnd1JnakdUOEl6Sm45T3c?oc=5"
+},
+{
+"t": "AI Hacking Surges 91 Times, Prompting CEOs to Hire Negotiators - 조선일보",
+"src": "조선일보",
+"url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNb0R5MGNEeVV5M0x5el9SVEdpMm1Sb1I1N3BpWnFXNkVzUnZLWDNsZmVOUHVKa0QyYzZGaURiSDFEcUxsWEFIb215WGhBMkxlTEZfYW92eEE3dThuSTlaLWZGU3dqQ2ZURmdDeTc1cVRwajc0M04weWxwODdzNHFWQi11YnZob0p5b1NwZFJ3?oc=5"
+}
+]
+},
+{
+"h": "Anthropic's Claude generates biological hypotheses",
+"p": "Anthropic's Claude has reportedly generated 270 new biological hypotheses, shaking the scientific community. Such tools could eventually accelerate research and discovery in biology.",
+"sources": [
+{
+"t": "Anthropic's Claude shakes science with 270 new biological hypotheses",
+"src": "Ynetnews",
+"url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE80UFQ1LU00Y25BbzJ4THhlMjJIRTlkVDh1ck1JOGMwakF4V01hUkNmakJLOVh4QU9zZ21TM2hXTmhrNUtTdDFnRVRFaEhZdkxrMndXUEpuYUhJQ3p2MDFUMUMxd2dXcUxqb3c?oc=5"
+}
+]
+},
+{
+"h": "Deadline for Apple's Siri AI settlement",
+"p": "Users have four days left to claim their part of Apple's 250 million dollar Siri AI settlement. It is a good time to check eligibility if you are a customer.",
+"sources": [
+{
+"t": "You Have 4 Days Left to Claim Your Part of Apple's $250 Million Siri AI Settlement. Here's How",
+"src": "PCMag",
+"url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWmZpQi0tWnRBdWxpUGQzLUdtNUVGT200LWViaEVMbGM3T2kwT3FvNGhtTlRxb25adjJvMFI4cFJCam9PeFUxLVlDMFRhdzNUVGk5RjI2dFFxM2VOb2ZqV0taSmo2cXV1aEtFOFhDTFdWQWhhZWU1a3Y3ZjVyTEJDS1JNcFF1MG5uUUtoeFdrOUdib2Zzd1N4QmY4Z0pFZExwUkszdw?oc=5"
+}
+]
+}
+]
+},
+{
+"id": "2026-12-20-explainer",
+"kind": "explainer",
+"date": "2026-12-20",
+"model": "gemini-flash-lite-latest",
+"title": "Explained: AI Agents",
+"dek": "Discover how automated software helpers are changing tasks from bookkeeping to stock trading, and why experts are watching them closely.",
+"sections": [
+{
+"h": "What are AI agents?",
+"p": "Artificial intelligence has moved past simply answering questions in a chat box. Today, systems are evolving into what the tech industry calls AI agents. These are software programs designed to carry out multi-step tasks on their own. Instead of just writing a single sentence or generating an image, an agent can take a broad goal, break it down into smaller steps, and use various tools to get the job done."
+},
+{
+"h": "Real-world uses in business and finance",
+"p": "These automated helpers are starting to handle complex chores that usually take humans hours. For instance, reports indicate that a tool called SkyDive can cut a ninety-minute bookkeeping job down to just two minutes. People are also experimenting with letting these systems manage personal investment portfolios. By processing large amounts of data quickly, these agents can execute financial strategies and sort through administrative work much faster than traditional methods."
+},
+{
+"h": "New challenges in security and defense",
+"p": "While these tools offer impressive speed, they also introduce new risks. Recent security reports from the US Department of Justice blame AI attacks for a notable outage, and cyberattacks in Hong Kong show that automated tools have lowered the technical barrier for hackers. Furthermore, reports highlight a massive surge in AI-driven hacking attempts, prompting many chief executives to hire special negotiators. Security researchers also found that altering environment levels can significantly impact how these agents handle attack objectives."
+},
+{
+"h": "Why it matters to everyday readers",
+"p": "AI agents are moving quickly from experimental laboratories into everyday software applications and workplaces. As these tools become more capable of acting independently, understanding what they can and cannot do safely is becoming essential. Whether they are balancing books, managing money, or posing new cybersecurity hurdles, these automated systems are reshaping how we interact with technology every day."
+}
+],
+"sources": [
+{
+"t": "OpenAI's SkyDive Cuts a 90-Minute Bookkeeping Job to 2 Minutes — and Ranjan Roy Says That's the Real Clue",
+"src": "BigGo Finance",
+"url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBwMS1Yd2RGc2xHdjZpdmMyM3I1ZjZ4QnU1Uml1UU1DZHY2M3d0d2Q1NG1mLXVncERYejZRd0psOWl0QXhWTWM4MnFMRm56bW1CZl83NDhaQm56MmM?oc=5"
+},
+{
+"t": "Endless NetHack Level Cut AI Agents’ Attack Objectives by 21%",
+"src": "TOKENPOST",
+"url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9uUVhMS1k5QzRYQnZ4Tlp2M0Vwc1RucFd4SVVkUXZnZlhZRDVidzN2OF9rZVI0MWxxbDJNa25mREkwanlzcXpiRkFJT3l0V0ZKV3JKLXVqZmR2aUU?oc=5"
+},
+{
+"t": "Breach Roundup: US DOJ Blames AI Attacks for Outage",
+"src": "BankInfoSecurity",
+"url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQeURqaVJYdVRpd3gwbXl2MXRWVGhYRGVmRzdDSUVlTldfNkI3ZWRhSXJMMVZiUFU2NVAxRloxY1dDMnB1OGNhRHJ5bTAwQzU1NkRsWnF1SGdLWDJWTFBmMHQ2aW15YW1wNkVUREg5a2lfNEQxdFcxWjU0TngyUXR1MUtRVlNhWkJvRFNEdjh1QjFWWkdjUmc?oc=5"
+},
+{
+"t": "Hong Kong cyberattacks show how AI has lowered the bar for hackers",
+"src": "The Business Times",
+"url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTENOODhKSGMtTFVrdm9fWDZGUk9qQlhfQWhfRzFTZTA1bjNZT2hPUzRJby13b3ZsS1JKemZ4cG14SEJVdF9razItaFlJMmpycldPUk12TnBZeGZFVngzTllGU2tNX0cxalBQNGNULWxrU3A1dUpYbUR2WjBKNUNZZEZtMm5CTDFiZko4OXdqYlI4SHFPbFVZN24yUklYZUpHaVoyZEFtQnNnd1JnakdUOEl6Sm45T3c?oc=5"
+},
+{
+"t": "AI Hacking Surges 91 Times, Prompting CEOs to Hire Negotiators - 조선일보",
+"src": "조선일보",
+"url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNb0R5MGNEeVV5M0x5el9SVEdpMm1Sb1I1N3BpWnFXNkVzUnZLWDNsZmVOUHVKa0QyYzZGaURiSDFEcUxsWEFIb215WGhBMkxlTEZfYW92eEE3dThuSTlaLWZGU3dqQ2ZURmdDeTc1cVRwajc0M04weWxwODdzNHFWQi11YnZob0p5b1NwZFJ3?oc=5"
+},
+{
+"t": "I Let AI Agents Manage My Portfolio. Here’s How They Did.",
+"src": "WSJ",
+"url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQREQwczVyV2ZHTVlPc1VBSTM2SlRoMUlQLUktQ1QwN1k4d01rZ3JWWWFzcjJtMzltMjRZMmNXRWJpOXlfOEFzUmxVQ1g1OWNSdExySzIzc1RubTRVZTZCM0ZncGdqZWJwQ09ZTnVTeEVsSXlKVGFKWFU4d1JIQVRmbjlvTW5FOF9jOWotUWh6OUNrc1Voc0hv?oc=5"
+}
+],
+"reel": {
+"hook": "Can software now do your job on its own?",
+"scenes": [
+{
+"voice": "Can software now do your job on its own? Artificial intelligence is moving past simple chat boxes.",
+"onscreen": "Beyond simple chat",
+"visual": "A chat bubble morphing into a robot icon with glowing gear details."
+},
+{
+"voice": "Meet AI agents. These software programs take a broad goal, break it down, and finish multi-step tasks alone.",
+"onscreen": "Multi-step tasks alone",
+"visual": "A checklist icon where items tick themselves off automatically with arrows."
+},
+{
+"voice": "In business, they handle complex chores. One tool called SkyDive cuts a ninety-minute bookkeeping job down to just two minutes.",
+"onscreen": "Bookkeeping in two minutes",
+"visual": "A stopwatch speeding past numbers next to a ledger icon."
+},
+{
+"voice": "People are even letting these systems manage personal investments by processing large amounts of data quickly.",
+"onscreen": "Managing investments fast",
+"visual": "A rising line chart with data bars shifting rapidly in green."
+},
+{
+"voice": "But this speed brings new security risks. Reports show automated tools have lowered the technical barrier for hackers.",
+"onscreen": "New security risks",
+"visual": "A shield icon with a pulsing red warning light."
+},
+{
+"voice": "As these independent tools enter everyday software, understanding what they can safely do is becoming essential.",
+"onscreen": "Understanding safe AI",
+"visual": "A magnifying glass moving over a digital brain diagram."
+},
+{
+"voice": "Want the full story? It's on Byteside, link in bio. Follow for a new explainer every day.",
+"onscreen": "Full story: Byteside · link in bio",
+"visual": "End card: Byteside logo, the site address and an arrow pointing up to the profile link"
+}
+],
+"cta": "Want the full story? It's on Byteside, link in bio. Follow for a new explainer every day.",
+"caption": "AI agents are evolving to handle complex tasks independently, bringing both incredible speed and new security challenges.\n\n📰 Daily tech news on Byteside, link in bio.",
+"hashtags": [
+"aiagents",
+"artificialintelligence",
+"futureoftech",
+"automation",
+"techtrends",
+"businesstech",
+"cybersecurity",
+"software"
+],
+"seconds": 42,
+"model": "gemini-flash-lite-latest"
+}
+},
 {
 "id": "2026-12-19-briefing",
 "kind": "briefing",
