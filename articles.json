@@ -1,6 +1,177 @@
 {
-"updated": "2026-12-21T07:10:32+00:00",
+"updated": "2026-12-22T07:30:16+00:00",
 "items": [
+{
+"id": "2026-12-22-briefing",
+"kind": "briefing",
+"date": "2026-12-22",
+"model": "gemini-flash-lite-latest",
+"title": "Today in tech: Apple changes Siri plans and security breaches hit major firms",
+"dek": "A look at Apple's service updates, new AI model releases, and recent cybersecurity warnings.",
+"sections": [
+{
+"h": "Apple caps free Siri AI usage",
+"p": "As services growth slows down, Apple is reportedly capping free Siri AI usage to encourage users to upgrade to iCloud+. This move aims to boost paid subscriptions as the company navigates shifting market conditions.",
+"sources": [
+{
+"t": "With Services Growth Slowing, Apple Is Capping Free Siri AI Usage to Push iCloud+ Upgrades. Will It Pay Off?",
+"src": "The Motley Fool",
+"url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQd0ZaWUp0SmpzblYxRDlpQ3hOcVQ5NnNJNTYtT2d4REFtZmlibnVUaTFCbTk0MTJ0TkVNbWhKMUpjT3JmcjRIS2N2Y3h6b21FLTV3bGM4dW5iaGYtTTBxY1hCVkU3QW13a3ZmLVJpWWNkTGVGTHVER2xiaHN4Nnktd19rd2g0ZC10blJVN3VQWUFpNzJnYXRMeHltd0lZQTctNFRjZUpzem1rVnFBVHNKLVZWaGJtQy1lZ3J4cmRZcUg1cEt1N0g3Y0RzZXpDSElPWVVlRG55WnlqeXhCY1VpSQ?oc=5"
+}
+]
+},
+{
+"h": "OpenAI and Anthropic launch new AI models",
+"p": "OpenAI has released a powerful new GPT-6.2 Cyber model as safety concerns continue to mount. At the same time, Anthropic has unveiled two new Claude AI models following a delay over bioweapon risks.",
+"sources": [
+{
+"t": "OpenAI releases powerful GPT-6.2 Cyber as AI safety concerns mount",
+"src": "CSO Online",
+"url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOb2hYTHdsb3E3a24wVTcycVNnV0V3VWpSTE5fX0g3V0d2cUVVbXhoRk51UTN6VDl4SEV0bHM5dm5VbElQd21ianF1N2pYZ2dxbXZOdUZ5M0lBOWxqQy1xQXRsTmI1dkFNbDhKUHdnbVFHQ1FWMlRpTFVSV2g4aFpMYVFXR2JJWEJKMWlGLTgtRHhjQXRadmJDSW1DWlo2UDV1dnl6RnFUeHkzWGhMdXFQTW9rcw?oc=5"
+},
+{
+"t": "Anthropic unveils 2 new Claude AI models after delay over bioweapon risks",
+"src": "Anadolu Ajansı",
+"url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdkllQ0pBaUlxaTBTZENPUFpsOUxpeU1jbTFzaWdVLXQ0Mmc2bFFWRW4wWHRxSGFhY2NZcHFKT010QVlVMm80czNnRG42c3NldDU5U3NRaDZfc0IwWldrbXM0QlE2Sjl3UFdLbjhNcDdIdVFLbEdrZ3ZiSFpUbWRqTkdJOVFmRmRtRVFaTldObE5XZHpBYndHTFloNE56Wm1TYXIyNHFzWUpMMzk3SVEweFB3?oc=5"
+}
+]
+},
+{
+"h": "Booking.com and Casa warn of data breaches",
+"p": "Booking.com has issued a warning to travelers regarding a passport and ID data breach. Additionally, Bitcoin wallet provider Casa has warned customers of phishing risks following its own customer data breach.",
+"sources": [
+{
+"t": "Booking.com warns travelers of passport and ID data breach",
+"src": "Yahoo",
+"url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPd0U3RnlUWVMzNDNXWC1LOFliczF1Y0ZOeFNiOURGbkwtX1VKOHNmdHJkcHJrYXFrTjNVem5pd05EcVdiZmpkYWUzdkFLbUFaUkdwa3k5ZTJTelpRVlNUcVJ5VWJfQTFPOERCdHJTVHJCeU54Ujk1a0F3djFfUEM3SDVpTUlZdHlMaGhIQmNrNERhT2NHWlVxZA?oc=5"
+},
+{
+"t": "Bitcoin wallet provider Casa warns of phishing after customer data breach",
+"src": "TradingView",
+"url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQN0o4R0dSVGk3bm92Q21WMDRvSEtydjdFS2pWY09nV2NLQmMzRHpWYXI5anBwbktuQUZOZlBpTXlRWmlwWFI4dmlXc29JVHhvQ21YSVMxRkpmaldKblU3QmdyRmdKR2Z6cU9WOF9aR1Bwa0pKd2JLOFJqUWMxLUVnd1ZDYmktd0RJVEJjQkdzR1YxaUxlbnB1bGxKMkxNcUV0QXNMVDJsN3hxM1p5MV9JRGFwNHVrQ0podHlmeDF4aWdfTGZPLWlVMnlVbkVkUVE4cEJz?oc=5"
+}
+]
+},
+{
+"h": "US lawmakers tighten AI chip exports",
+"p": "US lawmakers have passed a new bill designed to tighten AI chip exports to China. This legislative move could significantly impact global semiconductor supply chains and technology trade.",
+"sources": [
+{
+"t": "US lawmakers pass bill tightening AI chip exports to China",
+"src": "France 24",
+"url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdmpTakpybW5HR2hSR19KSlpMYkkyZkF2c0lLdkJfcmRaWlBmNklPYm1TbnY3eDFJamV4aUJ1ZmN0UDU4OUhrRWVvSXpEby01TXNHN3FhNnBDTWdpY09oZUp3amVYRmlfR0ZOMU9sVU41ZmxtUmlEdUg1YTNGN2pqdzZzcEFSVWZtWnNpcDFMaDdKX012QVAyZkRieE5oLXlqbkJ6dXlmOA?oc=5"
+}
+]
+},
+{
+"h": "Windows 11 updates audio and power features",
+"p": "The Windows 11 26H1 update now keeps Bluetooth LE Audio stereo active during calls. Users are also managing power settings as they look to restore hibernate options and diagnose modern standby battery drain.",
+"sources": [
+{
+"t": "Windows 11 26H1 now keeps Bluetooth LE Audio stereo during calls",
+"src": "Notebookcheck",
+"url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPOEtIVjVMR3JZb05MREl3Q2xNQnVrdEg1Z0syZWpvVkJrbk1MUllhT3NENFdOYWQ1RnRBOGV3czdRclRfMkQ1R0JLd0RMTmRzX1JOUC0xWDFzdGVkbnBsMXBvbGw3VWpob3ZkZjdYNDRkNW9NQVNGb1VwZkN3QlVxeVZIYlVoanRfVV9iUkM2bEV1VUktRE5vR1E3OENERzVfZldwazg2QUE?oc=5"
+},
+{
+"t": "Windows 11: Restore Hibernate and Diagnose Modern Standby Battery Drain",
+"src": "Windows Forum",
+"url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOekFjOVdGeFJFUGU0a0cxMzBnU1k2MWVoODIyaENySi1xUVZGZ3BUX0VHSVU5VzhDeVRiU01vdlJvSFUzVmczUkNIdTlTSzBCZ09jdzFMRTBiOHVIZEV3UFhLY042UlVadjM1WHhuek94WllLa3MxVmpobVkzVUNSZkpqTlNfc0ZDT3htMVMxY3RyRnE2RlNISlBRR3JkTVg2c29vdVU3RWNyRmtaVmxta3kzZnNZY3dteVdHTg?oc=5"
+}
+]
+}
+]
+},
+{
+"id": "2026-12-22-explainer",
+"kind": "explainer",
+"date": "2026-12-22",
+"model": "gemini-3.1-flash-lite",
+"title": "Explained: Bluetooth LE Audio",
+"dek": "Understand the technology behind the new wireless audio standard that is improving sound quality and battery life.",
+"sections": [
+{
+"h": "The Evolution of Wireless Sound",
+"p": "Bluetooth LE Audio is the latest standard for wireless sound transmission. Traditional Bluetooth audio, which we have used for years, relies on the classic Bluetooth stack. LE Audio, however, is built on the Bluetooth Low Energy (BLE) technology. BLE was originally designed for small, battery-powered devices like fitness trackers that only need to send tiny bits of data occasionally. By adapting this low-power foundation for audio, engineers have created a system that is significantly more efficient than the older methods, marking a transition from legacy audio protocols to a more modern, flexible framework."
+},
+{
+"h": "Why Low Energy Matters",
+"p": "The primary benefit of this technology is, as the name suggests, energy efficiency. Wireless earbuds and headphones are limited by the size of their batteries. By reducing the power required to transmit audio, manufacturers can either make earbuds smaller or extend their battery life. This is a major improvement over traditional Bluetooth audio, which often forces a difficult trade-off between high-fidelity sound quality and battery longevity. With LE Audio, the system is optimized to do more with less power."
+},
+{
+"h": "The Efficiency of the LC3 Codec",
+"p": "At the heart of LE Audio is a new codec called LC3, or Low Complexity Communications Codec. A codec is the translator that compresses audio data to send it wirelessly and then decompresses it for your ears. The older SBC codec was the baseline for years, but it was inefficient and often required high data rates to sound decent. LC3 provides much better audio quality at lower data rates. This means you get cleaner, crisper sound without needing to push as much data through the air, which further saves battery and reduces the chance of connection drops."
+},
+{
+"h": "Stereo Sound During Calls",
+"p": "One common frustration with older Bluetooth headsets is how they handle phone calls. When you start a call, the device often switches from a high-quality profile used for music to a Hands-Free profile. This switch frequently results in a drop in audio quality, often forcing the audio into mono to prioritize the microphone data. According to reports, Windows 11 26H1 is updating to keep Bluetooth LE Audio in stereo during calls. This change is significant because it means you no longer have to sacrifice sound fidelity just because you are on a voice or video chat."
+},
+{
+"h": "Beyond Better Calls",
+"p": "LE Audio also introduces features like Auracast, which allows one device to broadcast audio to an unlimited number of receivers. Imagine being in a gym or a waiting room where a television is playing, and you can tune in directly with your own earbuds. It also supports multi-stream audio, allowing a single source to send independent, synchronized audio streams to multiple devices. This means your left and right earbuds can receive data independently rather than one earbud relaying the signal to the other, which reduces latency and makes the overall wireless experience much more robust."
+}
+],
+"sources": [
+{
+"t": "Windows 11 26H1 now keeps Bluetooth LE Audio stereo during calls",
+"src": "Notebookcheck",
+"url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPOEtIVjVMR3JZb05MREl3Q2xNQnVrdEg1Z0syZWpvVkJrbk1MUllhT3NENFdOYWQ1RnRBOGV3czdRclRfMkQ1R0JLd0RMTmRzX1JOUC0xWDFzdGVkbnBsMXBvbGw3VWpob3ZkZjdYNDRkNW9NQVNGb1VwZkN3QlVxeVZIYlVoanRfVV9iUkM2bEV1VUktRE5vR1E3OENERzVfZldwazg2QUE?oc=5"
+}
+],
+"reel": {
+"hook": "Want better sound and longer battery from your wireless earbuds?",
+"scenes": [
+{
+"voice": "Want better sound and longer battery from your wireless earbuds? Bluetooth LE Audio is the latest standard for wireless sound transmission, built on Bluetooth Low Energy technology.",
+"onscreen": "Meet LE Audio",
+"visual": "Icon of wireless earbuds glowing with a battery symbol"
+},
+{
+"voice": "Originally designed for small fitness trackers, this low-power foundation is now adapted for audio. It lets manufacturers make earbuds smaller or extend battery life.",
+"onscreen": "Save More Energy",
+"visual": "Animation showing a large battery shrinking while efficiency goes up"
+},
+{
+"voice": "At the heart of LE Audio is the LC3 codec. This translator compresses and decompresses audio data, giving you cleaner sound at lower data rates.",
+"onscreen": "The LC3 Codec",
+"visual": "Audio wave compressing through a filter to become cleaner"
+},
+{
+"voice": "Older Bluetooth often drops sound quality and switches to mono during phone calls. LE Audio keeps your calls clear in full stereo.",
+"onscreen": "Stereo During Calls",
+"visual": "Phone icon connecting to dual headphone icons with stereo waves"
+},
+{
+"voice": "It also supports multi-stream audio, sending independent streams to your left and right earbuds to reduce latency and dropouts.",
+"onscreen": "Independent Streams",
+"visual": "Arrows splitting from one source directly to left and right earbuds"
+},
+{
+"voice": "Plus, features like Auracast let one device broadcast audio to an unlimited number of receivers, like tuning into a public TV with your own earbuds.",
+"onscreen": "Auracast Broadcasting",
+"visual": "One central radio tower icon broadcasting waves to many headphone icons"
+},
+{
+"voice": "Want the full story? It's on Byteside, link in bio. Follow for a new explainer every day.",
+"onscreen": "Full story: Byteside · link in bio",
+"visual": "End card: Byteside logo, the site address and an arrow pointing up to the profile link"
+}
+],
+"cta": "Want the full story? It's on Byteside, link in bio. Follow for a new explainer every day.",
+"caption": "Discover how Bluetooth LE Audio is upgrading wireless sound with better battery life, stereo calls, and LC3 technology.\n\n📰 Daily tech news on Byteside, link in bio.",
+"hashtags": [
+"Bluetooth",
+"LEAudio",
+"WirelessAudio",
+"TechExplained",
+"Gadgets",
+"AudioTech",
+"Innovation",
+"Smartphones"
+],
+"seconds": 57,
+"model": "gemini-3.5-flash-lite"
+}
+},
 {
 "id": "2026-12-21-briefing",
 "kind": "briefing",
