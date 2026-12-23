@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-23T07:08:21+00:00",
+"updated": "2026-12-23T15:00:01+00:00",
 "items": [
 {
 "id": "2026-12-23-briefing",
@@ -80,6 +80,93 @@
 ]
 }
 ]
+},
+{
+"id": "2026-12-23-explainer",
+"kind": "explainer",
+"date": "2026-12-23",
+"model": "gemini-3.5-flash-lite",
+"title": "Explained: OCuLink in Mini PCs",
+"dek": "Learn how this high-speed connection brings desktop-grade graphics performance to compact computer setups.",
+"sections": [
+{
+"h": "What is OCuLink",
+"p": "OCuLink stands for Optical Copper Link. It is a specialized cable and port connection standard designed to transmit high amounts of data at very fast speeds between electronic devices. Originally developed for servers and enterprise storage, OCuLink has recently started appearing in consumer hardware like compact mini computers."
+},
+{
+"h": "How the Technology Works",
+"p": "The connection works by providing a direct, high-bandwidth pathway using PCIe lanes. This allows external hardware components, such as full-sized desktop graphics cards, to communicate with a computer's processor and memory with very little lag. Because it handles multiple lanes of data simultaneously, it can move massive files and video signals much faster than standard USB connections."
+},
+{
+"h": "Why It Matters for Compact PCs",
+"p": "Mini PCs are great for saving desk space, but they usually struggle with heavy tasks like high-end gaming or video editing because they lack room for powerful graphics cards. OCuLink solves this limitation by letting users plug in external hardware docks. This gives small computer systems the performance boost of a large desktop when needed."
+},
+{
+"h": "Recent Hardware Developments",
+"p": "Hardware makers are starting to integrate this connection into new portable systems. For instance, a powerful AMD mini PC has recently launched that includes built-in stereo speakers, OCuLink ports, and support for up to 192GB of RAM, highlighting how compact machines are adopting enterprise-grade connection standards to improve versatility."
+}
+],
+"sources": [
+{
+"t": "Powerful AMD mini PC launches with built-in stereo speakers, OCuLink, and up to 192GB RAM",
+"src": "Notebookcheck",
+"url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNc0FzNnktWDZHWjNXcTl6Wk5NRTVzVGgzX3NjaGhBQ05EM21ON0pLaktCZVpDUUw3X2JJMGc2UUtHQnBkNE1BSkR4dVRxQWdtTXM3emlJalBoNXlobnZNR2tHMEdEMFBOR0Y4VWNMSG5xUW5YYWdyVFhQQWpvTXlrVUwyb3V3MkhoR0lPTllOeHU3UjI5SmpFNVpFYWVDNDZxYmpPZ0cwNmwtUWgyZlBrTkdrQklPMlF1blFIbDBPNlBHYkFXRTJQTTQzTUM?oc=5"
+}
+],
+"reel": {
+"hook": "Want desktop graphics on a tiny computer?",
+"scenes": [
+{
+"voice": "Want desktop graphics on a tiny computer? Meet OCuLink, a special connection standard.",
+"onscreen": "Desktop power in mini PCs",
+"visual": "A small mini PC icon next to a large graphics card with a connecting glowing line."
+},
+{
+"voice": "The name stands for Optical Copper Link, built to move data at very fast speeds.",
+"onscreen": "Optical Copper Link",
+"visual": "Data packets speeding rapidly through a cable icon."
+},
+{
+"voice": "It creates a direct pathway using PCIe lanes, connecting external hardware with little lag.",
+"onscreen": "Direct PCIe pathway",
+"visual": "A diagram showing direct arrows between a processor and external hardware."
+},
+{
+"voice": "Mini PCs save desk space, but struggle with heavy tasks like high-end gaming.",
+"onscreen": "Space saving, limited power",
+"visual": "A tiny desk setup struggling with a heavy video game graphic."
+},
+{
+"voice": "OCuLink solves this by letting you plug in external docks for a massive performance boost.",
+"onscreen": "Plug in external docks",
+"visual": "An external dock plugging into the mini PC to upgrade performance."
+},
+{
+"voice": "New portable systems now feature these ports, bringing enterprise-grade standards to everyday users.",
+"onscreen": "New portable systems",
+"visual": "A sleek modern mini PC with highlighted ports and memory details."
+},
+{
+"voice": "Want the full story? It's on Byteside, link in bio. Follow for a new explainer every day.",
+"onscreen": "Full story: Byteside · link in bio",
+"visual": "End card: Byteside logo, the site address and an arrow pointing up to the profile link"
+}
+],
+"cta": "Want the full story? It's on Byteside, link in bio. Follow for a new explainer every day.",
+"caption": "Discover how OCuLink brings desktop-grade graphics performance to compact mini PC setups.\n\n📰 Daily tech news on Byteside, link in bio.",
+"hashtags": [
+"OCuLink",
+"MiniPC",
+"PCGaming",
+"TechExplained",
+"Hardware",
+"GraphicsCard",
+"ComputerScience",
+"TechNews"
+],
+"seconds": 33,
+"model": "gemini-flash-lite-latest"
+}
 },
 {
 "id": "2026-12-22-briefing",
