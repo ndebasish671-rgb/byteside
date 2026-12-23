@@ -1,69 +1,76 @@
 {
-"updated": "2026-12-22T06:59:32+00:00",
+"updated": "2026-12-23T06:29:17+00:00",
 "source": "Google News",
 "reviews": [
 {
-"t": "Acer Swift Spin 14 AI Review: Buy This 2-in-1 for Its Power, Not Its Design",
-"src": "CNET",
-"url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUnEzMFNQbzhtZVlndTF4ZnlZNEpDbkxhdVlrZDU5TjhIbnZMbnRzWE40bTlSTVd3V2lnUlF3OTVkVTJUa2RiYmhoSndkSnBtV2ZISEtmdFB5MjBYM0N4amJXS0xUZTR6SjBEYWp2QWR4dURFaV9kTXlsVmNUTnJ4d1RERUctSVNLcnpfQ0psckVUUQ?oc=5",
-"ts": 1797850801,
+"t": "Dell 14S (2026) Review",
+"src": "RTINGS.com",
+"url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5HcTIycnNzNmJud0VPeVQ5WmZ2U2VhRE5OWWRWTGtEemxwanZvUU5KYUJxdG9QbFVxZ2NrMnZua0w2N3lPei1WUXNHQ2FxSHE5UlRxdi0yZTRNaHJTelR2OA?oc=5",
+"ts": 1797965644,
 "cat": "Laptops"
 },
 {
-"t": "Lenovo Pro 9n 15 Gen 11 Review: Quiet RTX Spark Laptop With Fixed RAM and Windows on Arm",
-"src": "Windows Forum",
-"url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOYmVGdndGNTRTVU5PNGVqUEpHZEtWdHdLZWJOR2I5MWdOR2RYRXdiWnJMS21jMUFGLXBiMjNaN0NWNFBlV3B5Y0k4QUYyOEw1c3hDNUFXS2taNllha1RjYW1xbG5QZ3RTaTVqTkp6ZkdESVVXVFBGRWhKcjN0QnNmSmVrNkZWMll3cGhObkFBM0s0Tm5qUVJTSzg2WEhJMnI5QTl3clYyVGdKd0VNcnNZYS1rTUotQlRJeDJMLVVLTUtMMmc?oc=5",
-"ts": 1797847957,
+"t": "HP OmniBook X 14 laptop review: An almost peak clamshell experience",
+"src": "Notebookcheck",
+"url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPN0tsSUZic1g2ajZyRTNla2RuOWNyZ2ZVTE1ZSVZsT2JIWnNoUTVEZlZiZEVzb1VhMWJUU185VFZyXzcxUl9NbWdiVmdyQldJdjR5cUdZeGdTTWFDTWc4UDljbkpVVGZnVjFDMHNtSVkxLTF3QUg3eTVYSUo4eTFsM09QOHg3c3FlSnM3Z195VjFOemVRSGZVcE4wWVdCV05UMWJPMG9QWXQ1Q3JEOHBlUA?oc=5",
+"ts": 1797965640,
 "cat": "Laptops"
 },
 {
-"t": "Asus Vivobook S16 S5608QA Review: A Well-Rounded OLED Laptop Powered by Snapdragon X",
-"src": "Gizmochina",
-"url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNOWdKcFJzTjctSjlmR0RMSlNsS3FXb0h4a2tHTDFtZk9hc09EMU1fLUhmaEhhakpudENCZnBSTUdtUVJlZVJtWG5ERVhESVNMdWk1Z3BkUjVCYWxwdDNJZEJkbzM5bGVRcGhJQW9aamtFTFBDdVRUY2tqNUJjTS1oTmpB?oc=5",
-"ts": 1797846263,
+"t": "Alienware 18 Area-51 Gaming Laptop Review",
+"src": "Cubed3",
+"url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPclk2WW1KRGdWQnEyalpsZmVBd0Z0OVA1WlEzVENPYkxSa0gzcndHT3JGQTJWZUNNd05oZEFXQkw0aTJuRHhpbE1ORXpURlNCTmZkdmF4SFFTM2xnckhTdkt1VHAxM2NvN3A1b3BobENtMkdNT0c2SFI4Y2hoTHJDNjJwc0h4UQ?oc=5",
+"ts": 1797954385,
 "cat": "Laptops"
 },
 {
-"t": "BLU G96 Review: 7,000mAh Battery and 256GB for Under $200",
-"src": "AndroidGuys",
-"url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1nd0xKcVQyWlpOeVZQTmxwVmtUMmN1Z0VMMG1TU05vY3hGNzM2RHpLZkVraW8tYV9xSXgwci1mT3RPWTNhSGlvZmhtQUQ2Z3ZsZ1RRNGxsMFZIQnhSS2tja3RtUFU?oc=5",
-"ts": 1797894272,
+"t": "Apple HomeView review: The smart display I always wanted",
+"src": "GadgetGuy",
+"url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9DYXlCSkVlMDQ5VDdWaWstRmwxalFpVEUyVng4MGp1S2RNNi16eGpzakpBWWVrREhUOXE0bGVKcTY2UnNfWnhJVE1BU1c0TFRNVEp4MDVrNll2dDkyYTBxaQ?oc=5",
+"ts": 1797992610,
 "cat": "Phones"
 },
 {
-"t": "7 essential iPhone settings you should review and change now - آي-فون إسلام",
-"src": "آي-فون إسلام",
-"url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNT0I1RVVFRnpUM25xU0IwbTlTdTN5QkpaX1ZFYV9OSXZXTlhIekg5RDY2UEhEWUM0Rm4tZVF0MUVMOTVUM084TzlWcndudWtDemJJRkg3cVpDbFZkVTF3UnhUYjR5clluNGVMeVJYTEttZmVscktiaUpZMG5TUW5Uc1VIRQ?oc=5",
-"ts": 1797877644,
+"t": "Backbone Neo review: Premium smartphone game controller with exclusive PlayStation tricks",
+"src": "Yahoo Tech",
+"url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMDRQcEVoR3Zmcnh5SF9PY2FHVVZpZTgzV1BCdktpR1dVamFJQklXc2g0aGRqX2t1bVRaMkZWZThFbjZfc29EWURZWDFOcEMwdm5hekt1QW90ZENUSk95UkEzdFVRSkh5Yjlkd0llNmlBRzQyX1hBRk0yS0syYmxxX1dCVlQ4YUM5NDd0Q0M1VGVqdVRET0o4?oc=5",
+"ts": 1797961264,
 "cat": "Phones"
 },
 {
-"t": "Yoolax Motorized Blackout Roller Shades review: Affordable smart shades for Alexa, Google Home, and HomeKit",
-"src": "Digital Trends",
-"url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQNmpZMEJfekJaRmwwbWFibGo0cG1DSXNzQ2YyR2ExX3pWc3ZwTDlhTXpzRm5rTllpclJ4TklIRnZMZ1JIOUlZeFdLeUFOazVjUnJWWFJFZm1uRVp6NFlKRnUyNHdybU96TnVNSWVnVnZwYS1CWmlKbkxIN1o5Wld3X2xVTXpqWldyUEE0d0RSaG9UTFJubG9lUFZ2WEo5WUY0M0JvSTJJbWNpLU9sNTdLQUhqWF9iZHJJWDRLVUU1MzFscjFNSkdmUW5rSDRLLWVJR0hySkdta1pvSmFpRVM4OWIzZmoydw?oc=5",
-"ts": 1797873977,
+"t": "Xiaomi 18 Pro review – there is still room to innovate in the smartphone market",
+"src": "techbit.pt",
+"url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQYkpVNzIzRjZ4NzIyYTNLckcxUVdoTl93WE1QbTVhQUlSVnNRU2duRzZtLWhxN3gwZnJRbzNwV2RxWkx5Q2lEYVQzN2lQaE9jaDRNN2djVGtHcm90RzV2QUJPZ0tnT2hOYlF5d20yWjVxVWVMS2ZyUVZwR2pnb3otNw?oc=5",
+"ts": 1797960681,
 "cat": "Phones"
 },
 {
-"t": "Final VR500 review - \"Affordable and quality\"",
-"src": "Pocket Gamer",
-"url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1XRlpiU2toOE9IMFNPbWRZT2txNk5rWEZEUktfX2tHYWZ5MlRVQlJoUmh4dWQyQ3hxak1HZ3ctc0Y3SVJFcExYcGJ3Y1BESjFQYnBYRWZ2RjRSOHphdlBQM09wdFZCa0gt?oc=5",
-"ts": 1797872400,
+"t": "UGREEN ClipBuds Pro 2 Review: Open-Ear Earbuds Meets AI Translation",
+"src": "XiaomiToday",
+"url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNeExMR2thTWRPZ3l1VTZqc2x4bUdMSDJxLXVTUlVlemVqT0hybXcxMk5qUl9QeTFnbVY4OXhQQXhLZTFqbDFmMThCRldtNUxmMW9qSk1KVGJfaDJsTzk2YlVOdWdNZVhzZlJIaF9QbzlGOHB3bjVJLTA1WG1VUmpOT1NNZWwxVHg4Q0dSb2Q4MXpnREd3bHc?oc=5",
+"ts": 1797955337,
 "cat": "Audio"
 },
 {
-"t": "Statik Aktive Open-Ear Bluetooth Headphones REVIEW",
-"src": "MacSources",
-"url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9uemE4TzZjeGFvaF85bFVyMjl0eV9iTDlwZEg2eUZ1VUhTVE5SdkZjMkF0Q0NfSEFRdzBpUi1rdHJ5S09xS25Xb2s3ZXYyaUtCVGh5bXA2NGxJZldod0hiTlRkTks2LTY1aVlobE1jZEFTMUNHOHpOTnFrRmd1QVHSAYcBQVVfeXFMTzlFUWNyM3ZJTFk3TS1rbkJmcmtPQ01mOF9DNS1DU2xOMnM0RVhPaGF6ZjRTdk1XTzdNckFVSXJOOVNYb3JMczBJa21CNHJneUJ5UGxDVlY5WTE3N0JkeEFhMzNsLTdGZGZNNVhvUHVseUdIUkpTc2tPX2NqLWF6NXd3UFUzQWU0?oc=5",
-"ts": 1797861600,
+"t": "JBL Endurance Race 2 Review: Why These $80 Running Earbuds Still Beat the Competition",
+"src": "Marathon Journal",
+"url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9INHpEMThrbXI5NERDazQ4V20xWUhqbzlza0szbWl6aDA2RzlxbzR0UEpybzViNldaS0RnX1o5UTdfT0xWOEVDLTctaVplLWE1U2kwSVJZb2ZsNS1vTVMtc2N3UzRmVFE?oc=5",
+"ts": 1797946930,
 "cat": "Audio"
 },
 {
-"t": "Review: TRIBIT FlyBuds C3 Hybrid ANC True Wireless Earbuds",
-"src": "Movies Games and Tech",
-"url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSEZ2d2FtU2t5ZkpqUlpNZ2JkdkxiRnIyMXRsRzNHUWRqdFpkOWRzUnhzMlo1TGVxUXVUTlJ4Rk1xR0hGZUxsYWV5UDlMazN1bHFSMmJUWk9CbHhxMm5FazdmaGxZYjVNN3RWcktTX1Z4Y3lLN0EyMU9XSGlzeFV2cmF5SE1CQ21TWVpCNTQ0eEZXNTlHQkhDcG1McVZJZV9oTHc?oc=5",
-"ts": 1797769800,
+"t": "Ozlo Sleepbuds 2 Review: Possibly The Most Comfortable Way To Wear Headphones At Night",
+"src": "Engadget",
+"url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1kMlI2QzFScUxfT0Q1bHVuTko1LVN0MlVuTDJENmJ6TWJ3Q2lvdmVDcEQ5SUhEQmFwMm1RRDMwTnJhSjdNUXJLVjRWWmpJaG55eDVfSnRjSW1Yb3RzTkdEb3lld1BVMDhB?oc=5",
+"ts": 1797944400,
 "cat": "Audio"
+},
+{
+"t": "Review: Alienware AW3926QW makes a convincing case for 5K ultrawide OLED gaming monitors",
+"src": "Digital Foundry",
+"url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSER5UTVVdzl2SUpLbGwxVllMaTFSUW9yMy1nR3RnTi1UOEhRdkI1MEgwNkU0WURQd2dBNzYtQW9mX0VqWExhZXhUTTRIRHhkZ0JjanlvbDE4TXAxTkZNZV8wN2QwUFJxV3gzZUFaUEVDYnpQdUFlWmNvTk5jd3B2d3E5cW53WmdKUmNPd2drbDVUSTROSzRESHhTQjlILVZtenRhY2hZdGlzRTFLVmdIN1F5QWFGWVlxVWtr?oc=5",
+"ts": 1797955775,
+"cat": "Gaming"
 },
 {
 "t": "VAR review: Why João Gomes shouldn't have been sent off vs. Chelsea",
@@ -80,11 +87,18 @@
 "cat": "Gaming"
 },
 {
-"t": "ASUS TUF Gaming T700 (2026) review: A gaming desktop with a productivity edge",
-"src": "Tech Edition",
-"url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPaTdQYzRUcTAwbXNqaWZWTmpNcFpIUEZJbFZ3VUhNMEtZX0U2MFRYcjFwazNiYWpWbnN5UTVLbk5RdklkTXZvbEZ5UHhjSmJaVk95dDBqejF5cDZ0a21GOGxlWDhFQW04TDBZRlpSNTVnczQxSnRENmNsRTlQMWZzTE1WOHhKSjVUNWcwRWRXSjVnTFJjaDZ0TC1GcEh4dW8?oc=5",
-"ts": 1797825718,
-"cat": "Gaming"
+"t": "Amazfit Cheetah 2 Ultra smartwatch review: Finally, a running watch to rival Garmin",
+"src": "Live for the Outdoors",
+"url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONUlsMjJGeXd5LVpEbjVYdl9yeVcteFMyWXltSHBHSkZ4cVNfUDJyaFRmSnhoWXhTdm9FeUlqVGZXUnY4Uy1XNTVGcWhXWElwMzY2Ylk3bzN1WmQ5aHpWSjEtRXpjWV9xZlpOS1lhRlBPaW0yaVpXU0NMZC1NWEhWVy1fWnhEOXIxMFZzbkZ4STEyRWpiWjlIV1FvNG5faU0?oc=5",
+"ts": 1797953538,
+"cat": "Wearables"
+},
+{
+"t": "Apple Watch Series 12 Review: The Most Robust Watch I’ve Tested",
+"src": "Forbes",
+"url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONVRxbWZ2dkVpUHFxbHhGazZTV1ZPeDc0T0NjRVBOUzctbFRZYU81alJmazJfZE9yVnoydVE0empNODRya0ROTE54NUQ0MUUxUzBJNnBQSERwRVJTTENkZzd5WVhzZlBoU2lRLUxGMk9YUkRJeVdSWVFTRC1zS1J2d09xOFhEUTRxc3lBV0htUGYxV192?oc=5",
+"ts": 1797876314,
+"cat": "Wearables"
 },
 {
 "t": "Moto Watch Ultra Review: Solid start to Ultra genre, but with compromises",
@@ -94,49 +108,28 @@
 "cat": "Wearables"
 },
 {
-"t": "Apple Watch Series 12 Review: I’m Loving the Subscription-Free Life",
-"src": "CNET",
-"url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE93R1dXcmZabEd0UHotTmFNM015bFBqTkktMUg2UVpXYnljWE1VZkpENHNNcWtCbGJkT1ctRklKMG9vV3Q1VTVpUW9NTm81RlgxZm1lZzhpbHRUTzBrQWRFS2ZTVm5hVVlKbWpPU0F4cw?oc=5",
-"ts": 1797625380,
-"cat": "Wearables"
-},
-{
-"t": "Oppo Watch 5 review: Comfy and long-lasting",
-"src": "Can Buy or Not",
-"url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWEJIMjNjemhlVHJTbU9fUFhOc3NYazlyWE8tTnR5ZmRqc19vQzlKWURwNkVnaUk3aXo3Wk51YlBwZGNvbmhvREpuZFcxTVIxdHFHOTdfZjIxcmw2b0tSUFRlakpaUkdhV3c0OFFURV9OeGR5d0N0NTBuWndSb2FDOA?oc=5",
-"ts": 1797562800,
-"cat": "Wearables"
-},
-{
-"t": "Vivo V80 FE Review: Reliable premium mid-range phone with good camera",
-"src": "Deccan Herald",
-"url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxONGJMSktadHFaU2VXdDIyeWRLZG9PT1FQWk10SjV4QTRtZk5yQkVlS1dHalNjY3RGdENReUJoUnhfVUEzN2pPeGstYWdKeWk3NnFWZmpZNERCeV9rOGI5MnRRMTRtU2VlRE5UdHpkc2p6UktwRWotYUNUNlA4SWo0QjFwOXhoS1hlM1pDeEN0bG5kYUM4VkxmRmU1aEdGMVdEdnl3UEt3YTh4X1FhTS1DVFRoU1FiMXM?oc=5",
-"ts": 1797916708,
+"t": "Apple MacBook Pro 14 PROLED XDR review: Lighter, faster, and dazzling",
+"src": "India Today",
+"url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNWDJnYUlyZ09GQWJBV3k5NXN5Y1NtcFZBdnRldTgwUEZSdTEtRnFHQTh2aU5FekRTWEw3d2l2WEdUS1hsZmlxTWlqT1VEN21uVXM3THF3Wkd6X2V1ck8tUlgzNjB2NnhTU3NQdUVud19JR1UtdC1BaUxfb1V1Qzk4dzhRYnRIaW80MWZNSkhaNGJxNUtCajNRczlnVUZpejM0UVlRb2dINUEtZHVtcGJJQXIyaUJEbGdEeVVkMlJpZDd1SmNOUXZNWi1jSUo0N3pabVE?oc=5",
+"ts": 1798006934,
 "cat": "Tablets"
 },
 {
-"t": "Honda Alpha Review: ₹18.99 Lakh, 502 km Range… And A Secret Picnic Table?!",
-"src": "evo India",
-"url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9STU1UcTY1aFg3NHpJTVliR3RwS2c5RkhMY2lEVXJaZDhZel91ZUxIdVk5a096eGZMam5za21YN25zczdCOUMxZzZMRXctU2x2NWR1VE5pZGxXWUVtamJJVw?oc=5",
-"ts": 1797913817,
+"t": "OnePlus Pad Go 2r review: A nimble student tablet, but is it a good college purchase?",
+"src": "The Week",
+"url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdzM5QmlpNnZHNFZIMGZKekFzNXNMNmI1dEZxRGt0NG5Oc2FkcktkMzhhM3pZT01zOEpOcUVvZkg5aGtsLTNvTlFXRFBwcmFMZ3VZZjV6aWtXMXdQa1MwVUpxQ3VKbUhoYnYxelVRUHpIQlhHc0JpUVNtMENzOUVWUTVsandNR2tybFM0TFZPUVEtRldITnk5atIBngFBVV95cUxQR2UzZ0I3UjF1UXl5bXBjVkVoZ09fZllXYTE2LWtEUThVWC05WUNjV1h5dGxxdGFlbFI5b1BHSXJKTGZFMkRMOXhzQmgzbEpMVUU2YjFEXzFmTUI2cnZXVzdxeGxYV0gtR2V0cURPNWtIencyMEhIOUUxcURvbEFhb1JtRHNEUG5LbUNQd1ZQQm41eEZIWkJualNDTERyQQ?oc=5",
+"ts": 1798002745,
 "cat": "Tablets"
 },
 {
-"t": "iPhone 18 Pro Max review: Trading practicality for Apple's biggest and boldest",
-"src": "Business Today",
-"url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNNE5CMjBlUXdHcFNNNU5UNHlWandDT0dxUEFLN2FZVkhYV1cwVTI0TFFIS2U5X19Udmt0elp0Ml94M2ZXcmdPREtuSUpGd0lwQjk2ZVROZDNlaU81bVhVQVRCX0NvTmN3TXpsdEE4aGFjOWJWOWFmRWQtV2Fxb3NlMUxqNGhKU2gweURDUjh3MjhwSmtIT09VcUp5b1ZOV1BUdlZYNjEzeFlrRmdHVDFIazZhSWdwdzVCZmJzbDBUenN6UC00VEVocUhFdFE0WS1ZdU5FQ0piNmI1cVAxd3AxMnRGZU5HQWVlQlFZRkZ0M1NjcEJHNFFB0gH8AUFVX3lxTE5OVnNnMUpnME1iY0hZNW1yZGtXem12RHVSVklDS1M1RFpSSHhweGRydWd6SjFxeU9Ick1va1NmcEJCanFGNEpES0wzeGRVUklWeGNMN005dDFKV181Y0w2VDRIb2F1WmduS3VUcUlaemYtMEF2dVNQUk1YVnNaaVhBeUsxTC1VQ2hYd2JmLUFRVXNBWHRjQzVZRk45WEtuTlZlWXVWNk9OXzVxZGV4VWREbkgzLUJDQjlDbnFQZWZOWlhoRkRKY3NMWHBlRkp5d2EtLVRtamJ6UXpGWG5jQllaRWN6cmVmZmE5YTQwd3Y4dkNZanZuZkVlYXB6Yw?oc=5",
-"ts": 1797906609,
+"t": "Onyx Boox Palma 3 Review: A Pocketable Ereader With Android Smarts",
+"src": "PCMag Middle East",
+"url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOb1pyOVlLRUdCVHZTT3VfcnE0V2YzeDBhTFVBMnFNN1pGb3dVMWJEQWs2M0drUi1SOS1qWU5NeW9VZ0ZHSUxGUXF6TEdKTUFrWkdXUDBFNUhBaUwzTGs4ZjZwMGxnTzRJOXJnTGRqWUxPNmxhbDVIYndGQVNkLU1lMlEyZDJWcXZseUxhQ3NKQlVnSVBleVd5MlBIbFVJTlNsWXU1VWdBSm9EZGYwSXc?oc=5",
+"ts": 1798001735,
 "cat": "Tablets"
 }
 ],
 "best": [
-{
-"t": "best-work-laptops-under-1-lakh-india",
-"src": "Gizmo Times",
-"url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNMHNvVFZZUTNFZkVsSm4zLW9jWkp2Qkc4WWNxQjJvaE5wTldDanF4MVVzS1lBekpFakM1QURjSVM0VzUxUDQwR2VpUm1LWWR0WUVPb19MUmRWQTZacWZRVDV2ckxzZFhQUjAzb0l3LTJJTGoyTXRRd2twcUk2RmRVSzVPc0tKRVd3Zm03RncxSF9xdFBITURoRUZ0N0l0TEhFOWNvdEhzZ3VKRTM1OXhqenJTQ1FZS0x3bEQ0cVZoZEFGNlpXekp1SkNvQ0Q1SUZpcjRNSHo5VGk?oc=5",
-"ts": 1797819876,
-"cat": "Laptops"
-},
 {
 "t": "8 Best Windows Laptops Under ₹1 Lakh in India for Office Work",
 "src": "Gizmo Times",
@@ -159,9 +152,23 @@
 "cat": "Laptops"
 },
 {
+"t": "best-work-laptops-under-50000-india",
+"src": "Gizmo Times",
+"url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOM3BYcGxCT21hc2FsZnV4YWt0T3hneEJFX0Rmb2FLT3VlQVd0Y042cUR0ekFudVBtM1NDQkVWQ25ZTWJWQkdoQTdCblNYbGlLel9hYjR5S200MXA4ODJ0enJ2SjdzWjR4b3M2NUg3eWFneThueEkwa3duN2dWWmZJUklUVmdmSmJEVWxLOUl3VUEzVzNkRjg3Q0g4TU9weHM2eTFuLW9tWVFUQndBM1dpdXdQbFIxaVpPUUlrWXdBbGFvanYyTHJjRFVxVHNMYjJmYnVfMkln?oc=5",
+"ts": 1797468988,
+"cat": "Laptops"
+},
+{
+"t": "Best Smartphones for Gaming in 2026: Top Picks From Apple, Samsung, Nothing And More",
+"src": "Mashable India",
+"url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQYUVSTXVsemVXamxYZXpmOEROZnhxaVE3SXNCUzNHZUt0Y2hVY3FQZTRfNkVPWFJ4TUV1MVh2Um13VzUwSnRFWWlsUGRpd3JwbVlXNUlPdGxqMWtET0F4aHlwSDBOSlBaaHU4R3hFVEVyRGdRdTZ3SmR3bWk0blozUVJaVHlvUi16V0FhUjVtTjhVbHVxeW5rZXhNT3k2OVhmSk9CZWpnV1Baak5NRXZ4dEZtWXkxdDVh?oc=5",
+"ts": 1797932840,
+"cat": "Phones"
+},
+{
 "t": "Christmas Buying Guide: Best Ai+ Smartphones and Tablets to Consider This Festive Season",
-"src": "The Tribune",
-"url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPLVRMVkdlQTlybWluMnlRdXIwdGszSWFJbV9CajIySVVJcGZEVXNMYVNNdTBsb3U3NUhTa0xWRjJ0TmxMQWs3V0NOT0NkYjc4VUxOdGFwNk9oSDFBRi1vU252TnE5M29JMDRkTG5JYzVGeXFodGF0aWdFQVRuYngtWmdXaE82YnRneXVxd3d6UnljY2hTOGdkUi1lUHVjTFpPS2tBOXh1a1ZrRXhhclV6WE1PV3B4eTMyalFWbzRVZUZrN3lnWFp5TE8xVmJMX0nSAdMBQVVfeXFMT2ZUcEhxZGRqeHRZUUN2dk9Hb0lHTlBvRkh3aEZMc1VtTkRDeklQQ2hlNERPWnk0Sk5fUm9aN0daYzdhc1pIWkUwSlhjMDljaW9ub1daS0R4d1FwWDZkWVpQOTZPaWdrUjh5LU84eVl6LU55ZE14Rm5vNW54aWFlUjgxdnNxUy0xVmlHWVBRRFIyZFF5TDQ4ZGNWZ0JuMnp1ejdBeVdIUDVQREhPdTgyeVFkaUl1RVhNUG5fY1ZVaEJDZlhldFhQN2Fab0NhdG51bDVBUQ?oc=5",
+"src": "TheWire.in",
+"url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNV0gtMUNLTVd2MDUtcjRVZFlQeHdISTgxWmkxcGdtb1A1dVJ1NV8zdUVPYUYwd3QwTl9DaXRVdF9TSGU5TEtScmdNYXRCOEI3bnJNdzRYZU9jam9PZ2pCci1LbWpFLVhFa185UHE5NGhIQTR3NW9idnpLMGFRTVBHVm5SN3lXNTZ3Y0VTUkQtUnNTSjQwX1ZJUmtobWtqZHZRdGV5VDdWT2FxQ19qLTc2R1JJRFR4cHgwRnBkNVBEMlI0T1nSAcgBQVVfeXFMUHZUUy1qVG5KbWdfWWhrdnBWamlwcUFOOGR5dTRGX2xtUFZ3cmdaeXhuVllYakNmekU0LW9KdWlLRUdrVjNPVHZ1ZkZaSGdUdUtWaWN0QzFFVFB2ekFEd0hrTjRtVzJoVm9FRUtBM01JS0ZSSDY2WV9wVDVzUHljUUpPc1daSVlUMmhYSG1kQXBLSkl3TUktUjc1cmhDbl9Bc0lNRDd6dmxueWdkZnV3Zkt5dTRxM1VrSDJYMzNqTlpCNzZwZm1ENVo?oc=5",
 "ts": 1797919360,
 "cat": "Phones"
 },
@@ -177,13 +184,6 @@
 "src": "Livemint",
 "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQei16c1pUek45WGROeTRSYk5jd3FYOUdMUEVPNXBHNFlMdzVIbDVIVVVlLXo1cS1GM1NPQVBPRG1oZ3ctLTF4UGYtS1RFc1cxT2tDNjBMYXNYRlIxX01IektKRmlySUd3STZJczhwVWE4RFBVcV9pelpUX2x4YWJNRTJsQTZzcGVRR0Yzbzk5OWFYWUY1V3pZaVB4UVFXbVM2MzNrTTVuaUg3dW5YWkxWaGJnTVBxYkk3WjBQZDEtZC1tN0pCR3puQzhweXlnQzl1Q3JRU2xDSl83dm5JRF9Qd21WRVk3dTIxcHpwRXF2MU8tWEliREHSAfsBQVVfeXFMT2g3RVlXSnFxNVJJQnJJUDdBbGdzcWEtTDZXNmdubGs2UU11MDZRcWxVOWZ5YzJ2bmtWZm1OZjc2RjZDVDVIYVRqeWlOeEtPV3dsNjNOLTJyc01ZSUlwb3RnYlhhaW1PWThSdEthNU1NblRuN2taNWJmbzZZYWpITnQyOEJTY3pabncybFJfQUF4X0hwNVNha2Ryb2lLU1ktT0tmbU50dWNlZGpfWWlZUjZUcENrNVI5SjJsOWEyNXlJTU9xMXlwMnhHLXN2WmViUlJURWtZUVVEODlPZ0VGdUlRUDhfeTZLblVmT0MteGlVX3Z1d1EtaHoyZjA?oc=5",
 "ts": 1797850533,
-"cat": "Phones"
-},
-{
-"t": "Best Battery Life Smartphones of 2026: OnePlus Nord 6, Realme 16x 5G, iQOO 15R and More",
-"src": "Gadgets 360",
-"url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOYUsyTEZVeVc5d3FNWE5JTWlrVktqUDhoX0h1LThzTVVqRzN1WF9DcHlpVDZMUWRrOVllY1Mwa3U2UzhwTVBhZldlb1BQQmJUNHExSXFKajdObU1hRHdxU0pyNmpDNHZad0RWV2lxNjVlMlNVQjNsazZONVJQbVhQLVVvcUhHdnV1ZnhyNnhwSlZWZTVYXzh4bkZhUFktb2hwd1BIdm5RVnpuUWNfVkF3ejRNZXFKWGwwQkNDemZwaGFNUk1MMHNR0gHMAUFVX3lxTFB6SFpEVUYzcVR6T09fa0M4ODJ4eDhHWUF5VGdGdHZvZVczYm14ZGVoUjBpUnVUTV80UTYtQ3BMQV9aQnR4R21jenJQR1hXazJUUWxMRVZHc3JmaVRCbGJZcmpKczZ5cmYyVVMyS3VoUWxqZDlLc2lVYXBiUXVyOFlWTy1nc3VLeUoxX1FZX0NuLUpNWjF3a0YyaFNNaEdBdGdmZDdIN0JUSl9SU05QYW45VHZkajRNakQzODBGMDFhRUFENzdyM0pyM3Rocw?oc=5",
-"ts": 1797766201,
 "cat": "Phones"
 },
 {
@@ -215,89 +215,89 @@
 "cat": "Audio"
 },
 {
-"t": "We Officially Ranked the 25 Best Video Games of All Time",
-"src": "Collider",
-"url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBScEhtajJucm9HWXJQV2FhUzRrNHBBTG5UdEtUT3RwUXB1bEZmZ0Z4TDhELW5obm0wR2dLdktxN3lRNktYX3FEemJ5aGpMRUNIaDJCaU9hT2lKeUE?oc=5",
-"ts": 1797893592,
+"t": "The 11 Best Video Game Hidden Gems of 2026",
+"src": "Polygon.com",
+"url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5nM2lxZXN4eEtlMlZXQXFPcDdtWElENWp4Z2hLdUdXUDJnTjdtQ2ZnbHNINDFmNHpwVTFLY0dndjhzVEdBTXZGaWd6QXNxa2ROT0VzXzdNTU9XaHZ6MTkzNnJWTQ?oc=5",
+"ts": 1797975018,
 "cat": "Gaming"
 },
 {
-"t": "15 Best Video Games Celebrating Anniversary in 2027",
-"src": "EarlyGame",
-"url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQ0kwTHgwc1k2LVZDUmJBRVYzTFlHM3lNUms1LXM5VHItQ2ltVU1ZZ1RMSkUwbDQ4eXQ1Mk5QT0t6WDZ2VE9JUHVYMnphZDFrSVpZRHJldHFUV25CaU15eWJWZnpDRGdfZzBqbHJTSV9SbnpnaUlKTnAyYk1mWEFOTXp5UUNNb05oZG01Xw?oc=5",
-"ts": 1797881400,
+"t": "The Best Video Game Characters Of 2026",
+"src": "Kotaku",
+"url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1BWEJhT2I4ZmRqY2swNlNrU3hOZ1JQc203ZG14eGx3TFMtUkZnSUllN1VkbXl2M0g5RElzZVRiNWJZRFBXX214UnBMMVJRRjBocGRob3BJeUJjYzc4OFhYb1FwUDJ5WkgwN05UWTh3ZHJQa3hmRExR?oc=5",
+"ts": 1797967098,
 "cat": "Gaming"
 },
 {
-"t": "GTA VI Is Easily the Best Game I Played This Year. But These 9 Are Worth Your Time, Too.",
-"src": "Popular Mechanics",
-"url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNV3NMb2JBQ2hNbk9EU2lxUGlUcktlUm5QN1pHcTkzWDdpRjhMWWFISHd6UzRkS1ZmTmtscTdGdTRXQ01Ydnl2WXlXZm1FRUhVanZNQk9VRFVZSHdhSnF1RVNESXVjV0lVNzVXa2d6eW9jWHNhTXE1MWtINU1rRUo2QTFzV1hRNEZh?oc=5",
-"ts": 1797764400,
+"t": "The 20 best video games of 2026",
+"src": "The Guardian",
+"url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBkQzJGbHoxVzMxTWViQUYwSlYxY09qcVZRWjZ6MEN1azFxTElKanUyaWdmVXc3U2N5NER6MU43QkhlN2RuQ2w4eGJfd2dUZ2c1NWROclFlZ2ZkOTlibTZEWnFfaTZMbFNVV2FRMmc3VThTcEFERy1fN2NjOEVXZw?oc=5",
+"ts": 1797957480,
 "cat": "Gaming"
 },
 {
-"t": "The Top 10 Best Video Game Intros Of All Time",
-"src": "Game Informer",
-"url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQa0RWdTlZYldKRlBUSVh3aGphTnpYVjdOaDU2ZmI4WXM4SnRzSDNJZ1FHZnlMUVlXZzZTSjBoTzVCaGJhT29vUV85M0UtQVRUeDFtTEVReWJKWUQ5YUk2aTF0TVd0MEZNUHRUTDFDR2RXdHQxa3p1RjNsb24zT1lXYmxnajBPd3RPWE9kTThnUEc0RUU?oc=5",
-"ts": 1797619010,
+"t": "AIPT’s Best Video Games of 2026",
+"src": "AIPT",
+"url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE05TnJRWlRVY1U2NVhSbl9vWDIwakFkYVRobjZTRTc1SURPVFdMc2x4bEhnX1Y2N2VVTjVWV3hadEVLMmpzUGI0TmFZRzJpOVNVUGJtVjkyaVhBQmpnVVZ6TWk4N05hMnhNTDJ6Y3FhOEJKcHc?oc=5",
+"ts": 1797947700,
 "cat": "Gaming"
 }
 ],
 "howto": [
 {
-"t": "Google Antigravity Comes To iPhone And Android Phones: How To Download And Use It",
-"src": "Times Now",
-"url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPdGR4UjJqdEhmVzdvZ2R2UnV1cXdLWkF5MVY4bzlobFROUHR3bzRubHBDdDdUSmNEMDFLNnBRZUQ5eTVNYTZvQ3VoZGhkbVYyWndqX3FLZmJhMVRDbE5mSGlzZEw2ZE5DTmNDc0otUlM1aFZ2WFN3emlXT3lrMHM1VldwSGN6T3d0UVdRUGs2S3k0dnBWNHR1V214eUdUbXZkS2tDLVhqX0xJT21xZEFUTzlKaTdybkF3Y3NTNGFzNXhJUGEwTDNhMEQ3VEdDQmk1LS0zMERDVVBWN2JDM08w0gHkAUFVX3lxTE9Ea182RXZ6RTRfMGR2YVFPODUwWV9NTHI0ZER5ZXpvdkNVcVlRY2NDQTU5b2VGZV9sbGNJbkpPbGtYVHlRZ29XZTNxcEdxRGhDT0RHQk90bG1SLTc5UGE2SVRBR19XaFdKYzU1X0J4Y0xUZHlWZE1na0RLUXpiYzNVenFZekhKVWE0YjFDVGN6NnlxbEplZTFhZmh5UGFUQ0QtdktLM0RoODctUDMtS0ZEZlUxaTk4el9IQ1lWdDh0ZkZ1TWJfdXRVa3E4d1dDamtMZFIweE1qX0ZxU050TC15YVpOaQ?oc=5",
-"ts": 1797919718,
+"t": "How to use Google Chrome's popular 'Tab Grouping' feature on Android",
+"src": "TechPana",
+"url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxPeGRqSlZFU083T3pVd0E4ay1ZQVYtZlYxR3NkaDl1dGtuUENTQXpqQXZTUFhHUUUyTzRvYW5lX3NUQkw1LWFZYjNjb0V5U0NaT1ZUVl95UTdLUk42VlR6bk9NU2h4RVN4Qm1paHltMTBfVkp2eHhTN3JTdG5taFV0d3NtTWhlb0g5VkVUQ25qb0s5OGl6b1k0Vl8xWGNIZXRTS1hnS1hCejIwa3RsZnlfVWQ1bzMteV9EbzEwVTFqTEJ3bWR1Y1M2RE9YOEFWdVJma0VTcjdOai1rQjNkSmtFR1dlWmxGTFVXRXVrTDFfUHhkcXNDYUxoWVpicE51NjlDY3BYaUtRX3NPMTkzSHZMeExua3hwSHBhY1J2aXh1NGpQV1lKUk9GQkJoSW1QcTVvZVNFbTdHWjZ4eGxu?oc=5",
+"ts": 1797978762,
 "cat": "How-to"
 },
 {
-"t": "How to Access iCloud Photos on iPhone, Mac, PC and the Web",
+"t": "How to transfer everything from a Windows PC to a new Mac",
+"src": "The Apple Post",
+"url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOczdtcU5PeDRpSVc4ZjIzRHZxY3NtZkdEWE9HdzdGUEVjSXd1bVNJM0ZqMTVMNHJQb0hzdDlPeE1tLU4yR2htM05nMFdmUUc4LVpQQnZvMTdlbE1pbGNQeFRPQnI4RlpHVHRZVHAtYTRodDRmenBBVWRueFFZaGNxU2trVGVIalBjNXpmcF9WY0pfUlI1S3psSzJ1WjN6ZlU0QVpjaHFNTdIBrAFBVV95cUxOWWJZYW5hb2ViM0pndThqYkp0RTRoTFFud2xtekEyUE9uRkxzUE5TajFFZU1Qa1RCaFV4WDlMNVF5UTQzSF9vYXoyRXBLUzB5WW5uQmdyNHhMMm9ETGs1THFPZ0R1STQtd3JzQ2RKMGtYY1hwb3U4dUFQUWVNR2xsWk4zUTVCNWNFY0gtSWNzcW9tMGxvaDdEdWJkd0RhT1dOVHhZdm5FZHFlNXJ4?oc=5",
+"ts": 1797967241,
+"cat": "How-to"
+},
+{
+"t": "How to Transfer Photos From Camera to iPhone: Cable or Card",
 "src": "Digital Boom",
-"url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0xVUgtWG4xZUF2UzBKYl9ha3VUTDhDanhFWmFZcTkzMFJlLWhYSElYd21TdmpSNDVZUkFsOU8yY1lqNTQ0cXNhUDJMV3ctckRQa21zZ0dUYWlZTXpaV1JZbXplMVIyb3pibXE4OA?oc=5",
-"ts": 1797907836,
+"url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSkRhTGNUSm5iYUM3Z256ZlJiMlBuSDVZemhpTUVjakVRZkxDRWR0QzJvUWZISjZZTUFYWHc5ai11NUdaOFVVMzI1VGxXTFdSTmVDcFZMcHp4QlFRbTRCU1FKV2NnLW96em1fTnFtYXhSNEhhZ1RJNG4wQi1FLVV6MnVPQQ?oc=5",
+"ts": 1797950562,
 "cat": "How-to"
 },
 {
-"t": "Android Auto Video: Which Cars Work and How to Check",
-"src": "AndroidPure",
-"url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9zZDFkSXViVmNjTUx4VDVsZjdHb3VwNjAycHE0UnVRbG5sbG9FZnM4LTBMVUpCWjBfMWZDZnV3cVlDT0x5cGZEd2FiSjRfOXUtaW01T0xJaVpVQ2N4SkZ2aWlSM21VNWxGUUh3X0t1RQ?oc=5",
-"ts": 1797881459,
+"t": "How to transfer Kodak Charmera photos to your iPhone",
+"src": "Mashable",
+"url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE12aXo2UDlLcEIxQVhOTjJjZ1RWS2Y1ODF1cGx6SDFNOW11b3lTR0s4dHptcDF2T013M1FkV05tU05GdDAzRG5CUXNzRTlLa2M3b3hSblZXWHFxWE9qaC0zaklsLTExUkhBbU5aSUFRcXJ5bi1PUkExaFNuSTVEZw?oc=5",
+"ts": 1797934068,
 "cat": "How-to"
 },
 {
-"t": "How to Enable Xbox Mode on Windows 11: Requirements and Steam Machine Comparison",
-"src": "Windows Forum",
-"url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMzFKd0ZIeFNOano3Q2xBb0lfc2Y4ekc2TnlxWDFVU0NfdjFlb0RUR2Zsd25FZkhoWk96VlhVZnhOaUhRdlZjZ2w1NFlLRmpOM0Q2b0xsd3p4NGpxNjZ5Wlh1WTMwUDE0RlNCd0tiLWwzdF9Cdk55WjMzU1FrTU9GUHRDUHVDcGlNbjJJZjZiUEpHT3hIbDlrWTAxV1hrSDBIbmxVaHdTY2RTRmJkYTFOd0wxU19kcFNE?oc=5",
-"ts": 1797878266,
+"t": "New AirTag not connecting to your iPhone? Here’s how to fix it",
+"src": "The Apple Post",
+"url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeXA0aXpNZ1JBeURfX0RuYklzbzZBYmxRd0pyaExyYkhwaTVyZ05rRmwyVXF2dHBjbW8yTWhIeDZ3MkV6UmNGd0xkV2pUUEd5TkFYa1ZCOUNBSU5hTHd4NXRiQ3JjZ0t5Q1Q1WTVjbzFwc0VpLWVON2RJcWJxeDZHa1VlQVdIU2ItajFFRXJOdm03UlRqZng1aExWMmc2cFh2TF9QR1lXX0xHRG_SAbABQVVfeXFMTWhUS1VrUFFQRGtYZ0s5LU1jX0locVhTcGxuQkQyaFBiNUtaVFRhbFpaVTBjdmd1TkxmSnVoLS1DdDBIRG82YWNXTDZWUmtrR0R0OWZzYS11NGxCdzQtMjBxcDNma0VKbmJTTmhIR1pCS1ZsMHB1Rmw5YWNBYWs1Sjkzd3BjdEpTN2hGX3ZGb2ZPNVlOY1ZHeE1yUHhZQlJPRzRkMWEyVGxkNWQxYnFPUFc?oc=5",
+"ts": 1797933327,
 "cat": "How-to"
 },
 {
-"t": "Meta's AI assistant Muse: how to get rid of it",
-"src": "RTE.ie",
-"url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZ05kRDVUT2FIcEtBdmZCYVo5eHdsQXZkZHUzMlkwX2hUQlhDM2IyeGFWT00teUtUbmd3R0hJUUwzMTl5aUlGRWFyZnUzbFl2azVuOWJHNE5mX2swOFB0UlJjUjc4ZU1ySEJOZFEyT2t5cFdPanJMTlFaSXcxekx1bg?oc=5",
-"ts": 1797857397,
+"t": "WhatsApp introduces feature to hide online status, here is how to use it",
+"src": "TechPana",
+"url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9aRWc2SVhuVEMxX0Z2V0ZLTHRnQTdsb3ZtOS00eGdzaGpPc3JaS19KOXRKRWdOYkZXT0lvcWoyQmRBWUFPRVNzRzRmeVlaUFRhdGwybjdsbzVXZDNYRjBJTmZCU1hidFlnb0Fha25QOE9uUQ?oc=5",
+"ts": 1797929610,
 "cat": "How-to"
 },
 {
-"t": "Xenia Canary: How to Enable Game-Specific 60 FPS Patches and Resolution Scaling",
-"src": "Windows Forum",
-"url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQS0V3X0pIUC1fWGhSS085WGM5REVvSDFLYkJIWlFUNDlZOVpnTXBJWmFuR3FRUzRLLVQ1ZHZtUmZxMWx2RVZWUHlXczN5TGNFQjFJcDh4NUlPQnpjTlBScVJEQUdjQktQS01EeGk0ejJ1WkZLcWotUnBYZWlqSk5zX0RNWkt5ZUFqWFJBZF9BZnFaM214cTYtQmFTOUFsWW84Wk11VjVBWG1OVDgwOHhtZElYWks4V2M?oc=5",
-"ts": 1797855718,
+"t": "YouTube on Android Auto: supported car brands, viewing requirements and how to check compatibility",
+"src": "KarloBag.eu",
+"url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNb3NMeDJhQUd1c1Y3cTdTUzd3aXdWUHFmcktkT0hnY0VmV29UNXUweGxzc0x6N01kX1hRaVU0b2lWVjgzLThjT1FtNDBOMVo4bElDZWJleFhQQjZ5dEFXSXBoZ3lqNDM5MWdCZEhpUGgwUzloMk9oZVZDOXRORjFfX2VhMWZUUlJqX0t6a3d4NEt1NC1OQ2JiU25LNDVvUFZCbFFjOVMyMUI4RTd0NEF0WGlzS3NtanRENGxvVmNR?oc=5",
+"ts": 1797927090,
 "cat": "How-to"
 },
 {
-"t": "ChatGPT Ads: Which Plans Show Them and How to Turn Them Off",
-"src": "Digital Boom",
-"url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB3ZWFDeUViYmNUSlpBaEQ2ZVRUbU9UdWh5bGJUTk9xV1NhWkJ0dkt4V1NfVzVJWERjMjlpWFh1bFJhVzJ5T0JjdVYwYjVfd0lhbzNCMXdCWnZKUQ?oc=5",
-"ts": 1797841176,
-"cat": "How-to"
-},
-{
-"t": "How to natively add text to screenshots in Windows 11's Snipping Tool",
-"src": "Windows Report",
-"url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZ1dybm93V3NpRXlkRmxub0Y5M2Utd0tCNDNCaERrWFdBUkpYeGhSazF3YmItcjVrUUxkZ1c1eW4tamRac3dQTnR2a3ZJWFJPaFdCajRfRlUxczUwYS0yVERWdGVlMnc0Y05Ed29leFZfVDBuWU5vVjItZDhSNk5SSlV1b1h4R3RuVG10OQ?oc=5",
-"ts": 1797836102,
+"t": "How to Transfer WhatsApp Business from Android to iPhone",
+"src": "Nokiamob",
+"url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVk10TDRZU3BrY1hBc25JRzV3MGVMV3RiMG1EVVROcWRrVm9XX0ViY25iV09GSXozZnp2aDhZdldhT0RwekZxdUNIYUl5TktGZVItSlBDaXo4OW1XYjRGenFWT0w4a2V4SEdLc3JyWllvMXdKTWJmR2txeDIwU04xaHR1TDBmZUlidF84MWQ5VjlnS0E?oc=5",
+"ts": 1797926252,
 "cat": "How-to"
 }
 ]
