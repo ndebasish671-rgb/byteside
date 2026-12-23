@@ -1,6 +1,86 @@
 {
-"updated": "2026-12-22T07:30:16+00:00",
+"updated": "2026-12-23T07:08:21+00:00",
 "items": [
+{
+"id": "2026-12-23-briefing",
+"kind": "briefing",
+"date": "2026-12-23",
+"model": "gemini-flash-lite-latest",
+"title": "Today in tech: Apple updates, quantum research, and more",
+"dek": "A quick look at software updates, quantum computing studies, and recent industry news.",
+"sections": [
+{
+"h": "Apple moves past iOS 26",
+"p": "Forbes reports that Apple is signaling the end of iOS 26, encouraging users to update their iPhones to iOS 27. Keeping your phone updated helps ensure you have the latest features and security protections.",
+"sources": [
+{
+"t": "Apple Signals The End Of iOS 26: Time To Update Your iPhone To iOS 27",
+"src": "Forbes",
+"url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQQ00zaEI3a1NCODNRVVdBSW84Z1FhRVdzMEVEYkVfS3dTOG5FWkRRU2ROOFByUWRBV3BoY0FEdEdRb0JMR0gwMEt1aWdFZ3J6aFZrdklKT1B5ejdmLWcwbmdfSGY3RTBzZlJ4TzhtVm5NcURqUEJacjdDRGhIMkZYUnN6SmlFdmd5Z0xQa2xCem41YW0xdy1yb2xRNk1BQ1BibmVySFBvaFBSS3lmVmVMVzJBUDgzbFQ2UnQ1WkhzWVlHMlp1cDFJZg?oc=5"
+}
+]
+},
+{
+"h": "New approaches in quantum research",
+"p": "Recent studies suggest that dressed-up qubits could make quantum gates harder to knock off course, and light-based quantum computers could potentially take on nuclear physics. These developments point to ongoing progress in making quantum systems more stable and capable.",
+"sources": [
+{
+"t": "Dressed-up Qubits Could Make Quantum Gates Harder To Knock Off Course",
+"src": "Quantum Zeitgeist",
+"url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNOWwzMDVGa1hUV2dkWkVrcXF3RTdYZUFLS3RNbGh6T0ZoQzl1dVVfYV9XNV9hYjQ5YXdEMTRnWE5wVlkwc3o3b0FjX0lKMTNKZWxWdHZYb0t3Rkh2TUhfU3ZLaktFZzQ1c29OdjY2RjNyMGRpSDFocW5pZER0TG1kMGFZTS1XWS02QnhiZDhjUQ?oc=5"
+},
+{
+"t": "Light-based Quantum Computers Could Take On Nuclear Physics, Study Suggests",
+"src": "Quantum Zeitgeist",
+"url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNLUprY2plR1dCNUN5Z0U5RURmU3dPWExkSW9JME9lREd5dzNMWnVEbFNSUDVtSGJGQ1JjTlQ0cDNsZ2tGd1JuODJqUTVRb0VuMkFNRHlmQ2VpNHh1TGhtNFBQcDJxMzFWQ09GdkROQ2tNOFRPTXFDZEdTNHlGeG44Wg?oc=5"
+}
+]
+},
+{
+"h": "Data breaches reported globally",
+"p": "Sompo Japan reported that a breach at a survey provider may have exposed over 27 million records. Additionally, a data breach at a telehealth company impacted 115,000 current and former Chicago students, highlighting ongoing digital security concerns.",
+"sources": [
+{
+"t": "Sompo Japan says breach at survey provider may have exposed 27.57 million records",
+"src": "Arageek",
+"url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONFRWSmRkS25DMk80bWw3T1R5dFFlcEx5YUpub0VWSU94RTIwWjJ0cGZycE9KSEFrMGFPMUdVZFAzazkwcnJpU0toaGhncWp6LXZRZnppRHV1dFJFUHl3bWZqT1IwTWFtS21Oa1RuZDB5STh2SWFtM0llcTVSNC1jLWRudVh6Sl91RllqaDZoRDRYdUZ3Y0hMeVQ3eTh0dUJPMkpmdlI4bFZmcG5I?oc=5"
+},
+{
+"t": "Data breach at telehealth company impacted 115,000 current and former Chicago students",
+"src": "Chalkbeat",
+"url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbnhNQjFxdGd4WjVkakFjdFVsMW5mZ3JRbkpsNWVHSTlTNHJzUm9yWGQ3TzdpVW80R2RpRHN2X3puUXlZU0JRRDg4SFdXc2RFN21ZRDRIRG1OR2pUajV1NTNFNzRrZE9mZ2VEa3dTVWt4NDFDWGJpN1NBNUhIOEtTaTRNWlBrRll1V2lpQU55MXg5QXJLbGNkbkEzNHE4MFU?oc=5"
+},
+{
+"t": "Japan: Sompo Japan Insurance reports major data breach",
+"src": "Asia Insurance Review",
+"url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOZm9OMzc0YXNINEdnYUV4MUVPbDU5NDliVDZLdV9sRDJRbUVFbU9EWkkxSXQ4aDFJdUZKcEIyalYzWmdJQjJyNHhPM19MMnZweFhsQzJvX3B5QklxU0xGTWhpOHVJYVpuWTVITnFvUnNhblo3NGdTbGY4U19KN3ZRX1Mta0ZERXZ2dC0yZ053eFh0Y3pNeUxoOENDaWJDVGVBemRnSUlGRUgtWk05Z25IRUExN0d0NExsVGp2RG13VC1KdlpZV3VORlp0cERrQktaQ0Zn?oc=5"
+}
+]
+},
+{
+"h": "PlayStation 6 disc compatibility",
+"p": "GameGPU reports that the upcoming PlayStation 6 will offer compatibility with older discs via an external optical drive. This could give players an easy way to keep using their physical game collections on new hardware.",
+"sources": [
+{
+"t": "The upcoming PlayStation 6 will offer compatibility with older discs via an external optical drive.",
+"src": "GameGPU",
+"url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNdk9ZLUZrV29rVTVRVjBLSkdLblVtMHIwcWpiOGJrTlNLWkJIRzV2MVpLV3pIX3N6R0dWdXVlcnowVHdlMUdSOGhyS1ZtZDlac0Y2VE9iQUQyT0t0NXRRSDdhYl9PNHllLS1QMldjaHllOUNuSVMySVUzS1UzcHdrMmpyeW1SbktCZ2R6Y0U0aDZ4OWtGUUFOUjJOMWpJZGh4b1BtNVhIQm1BRUZaM05OVXhOYllxRmdwclBtRUwzU0RxZVpmTjhpMUYyUHBDeEFWc3M2ZnVjSVdoN29aRXA4X2Nn?oc=5"
+}
+]
+},
+{
+"h": "Samsung and Intel collaborate on vRAN",
+"p": "Samsung and Intel are bringing AI-powered vRAN to commercial networks. This partnership aims to leverage artificial intelligence to improve telecommunications infrastructure performance.",
+"sources": [
+{
+"t": "Samsung and Intel bring AI-powered vRAN to commercial networks",
+"src": "Intel",
+"url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNbDZ3OFczMDJpNzBtaldETHFZSnM4OWhwMWx1NlB5VWZvamE1VDFUNmhiakoxeEhWN0FuZXFhYzBGMXpuREI3QmlhLWozSGtRc0loZGhxaUY1UjU4MFU0QVU2cGNOeVlyNUVRenVyYmpiWVd1NGEweHVDVkotcFl3SDZXSkc1ZnpmYVpRdFRNOUtzR1VaOEhDdkJQcVJLYWdOWndHWlVGSVFNVFJsUzJNVWw5YnFCSDR4ekcxUmxxQW5oSzlD?oc=5"
+}
+]
+}
+]
+},
 {
 "id": "2026-12-22-briefing",
 "kind": "briefing",
