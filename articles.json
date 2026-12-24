@@ -1,6 +1,165 @@
 {
-"updated": "2026-12-23T15:00:01+00:00",
+"updated": "2026-12-24T07:21:38+00:00",
 "items": [
+{
+"id": "2026-12-24-briefing",
+"kind": "briefing",
+"date": "2026-12-24",
+"model": "gemini-flash-lite-latest",
+"title": "Today in tech: Oppo launches large battery phone and Apple plans smart glasses",
+"dek": "Catch up on the latest hardware launches, security incidents, and artificial intelligence developments.",
+"sections": [
+{
+"h": "Oppo reveals new mid-range phone",
+"p": "Oppo has launched a new mid-range phone featuring a 7,000mAh battery, a 120Hz AMOLED display, and a 50MP periscope camera. Large batteries and high refresh rate screens continue to improve everyday mobile experiences.",
+"sources": [
+{
+"t": "Oppo launches 7,000mAh mid-range phone with 120Hz AMOLED display and 50MP periscope camera",
+"src": "Notebookcheck",
+"url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPTlllQ0RGYU5RMGtBTGZBcjl6NUNQbFZGR0pkMnZwOFJMTzJTd3ZUcnduaDNsRDNMTml2anhSdVY4QXlFeFBXNjlwNXpIQml0SnlBbmtySVJaR2w2QllNT3dBYWVPaFdNT0FacDlibWprNlViOVp3eXlEZG9Ob2VndVI5NW1XcTFVLTVHZGkyN2U3RUI3cGFYTS1UY0M4cnhRMWhESmhOV25aNlY5N09wRzFGLWJ6OVd6MDQ4blFyNS15ZGN6d19xWnNyb0lyZWFa?oc=5"
+}
+]
+},
+{
+"h": "Apple eyes future smart glasses and AI updates",
+"p": "According to reports, Apple is looking toward artificial intelligence advancements and the release of smart glasses in 2027. These future products could bring new wearable technology options to consumers.",
+"sources": [
+{
+"t": "Apple Eyes AI Advancements, Smart Glasses In 2027",
+"src": "Investor's Business Daily",
+"url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTXU3TGtkMDlyUVRMT2NPZlR3UTZubmpFVy1IbDlrVk1Ld3ZKVjdoNko3blRXT0lHUE41Tm4zR09BTmhoWGItcXdjWll1RlI4N0hGTGlDc1NuZTZUMUxOemNaNEREbEZScjJZSVF3VlJTWDBIeWZGTG1vM1puSExtVUhib0FPZzNPV3VscFhhRGpIMlVFRm1jbEcwLVZHZlR1VV81Zg?oc=5"
+}
+]
+},
+{
+"h": "Fake coding challenge breaches workstation",
+"p": "A fake coding challenge reportedly breached a 1Password Linux workstation. Security incidents like this highlight the ongoing risks developers face from targeted social engineering attacks.",
+"sources": [
+{
+"t": "Fake coding challenge breached a 1Password Linux workstation",
+"src": "TechRadar",
+"url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPdUc5LU5ibHZkaV9ITUFUUTRhS0UxXzBIUDQ2NmVKSFNVNlZYTWc1YkVZcDFZOU83djVjQkNQYjFFSF9BRVBxUFgxRk1DT1dibFRia1J2bFFqOHdiUW1pclVmWDh6OG1QNm5DRElOZGIzbGZYdTBWWkdPdHNrYnh0YXNnOEw5LXgzMk8yU08ycUdwOEJzcVEyLThOaElhX2pVRHlVQTgxN0FCVW14TDNxdWdHdGRmZkhheC05T29JaHFuTXc4SDk2WTRkdWpNUnNKOGRhWWhPVTdDSG8wSVdrMlFYQ2J0aUNILWNBbEVzUmplT2hqUFEwUXFfR1ZYWncxZ1Z0Sjlnd04xMGVBbTdxdA?oc=5"
+}
+]
+},
+{
+"h": "OpenAI CEO calls for regulation",
+"p": "The chief executive of OpenAI has reportedly called on United States authorities to regulate artificial intelligence. Industry oversight discussions continue to shape how developers and governments approach the technology.",
+"sources": [
+{
+"t": "OpenAI CEO Calls on U.S. Authorities to Regulate AI",
+"src": "blue News",
+"url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNOHh5WEtNTGpIdXFjZkU1R3ZyMlozRXBXc0d0eTVKa3c2QTljY3JkZVJUSmZ3UFRRN3ZnSF9wWHprT1NwcW0xV0lXVlBHLXRPdHVZSVNpMzJ3TEdCQ1VWemJPNFJabTZDZnRyX3F2ckpObWd1eDVLXzhwaFZqTXJyNVJQdXlwRGpyT3YwanhVRHZ3ajN6SVlhdA?oc=5"
+}
+]
+},
+{
+"h": "Nothing phone leak suggests budget option",
+"p": "A new leak points to the Nothing Phone (4c) as potentially the cheapest phone from the brand yet. Budget-friendly releases give buyers more affordable choices in the smartphone market.",
+"sources": [
+{
+"t": "New Nothing Phone (4c) leak points to the cheapest Nothing phone yet",
+"src": "PhoneArena",
+"url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWEpSSzJNdGNzMXczVHNuM3dFZU16bGFCamlMSHpGN1l1N3pzMXB4T1N6ckdnR0ZGa2NnR1FBaHlsaWtGQUtnSThYUVFCVXYzNV92S3dCQXJwRWo0RS1Cei1YUGhvdWdqTXNIdjN5SXBWVEU2a2w1dUJoV25GdHNZUzhmZkhPTm5HV2FfMEYzejZwUkFINlhKdkNmd0RpRmREX004TUtwc0dVTU0?oc=5"
+}
+]
+}
+]
+},
+{
+"id": "2026-12-24-explainer",
+"kind": "explainer",
+"date": "2026-12-24",
+"model": "gemini-3.1-flash-lite",
+"title": "Explained: What is a periscope camera in a smartphone?",
+"dek": "Discover how this clever optical design allows phones to pack powerful zoom capabilities without adding bulk.",
+"sections": [
+{
+"h": "The challenge of smartphone zoom",
+"p": "Smartphone cameras are limited by the physical thickness of the device. To zoom in on a subject, light needs to travel through a series of glass lenses before hitting the image sensor. Traditionally, the distance between these lenses and the sensor determines the zoom level. If you want a high-powered telephoto lens, you need a longer physical distance. Because phones are thin, engineers cannot simply make the lens assembly longer without the camera bump protruding significantly from the back of the device."
+},
+{
+"h": "How the periscope design works",
+"p": "A periscope camera solves this space problem by turning the lens assembly sideways. Instead of the light traveling straight through the back of the phone to the sensor, it enters the lens and hits a prism or mirror. This prism reflects the light 90 degrees, directing it along the length of the phone's body rather than through its thickness. This allows the camera module to be much longer, providing the necessary space for complex lens arrangements that enable high optical zoom without making the phone thicker."
+},
+{
+"h": "Why it matters for everyday photography",
+"p": "This technology is a game-changer for mobile photography because it allows for significant magnification without sacrificing image quality. Unlike digital zoom, which simply crops into an image and reduces clarity, optical zoom uses the physical lenses to get closer to the subject. This results in sharper, more detailed photos from a distance. As manufacturers continue to integrate these systems into more accessible devices, users can expect better telephoto performance in a wider range of price points."
+},
+{
+"h": "Recent developments in the market",
+"p": "The technology is becoming increasingly common in mid-range devices, making high-end photography features more accessible to the average consumer. For instance, recent reports indicate that Oppo has launched a new mid-range smartphone that features a 50MP periscope camera. This suggests that the technology is moving beyond premium flagship phones and becoming a standard expectation for users who want versatile camera systems without needing to purchase the most expensive handset on the market."
+}
+],
+"sources": [
+{
+"t": "Oppo launches 7,000mAh mid-range phone with 120Hz AMOLED display and 50MP periscope camera",
+"src": "Notebookcheck",
+"url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPTlllQ0RGYU5RMGtBTGZBcjl6NUNQbFZGR0pkMnZwOFJMTzJTd3ZUcnduaDNsRDNMTml2anhSdVY4QXlFeFBXNjlwNXpIQml0SnlBbmtySVJaR2w2QllNT3dBYWVPaFdNT0FacDlibWprNlViOVp3eXlEZG9Ob2VndVI5NW1XcTFVLTVHZGkyN2U3RUI3cGFYTS1UY0M4cnhRMWhESmhOV25aNlY5N09wRzFGLWJ6OVd6MDQ4blFyNS15ZGN6d19xWnNyb0lyZWFa?oc=5"
+}
+],
+"reel": {
+"hook": "How do phones zoom far without a huge bump?",
+"scenes": [
+{
+"voice": "How do phones zoom far without a huge bump? Smartphone cameras are limited by the thin shape of the device.",
+"onscreen": "Why phones can't zoom",
+"visual": "A thin smartphone outline with a camera lens."
+},
+{
+"voice": "Normally, light needs to travel straight through lenses to the sensor. High zoom needs a longer physical distance.",
+"onscreen": "Longer distance needed",
+"visual": "Light rays traveling straight through multiple lenses."
+},
+{
+"voice": "A periscope camera solves this by turning the lens assembly sideways inside the phone.",
+"onscreen": "Turning lenses sideways",
+"visual": "Internal view of a phone showing a sideways lens layout."
+},
+{
+"voice": "Light enters, hits a prism or mirror, and reflects at a ninety degree angle along the phone's body.",
+"onscreen": "Light bends ninety degrees",
+"visual": "A light ray bouncing off a prism inside the phone."
+},
+{
+"voice": "This creates the space needed for complex lenses, giving you high optical zoom without a thick phone.",
+"onscreen": "High zoom, thin phone",
+"visual": "Zoom icon expanding without the phone getting thicker."
+},
+{
+"voice": "Optical zoom uses physical lenses instead of digital cropping, giving you sharper and more detailed photos from a distance.",
+"onscreen": "Sharper distant photos",
+"visual": "Comparison between blurry digital zoom and sharp optical zoom."
+},
+{
+"voice": "Now, this tech is moving into mid-range devices like Oppo's new phone, making advanced zoom available to everyone.",
+"onscreen": "Coming to more phones",
+"visual": "A phone icon transitioning to show a camera module."
+},
+{
+"voice": "Want the full story? It's on Byteside, link in bio. Follow for a new explainer every day.",
+"onscreen": "Full story: Byteside · link in bio",
+"visual": "End card: Byteside logo, the site address and an arrow pointing up to the profile link"
+}
+],
+"cta": "Want the full story? It's on Byteside, link in bio. Follow for a new explainer every day.",
+"caption": "Discover how periscope cameras let smartphones zoom in far without adding bulk to the device. Learn the clever optics behind better mobile photography.\n\n📰 Daily tech news on Byteside, link in bio.",
+"hashtags": [
+"perisoopecamera",
+"smartphonezoom",
+"mobilephotography",
+"smartphonetech",
+"phonecameras",
+"techexplained",
+"gadgets",
+"opticalzoom",
+"mobiletech",
+"futuretech"
+],
+"seconds": 50,
+"model": "gemini-flash-lite-latest"
+}
+},
 {
 "id": "2026-12-23-briefing",
 "kind": "briefing",
