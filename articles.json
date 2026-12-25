@@ -1,6 +1,173 @@
 {
-"updated": "2026-12-24T07:21:38+00:00",
+"updated": "2026-12-25T07:37:53+00:00",
 "items": [
+{
+"id": "2026-12-25-briefing",
+"kind": "briefing",
+"date": "2026-12-25",
+"model": "gemini-flash-lite-latest",
+"title": "Today in tech: Apple patches security flaw and Microsoft warns on AI cyber attacks",
+"dek": "A quick look at the latest updates in cybersecurity, smartphones, and artificial intelligence.",
+"sections": [
+{
+"h": "Apple fixes actively exploited zero-day flaw",
+"p": "Apple has released iOS version 27.3.1 to patch a mobile backup zero-day vulnerability that was actively exploited. Users should update their devices promptly to protect their personal data from potential security threats.",
+"sources": [
+{
+"t": "Apple Patches Exploited iOS MobileBackup Zero-Day in 27.3.1",
+"src": "AI Weekly",
+"url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPdmxTQmdvT1o1alJERlNKWkhYazg5d2FPMDJZYjR2cmMxR2h3ek5CRGstNG96S2RUMXc4ZEdRYUlWVFR3UnJlN2ZXeEFsZ2Q3UFlDZkY2dUQ4R2d4V1MxaDJEWXZZTkNVaVQ5VDNJOFRBWnVWeVZEZWhLVGtfblpOMi1zaFp5S1lIQ19jNw?oc=5"
+}
+]
+},
+{
+"h": "Microsoft highlights low cost of AI cyber attacks",
+"p": "According to Microsoft, hackers are using artificial intelligence to accelerate their operations, with some AI-powered cyber attacks costing as little as $30. This growing trend is driving a surge in global cybersecurity demand and procurement.",
+"sources": [
+{
+"t": "AI-powered cyber attacks cost just $30: What Microsoft found about hackers’ operations",
+"src": "The Indian Express",
+"url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQNS1VMENHdlJLY21WSXFRZE03dEVPZ0x6TDEtaUpHSG5sUnRNcmJtS3BaQWNOVTlWODdYYUVibkRPZEJMLUd5dW5TelcxcmFwaW5HUDBtVTlnVzZqeVNxeG9QR2p0U1ppcldIUE9zU2JSWmk0Z3hEcWZERGNlYVY4R29CZ3MyQ0tUZVg3eFo3SXltbTVKS05qS1c0S3FBYWpOSVhvaTgybVk4dmVEcENXV05obms4TXVhajRZcXVXQlB2T3NiRjBqS2J3aF9LVFdW0gHXAUFVX3lxTE5YVmhBWVZoV0VVTVNoRGdkOC1uOFpWUk5BR0RMMFZ5Q2ZMSXVkbVhUX3FjQnVGbUthOUFWOUs3TmtNVXh5RUdvMmlpbWJuc0RVak5scXU3WGMxRERtVE9UWHpfME9fUGtkOHVrSGk0ejIxZ3NNSTBjV2pHQXd5REJENU1MSjdzRnplZEpTX3QxSElaVGgzSi1NQy1TNzdSQm1TVzZlV09PX0N4OVJoNHdJN2VtQy1SbzJPal9TbzU4Z3dheU4yTkFSMEFJOFRNYnRObmhKTUhB?oc=5"
+},
+{
+"t": "Hackers Use AI to Accelerate Attacks, Global Cybersecurity Demand Surges, Procurement Increment Could Reach $197 Billion by 2036",
+"src": "BigGo Finance",
+"url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE96ajludUM0M1BNTGdSd3lNd3g0QlVZRXBGdlVlRG1fOUxyUG5BQjRvaUpoNnR1WVhRejNyU0NfMWNQdjU0alpVeGE2QzJMQXhnZS1SdFl0T1JncHhJVlg3aTBMdGpJUG1tT0F5Vm1KUUdIR2cxOFE?oc=5"
+}
+]
+},
+{
+"h": "Data breaches hit major Japanese brands",
+"p": "Recent data breaches have affected millions of users in Japan, including up to 17.45 million app members at KFC Japan and up to 8.75 million people at Iris Plaza. The breaches highlight ongoing vulnerabilities in online review and membership systems.",
+"sources": [
+{
+"t": "Japan's Iris Plaza Data Breach Expands to Up to 8.75 Million People; Vulnerability in Review Posting Feature Blamed",
+"src": "BigGo Finance",
+"url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9uZXplcllZZkFmTG9IVWg0RWRvNWM5LUdyazJNYS1Nb3pfMWIza3JMSnZfN3JpT0lKRUswaEVTWFBGYXg4d1hCRkFzS0dTTjFiMjlZVmsxb2dpbmtCNEpnMVJqcVlzT1k0Mnh2aG9fZjUwa1Zvd2c?oc=5"
+},
+{
+"t": "KFC Japan data breach puts up to 17.45 million app members' details at risk",
+"src": "Startup Fortune",
+"url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNYmFHQTBZMDRwWUN4VzBNQ1NjbXBfeVZvWmlRcDc4NUROSjNvZkJha1FsQ2hRWm9GbFdJT2RFbEVxZy15VzdEY1R4WThKWHRVVW5TQ2ZnbVZXNEMtUnFMdWh0UnJId3M4Z3lsN0lGd3JvbGdEWWViYlJ2ZE1ZWDEwbkJxVncwUWRiakpvZ19BUGd3cmFISGU0Uk5rZVk3NjhSLW9N?oc=5"
+}
+]
+},
+{
+"h": "New smartphone hardware leaks and design shifts",
+"p": "Leaks have revealed upcoming specifications for the Samsung Galaxy S27 series, including the S27, S27+, S27 Pro, and S27 Ultra. Meanwhile, reports indicate that the upcoming Nothing Phone (4c) will drop its signature transparent back and Glyph lights ahead of its launch.",
+"sources": [
+{
+"t": "New leak confirms Galaxy S27, S27+, S27 Pro, and S27 Ultra specs",
+"src": "GSMArena.com",
+"url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVXo0YVM0c09Jemp2QWZiUWdzUmhTWk5GQTc4UkRodU5fcll3LVRCaTJUb1NvWG9EcE9kZU9uYW1aNUk5R3lsWHh3bUtZSHZGSDZsOXBVV3ZWMTFDVUdOSm1kUlQ2RVZpQnFMV3pkV0xwR1JUMC1GSXlJMHA0YmFFTEpwaUpER1M3S2V6ZGhfU3hRd3cwY0ljdGhpX0d6SDZPNUHSAZ4BQVVfeXFMTWhXcHlKS003VUNqN1lVVEw1V0d3YXU5SEN2NXI0OVhfMEp0LUFpbmJTYU5LaDhlWFg2T3VhRnRnaFR6YWlXQnZJV3dab0pQV3hhMVYxTEhaT2VVNGxqNWlwd1I4MkwzWHpiUGgwOGlpOEFaeENFVWRpOUlVZl9DcjN6eDMxbG16LXBaR1BHbGhmUnRITENlXzRkWHdNa2c?oc=5"
+},
+{
+"t": "Nothing Phone (4c) drops the transparent back and Glyph lights ahead of 28 December launch",
+"src": "Arageek",
+"url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQM19iampfb0RwSFA3bUt0eUFJZUlMaVZ4VjFhQ0ZuOEVSb3FRQnFEWkducmJXdE5LS2lSY1hfNW15X0ZBTVFnUTljb3BrNU14dDFPSl9PWHFxMXNOb1owYWdtazVvTE5ybUhWT21UX2RqcHdjRlR0OURmZjluV19DTXRCWEd4Y1JVNFRaRlRLQ256OElldGlkT0hXaGxITnZGcDZXNFU1T3hocVBNTGhsTm9Nc25UUQ?oc=5"
+}
+]
+},
+{
+"h": "AI model runs locally on MacBook Air",
+"p": "A startup has successfully shrunk a 26-billion parameter reasoning model down to 4.8GB, allowing it to run smoothly on a standard MacBook Air. This development points toward more advanced local artificial intelligence capabilities on everyday consumer laptops.",
+"sources": [
+{
+"t": "A startup shrank a 26B reasoning model to 4.8GB — it now runs on a MacBook Air",
+"src": "The New Stack",
+"url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA2OG1QdjNqU0NUdmVkakg1V2MxX2J3c2twdzgxeFozQ0RfQ0kzb19BSzBDWlZCY25ZM25VN29DZGJlOURqTTlnS0VfczZTaWJsaU9WbjdJVTVJc094?oc=5"
+}
+]
+}
+]
+},
+{
+"id": "2026-12-25-explainer",
+"kind": "explainer",
+"date": "2026-12-25",
+"model": "gemini-3.1-flash-lite",
+"title": "Explained: What are OLED monitors?",
+"dek": "Understand the display technology that promises deeper blacks and faster response times for your gaming setup.",
+"sections": [
+{
+"h": "The basics of OLED",
+"p": "OLED stands for Organic Light Emitting Diode. Unlike traditional LCD screens, which require a backlight to shine through pixels to create an image, OLED panels are self-emissive. This means each individual pixel produces its own light. When a pixel needs to show black, it simply turns off completely. This creates perfect contrast, making images look much more vibrant and deep compared to older screen technologies."
+},
+{
+"h": "Why gamers love OLED",
+"p": "Gamers often prefer OLED monitors because of their incredible speed. Because the pixels can switch on and off almost instantly, they offer very low response times. This reduces motion blur during fast-paced action. Recent industry developments show how far this technology is pushing, with ASUS recently previewing new OLED monitors that can reach refresh rates up to 750Hz at HD resolution. High refresh rates like this make motion on the screen appear incredibly smooth."
+},
+{
+"h": "The trade-offs",
+"p": "While OLED offers superior picture quality, it is not without its challenges. Historically, these panels have been more expensive to manufacture than standard LCD or LED screens. There is also the concern of image retention, often called burn-in, where a static image left on the screen for too long can leave a faint ghost-like impression. Modern monitors often include software features to mitigate this, but it remains a factor to consider when shopping for a high-end display."
+},
+{
+"h": "Looking ahead",
+"p": "As technology improves, we are seeing OLED monitors become more accessible and capable. The focus is shifting toward higher refresh rates and better durability for everyday use. Whether you are a competitive gamer or someone who just wants the best possible picture for movies and work, OLED has become the gold standard for visual performance. It is worth keeping an eye on these developments as manufacturers continue to refine how these screens handle speed and longevity."
+}
+],
+"sources": [
+{
+"t": "ASUS ROG Previews Five OLED Monitors for CES 2027, With Up to 750Hz at HD",
+"src": "Gizmo Times",
+"url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQeWpFaWg2b0VRQ2VoX3hlRGdBamJrdVdLSjRNOWRpbGVyTDZnNTgtUC1RZ1lUSjB4YWM3b2llSzFSa0FGRmF4WU41MEV1V3cxRHlIZGlEUFhqQ2E4bS10bVhOd1pzT3VLWmxuNnVTSWdLNGlNTV9TTF9JZ1REQjVaaw?oc=5"
+}
+],
+"reel": {
+"hook": "Ever wondered why OLED monitors make blacks look so deep?",
+"scenes": [
+{
+"voice": "Ever wondered why OLED monitors make blacks look so deep? OLED stands for Organic Light Emitting Diode.",
+"onscreen": "What is OLED?",
+"visual": "Glowing pixel icon turning on and off"
+},
+{
+"voice": "Unlike traditional screens with a backlight, OLED pixels make their own light.",
+"onscreen": "No backlight needed",
+"visual": "Comparison diagram of LCD backlight versus self-lit pixels"
+},
+{
+"voice": "When a pixel shows black, it just turns completely off. This creates perfect contrast.",
+"onscreen": "Pixels turn off",
+"visual": "Screen turning pitch black in specific areas"
+},
+{
+"voice": "Gamers love them for their speed. Pixels switch almost instantly to reduce motion blur.",
+"onscreen": "Built for speed",
+"visual": "Fast moving game character with motion trails fading"
+},
+{
+"voice": "Some new monitors even reach up to 750Hz refresh rates for super smooth motion.",
+"onscreen": "Up to 750Hz",
+"visual": "Counter ticking up rapidly to 750Hz"
+},
+{
+"voice": "They can be more expensive and face burn-in risks from static images, but software helps.",
+"onscreen": "Cost and burn-in",
+"visual": "Price tag icon next to a ghost image warning"
+},
+{
+"voice": "Want the full story? It's on Byteside, link in bio. Follow for a new explainer every day.",
+"onscreen": "Full story: Byteside · link in bio",
+"visual": "End card: Byteside logo, the site address and an arrow pointing up to the profile link"
+}
+],
+"cta": "Want the full story? It's on Byteside, link in bio. Follow for a new explainer every day.",
+"caption": "Discover how OLED screen technology delivers perfect contrast and high speeds for gaming setups.\n\n📰 Daily tech news on Byteside, link in bio.",
+"hashtags": [
+"OLED",
+"monitors",
+"gaming",
+"technology",
+"displays",
+"hardware",
+"techexplained",
+"screens"
+],
+"seconds": 34,
+"model": "gemini-flash-lite-latest"
+}
+},
 {
 "id": "2026-12-24-briefing",
 "kind": "briefing",
