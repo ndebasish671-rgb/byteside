@@ -1,7 +1,14 @@
 {
-"updated": "2026-12-25T06:54:33+00:00",
+"updated": "2026-12-26T06:34:38+00:00",
 "source": "Google News",
 "reviews": [
+{
+"t": "Alienware 16X Aurora (2026) Review: A Midrange Standout With a Gorgeous OLED",
+"src": "PCMag",
+"url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8wVnl4UnFtaGVTWmg3OHBPV09OUjBLYUU2dkp5RjR3dHg5VVBnZGVIT21Qdm5udGtQY2VZX1F3anlBZEF5dWdnV3Q1dEhCYkNYUkNncXJOQXlYbk9qd2YxMEJRVnN4Zw?oc=5",
+"ts": 1798203632,
+"cat": "Laptops"
+},
 {
 "t": "HP ProBook 4 14-Inch Review: Strong Display and Keyboard, Weak Speakers and Webcam",
 "src": "Windows Forum",
@@ -17,11 +24,18 @@
 "cat": "Laptops"
 },
 {
-"t": "Ultra-lightweight laptop with 32 GB RAM: Lenovo ThinkBook 14x G2 IWC review",
-"src": "Notebookcheck",
-"url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUTBJbWNtbWMydkF3NUtRUHJkWHR5cWZfemJnZUpYREVRSmxXWXVDODkzM3JIV2djRkV5a19jWUF4S29RZjFyajY1WkpiVkpmR3k3X1ZXM2psa2JPYkg4UkpTYzJkbURPLU9OYVNPbzF4Nm93RWZTUDhMODNTczhFX3RtY1A1YVVTMjhoM0VlV3JGbE1Oa05QMGxIbGRlQzBWbUxJUm5PMkgwNEtFWi1OdkFSa3lwSzlPU2hN?oc=5",
-"ts": 1798112100,
-"cat": "Laptops"
+"t": "Xiaomi Smart Band 11 review: 2,000 nits, HRV, NFC, price - Andro-News",
+"src": "Andro-News",
+"url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4yXzlINFFUbGJVUUk3cnktTkZzd1lZRVZtbU5nekl5S2YwOHFkQmxsOExFaHJqeU04WkdSN0Y5dlRIb3g5bEx6T1JXVTlzU0REX1pIQ3ptbW9weEFYMERWUjJkeGM?oc=5",
+"ts": 1798210739,
+"cat": "Phones"
+},
+{
+"t": "Aqara Door and Window Sensor T1 review",
+"src": "The Ambient",
+"url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNOUp1NVp0N09wS0t0V0g5bkVXajVIb1FBYVIyQ3RHbGVVbm5GS1dBM0tNa2NHR2ZhTHRkZjE4Z3hMa0NDaEJCSHJZekdkT2Q0VHl1RGhJQUhuM09HczluRmllT0xYYXBieGdJX0FHTzFfYmJqU3hYbnVabWYwVW9Tcw?oc=5",
+"ts": 1798192807,
+"cat": "Phones"
 },
 {
 "t": "Sony ECM-W5 review: A wireless mic system tailor-made for Sony camera users",
@@ -31,18 +45,11 @@
 "cat": "Phones"
 },
 {
-"t": "Stages SB200 smart bike review: seven-year wait proves mostly worth it",
-"src": "BikeRadar",
-"url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNS29Uc2U5X3A2bEc0MVk1S2ZMYlFja2RNR01rX25PSFJBeS0wa0RGV2xOOTUzRTM1T2JfanV3SjZGNDNma3V2RFZjcWc1S3R6UEtvS01aUF9HRTZBYmhSLW8tTlAyYXRzMkEwUUVwcTRmaG0wVjlFWWFWMzMtZHJleWI1Z2FtNy1GUnc?oc=5",
-"ts": 1798124400,
-"cat": "Phones"
-},
-{
-"t": "Ai+ Nova 2 Power 5G review: The right ingredients, not quite the recipe | HT Verified",
-"src": "HT Tech",
-"url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOUWpkUTlNRFVtclBNZHQxNE5ZS25XZDNPLXBxMVFETE9QUXhlMlloZXI5NEhGLWpTQklsQkVFVnY4bVVqeDU5NENTYV9zSXk4cDZTOGxUYUlDZUdCU0UyWnZYYUJJcFVzc3lJS3hna1hlNmg3QXhreHFYa1VFdVRYcUJ6UWdqaTFQa3c3NFRwY2VQUUs5dlNxY1hYSVpqVlFmYU1wQ2UxQm1wdkFjNEs3WE9fZGhFY2xqZHRMZGRmRmhRTFJ4TUNNMEh3a29vUlEzRUZLQ0hEcUJnTU12THBBUjlpR3Rmbkl4X0pLcA?oc=5",
-"ts": 1798112563,
-"cat": "Phones"
+"t": "Review Of HUAWEI FreeBuds 7 (2026): Better Sound, Worse Comfort",
+"src": "MyChooz.com",
+"url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB2YVNXT0RXQ2M4QXpCSXlyYXRDUDBfMFlUS2RSeUJqTkdRYTYzTlNmZHM2OE5mbFJ1cXduX1VpMkVvR1BDX19NcVpCWVlWTGFoQzRiNkhZMXRVV296SXpIWnYzWjNjUQ?oc=5",
+"ts": 1798202850,
+"cat": "Audio"
 },
 {
 "t": "Realme Buds Wireless 6 Neo Review (India): Worth Buying?",
@@ -59,45 +66,38 @@
 "cat": "Audio"
 },
 {
-"t": "UGREEN ClipBuds Pro 2 Review: Open-Ear Earbuds Meets AI Translation",
-"src": "XiaomiToday",
-"url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNeExMR2thTWRPZ3l1VTZqc2x4bUdMSDJxLXVTUlVlemVqT0hybXcxMk5qUl9QeTFnbVY4OXhQQXhLZTFqbDFmMThCRldtNUxmMW9qSk1KVGJfaDJsTzk2YlVOdWdNZVhzZlJIaF9QbzlGOHB3bjVJLTA1WG1VUmpOT1NNZWwxVHg4Q0dSb2Q4MXpnREd3bHc?oc=5",
-"ts": 1797955337,
-"cat": "Audio"
-},
-{
-"t": "The 3 Best External Optical Drives for DVDs and Blu-rays | Reviews by Wirecutter",
-"src": "The New York Times",
-"url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNV2dMbWpvblRNWC1Fdm50b2trTDZKeUM5Y2JiNlJSQ3lFdVgwRVJ6QTNnYkZFRTd2blF3T0ZqZDRrWHRPblVpMGdXVDNINnZwdWdaX203OEM3RHA0YXZFekthQXFHUm9xbEUtTS1VZVM4Mlh0U3lZMXJJeGIzTmlRRA?oc=5",
-"ts": 1797972234,
+"t": "Review: Alienware AW3926QW makes a convincing case for 5K ultrawide OLED gaming monitors",
+"src": "Digital Foundry",
+"url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSER5UTVVdzl2SUpLbGwxVllMaTFSUW9yMy1nR3RnTi1UOEhRdkI1MEgwNkU0WURQd2dBNzYtQW9mX0VqWExhZXhUTTRIRHhkZ0JjanlvbDE4TXAxTkZNZV8wN2QwUFJxV3gzZUFaUEVDYnpQdUFlWmNvTk5jd3B2d3E5cW53WmdKUmNPd2drbDVUSTROSzRESHhTQjlILVZtenRhY2hZdGlzRTFLVmdIN1F5QWFGWVlxVWtr?oc=5",
+"ts": 1798219452,
 "cat": "Gaming"
 },
 {
-"t": "The 2 Best microSD Cards | Reviews by Wirecutter",
-"src": "The New York Times",
-"url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBPYzFWY0hDZXV3Qzc5TVA3M095eEZ1Nkc2aEpEMHRsX09KWWJ6YVRJTnMtZmNJR2tMaXdkRE15akFhOGlpbVBONFRMbE9RbDBUYldsTDl1cEVKWW8tX0s0MkJXZ090Q2tTSHJGLXZR?oc=5",
-"ts": 1797960528,
+"t": "GameGPU returned the comment system to all news and review pages",
+"src": "GameGPU",
+"url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNURrcmg5VTdyNUlGNzQtVFJYYi1PM0ViR25xRDNoODBmOXk1TVQ3azVQTnFGM2pxOUtVQUpNbVJTMTBfN3lGSVY3WUZSR3hWVkxKbHVkWXlFemJJX2lUd2RNQkwyQzB0TUVjbXpWMWY5ZnZzLVplNzYweDRfMm1xQzVJaVF0QmZfQnAtengtY2Jqa1dlMXduc1E0aFI4eFVZRXVKQ1dTMmZEUjg?oc=5",
+"ts": 1798212070,
 "cat": "Gaming"
 },
 {
-"t": "The 4 Best Powerline Networking Adapters | Reviews by Wirecutter",
-"src": "The New York Times",
-"url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBOci14eU1jeE1vbGN2RGY3dlZScVAzaEo2anNQSVZoOGozeThSZ3ZPeUZYZGdaQUgtQmVEODRqcnNzUUNFZ2lsd0xJc2JnbzNRRE9QRVpHN2k4MFFTN1RvRDd4dmhNZ1p1QThOa0ZPeV9ldWN2a0ZGdnpnTWVnQQ?oc=5",
-"ts": 1797959521,
+"t": "Boox Palma 3 Review: The Best Do-It-All Pocket E-Reader",
+"src": "Gizmodo",
+"url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE93TmxrTjRnTll4dHNwdUYzYktUbl95VFpnM0NZa3dQUjhPUEJzbXU3V3Y5a3NsZDhnaDk3SHFMT0pRWnRlNjRzeXZyN3NVd09haHdHR2tNdU1DRGVRRk5R?oc=5",
+"ts": 1798110026,
 "cat": "Gaming"
+},
+{
+"t": "I review smartwatches for a living — here are the 5 things I always do when setting up a new Apple Watch",
+"src": "Tom's Guide",
+"url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOaVMyaDdVcU1ibE9uVnV5c0N0cEpub3ZnLXFDVV8tS1NKcTJRME92OS1fQWdqMVE2d29FVTJwdkhSNVd5RzdBT2FlMjVUdXAtdE9jUjB4OHpUY0dTcjJLLUtwRHJuaUZHZ1NKeG94d3Q4TEE0ZmlQQ2ZsSHNMdVpPWG9ITTdQdHJtNWRZaUFVQWV5bXItcENjcTdCY0tVN2szYjlwcmZveHhkdVdFcWVwZVQ3YnY1SmcwODVYbmpSX0FpR2FDdGpiNTU0ZHQxUmFoX0c2MTl2Z0VMOFMyWGdIVnliSWI?oc=5",
+"ts": 1798196400,
+"cat": "Wearables"
 },
 {
 "t": "Ultrahuman Ring PRO review: A wealth of health data, but a bulky price tag",
 "src": "CTech",
 "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1hSnNzUF9DcUgtMHRfRjJOQ21GbzJRbnRPaHB2SkhHYzB0cFFNWk9PN2Vad3dlX3ZXbWdDYjk2Rl9SbU8wcFVmX0tqbTlEWHhHWGNKZFNEUnB2R3o1UzlSaUZ6SUxKSm8?oc=5",
 "ts": 1798137300,
-"cat": "Wearables"
-},
-{
-"t": "Mibro Ciora Review: A Stylish Smartwatch for Everyday Life",
-"src": "TechBullion",
-"url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNM3dTQlNHN2FJLUNXWTlaWDJPVWQ0c1B3eHVzUDh6SmxoNUhFOGNPYjJTSHlJel80dWJ1Y05Jd1dSQnc0N0Y3QjJPdWdrUWVpcWgtakxfQW5yT2ZDcDJBZ1JSMGhBdTRtTW40eUNadDRnTkNoX0JvTWYzQldNNm9Mb2V0d0N6dEdfenc?oc=5",
-"ts": 1798110663,
 "cat": "Wearables"
 },
 {
@@ -108,55 +108,76 @@
 "cat": "Wearables"
 },
 {
-"t": "Aer Travel Pack 4 Remix (Aer x Gryffin) Backpack Review | by Geoff | Dec, 2026",
-"src": "Pangolins with Packs",
-"url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMXFXZk5RQUxFSFF5RnFmd241Qk9PdTktWENnbmxLZmRMRDFTRUhlVWFHMGdSQ0RncTd2Nm1aelViZTJTTE1Xa1RBam41NGNFUldMSjRKYUNJb2ZWaG1XTW91NUwtSXlFSEROMG1GMW5rZWw2N28ta1IyYjlSMTBCaGhJcmFaZDl2b2dNQlF4M1lUdlJTTVZpYm1Ldkx0dw?oc=5",
-"ts": 1798144580,
+"t": "India’s technology services sector tracks US review of offshoring",
+"src": "Goa Chronicle",
+"url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZHFZSy1xdG9xSmpGUThEVDlXVGJfbklMbjMyanhuWWIyXzNOVHZRSExvM0VUZGtIeHZfaDYwQzlnYzc0bXp0UFRtTmlHV1BwUlk5UHJLQ2lLN1J5d3NSYWJpcFJEanBMcTNHQ2J2d1JrN1AxVGlmNEZ1dzRCeXlCWDVNbDhBd0ttUVVrbG91NzZSQnd5?oc=5",
+"ts": 1798260540,
 "cat": "Tablets"
 },
 {
-"t": "HP ProBook 4 review: A business notebook that doesn't have to be boring",
-"src": "The Economic Times",
-"url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOM2xCRG1PMGh3ZVVaU1NBbFFnb2hrM2FnWHhlRGx5QmQ4cFM4WlJ5WU1TamtPNHBzUTBjdHVBWENqb3hKZTlqbXY3dVpPMjI4NnEyMUotT3B6OGxSal9KTWxpVGplNlE3UWdnazFOY3dpLU9laGhsdWtXS2FJMDFZX050Z0Nidzc3MlI4RGttUkJWa0tVX0FvYml6eG51LWRVMDZRXzRLOG5EczBBNi1vZjJGNW5oWnRNdXo3Q0FBZWVQdEVMRE1WMkJPaVVMeXFJdVpYY3F2aDbSAd4BQVVfeXFMT1k1UVpOZFZ4cDFuTHRiNF8wc3BDQTc4YTZOdXJ5bHBGdFVFd1loV1EzYW1lVFE0XzZnZzdIazZrSk8wVmFmMTNiX29UZFN5TkZpblMyNk1nZ0REQnBydG1ZTVZxdk1KZUVlcWQ5cEY4bldnZkZ1TjNYcXZydTdkNkMxdlJXSzYxNlBQNjhCNHNYaU1YMkhLZUJ3YWhnSDRUQmh0VU9ha2cwdGJ3eFNQVDhXNm1DUzV6SVc2YXB1akliWE1ZNlUtd2ZSR19aa1B0dzVVQ1pub2laaEZkSXNB?oc=5",
-"ts": 1798138312,
+"t": "Oppo Pad Mini review: A compact tablet with big ambitions",
+"src": "Livemint",
+"url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPU3R6R3I4akV6VGtTdXBDT3BMN3lUMWNabXRIM1I1VEdsLWhsX1lXc01wR1lEUWdtOVBnOWduYXZaMDhyajRQUjZ3SjVjUWdvb0ttaXFzcy1qRDlDNHZ0dlR6b2x6UFBHWjNNdkIzM2hOekxHMlV5VE53dkJjWkxxSGdBbC1RclIzVFItWEZFaXl1UWVtcHdoVzFqVDVJYVBicTBLYzROdk1zUU5MeXfSAbMBQVVfeXFMTVIxRXVFNmpzaGx5MUtqdTNWNjljTHFUOUFmaGZfOEU5bmNpeUdtRnpzVGQwWDJ4MVh6TDM1RjhlZDNZeTFFSmdjTjNmYndrTnhDMXVUMlUxVDFyMU5wRUZpR3dBMDZKVVhmMHNWY3FKaUJoVzNsNlcybVotcXE2Vzg3Z1ZUdkRaeWVPa1Y3M0xpMjVGNU9JemU0SktwY2k5djUwVmFWRzgtc2pkUzZtaWlFRVk?oc=5",
+"ts": 1798255803,
 "cat": "Tablets"
 },
 {
-"t": "Weekly earnings review: Dec 20–24 results and what they signaled",
-"src": "Investing.com",
-"url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMm1OT2ZNbmlOeHpEcC1xV3AzZWRVYmtuaWNkS3RxWE9TdVNOQTBwNUxweE9XakttLVFSN1dmTzVHbWY4M2E4LTlSQXVnbHoxRUhrZEVQcVJVMG9DVm5mcEFiX0Q1WnUwa2lfR2lQR2NKRVhKVHYtNjVSLXNyaFl6MTVUMGdLUzc4V3JJQlBTYUkzYjBwVGZuU1poV3Q4UWJ0MldMR183ZHNCR19CeWlzbzVmN2xXZjMwemRvRlppODFQUQ?oc=5",
-"ts": 1798136413,
+"t": "Offshoring not a ‘zero-sum game’: Nasscom on Trump’s review order",
+"src": "The Indian Express",
+"url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQmJxX05kVGN0a252U1hmZmJtTmlFXzJxU1hubHIwUWNFZ1NBOTNienNIYjZKVEQzMnE3Um9xRW1qOFlmanB2eUZXR1BoTTRpcWx1d0RaM2lNazZyRExHbjR4X3hNY3N5cWxzb0JJb2lLU0JrcVJDV3I1VUcyTk1yMDR6UG04SU9ieDhrZFJaRGhlcmVTY19oYUswcDg5SFpESXF6MjZHSFJlMmE4aTNFdDVqdXlxTzVC0gG_AUFVX3lxTE5FZldBbU04Ni1SeUlWX3U3RmpOcXd2VXl6S0FFM2hJWlNDLWVfZklGXy1TaWt5M28waGxhY1dLTmtKemxqUG0wdTh1UlB3MWZfblBSLVd2cXF4UWZGOFB5NmRjeHRfRWZrV0g0ZW9ObG5UMXZDekFIN2RWcVd0bV9ub2R2R242UllDSzM1TzlUYUtSdjJOQlA4WkpFTDNPaWtXbWpfcDB0N0xsNUE4TV80X1p4M0l6bW1vQ3ZIVldZ?oc=5",
+"ts": 1798248605,
 "cat": "Tablets"
 }
 ],
 "best": [
 {
-"t": "The Best Work Laptops for 2027",
-"src": "PCMag UK",
-"url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9JcGl4WnVBbzdUVjA0YXllZEpxNWRSbno1ZlBBX3IwTVZrd1p0U214UDgwUnpNN3pxR1hBS3ZKOUVDWDhhMEplVWFCMmtsam9jLVZPTXlFQlI3Z29qLTVsM2tqRks0el82SFNr?oc=5",
-"ts": 1798059807,
+"t": "Best Laptops of 2026: We tested a bunch and picked a winner at every budget",
+"src": "Digital Trends",
+"url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE00UnRoREtoRWVWNDcxQXBoMVRLb3kxaVk0MlRJQ1dPUVVyM0w1ZS1vRnJoS0NNR3N5TWlPSXBWd2NmNzVTVk1RdkpTLXJKZnZyTWtFOUtmelVhYWFkWi1CQ01oY2NIR1FGZG9SbUtB?oc=5",
+"ts": 1798261287,
 "cat": "Laptops"
 },
 {
-"t": "10 Best laptops released in 2026",
-"src": "Sportskeeda Tech",
-"url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBhNndLX243R2dGTzNiNndTcXhXZ1hfcS1DeTR1bGE3ZEFXdVJPS0VvQU1wc3V1R2hYaVlHRGpiUDFOTzhqcG51NEVVNENVLUhBT1ZqcEZuR2E0SjhtaXdMRDNiMlRTUGNnZE04bkNIY1JtcGh4?oc=5",
-"ts": 1798025453,
+"t": "Best Budget Portable Monitors for Laptops in 2026: 1080p USB-C Picks",
+"src": "Online Tech Tips",
+"url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE03RnM3UXlpUTdkN3ZNRWdtWXRwREpzUUNhVEtxd3c2NXVOOENoVERqY0VYbG5heXNySEpPN2g1Z1A2VW5aZlo2dm9zdU54ejgxWDF6WWRKaUpFcHI5WUEwbklwa1FFRFNNRE0xR1dUMzhmVmwybFJv?oc=5",
+"ts": 1798235534,
 "cat": "Laptops"
 },
 {
-"t": "The Best Laptops and Monitors From Dell and Alienware",
-"src": "WIRED",
-"url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1IT19lbFpfUlRDcnVLbGxJdkowdHEtSWpRd01CT1B5ZkdsWFViZHRNVFBMQnM0QWZMZ092Znd6NlEyR2xRTzF1ZldjdGg1dUpuV3hvNzhYWTY1V3ZxVFRyX0dadVlDdWNkV0lv?oc=5",
-"ts": 1798021860,
+"t": "Best laptops for video editing and motion graphics",
+"src": "Daily Sabah",
+"url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOcXd1aEk1WXlYbGVvWVVkNDQ1WUdGbV9mRWxXUWVNLXRsNjJUeTVVUjVSdS1zbzhwNjhNSWlhdDgyZU44dmUxMkZyRVRhTm05eU02VHFYc1A4TVR6ZWpwX2pOQVRNdnY1ZzBudzRkMzhibnNCOFdnT05rd0JobWtXN3BOZjg5a043eThrRGxnMTNYWlR5TmfSAZsBQVVfeXFMTlVPLUpTc2RreGQ1UHo1aU93b3E4MG9CempOX21iS1dIY3pTck1HWGRmS3UzQ0pPTGpBUjJQdkp2eG84V1ZQMXJxZG9SYnQ4OGV6M2hyaVYyd3E4UDR2TmNlY2NDajdNSXlmc0c1OFpEQzRocjF4REhKSENHQjdLUHVxRG1qODBoT0VyWXhrNkk4amtRZ1FxUW5XcDQ?oc=5",
+"ts": 1798207560,
 "cat": "Laptops"
 },
 {
-"t": "These are the best laptops of 2020 (including price and features)",
-"src": "TechPana",
-"url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxNOVVJc1J4dVl0UDlWSm9XR05OX3dJcXUwbXR2S29Gd1ZVeDNZSERMbFBCRE1Kd2dUZHJFbUk5dUlWb0NzTkwtemVaY3dvdTFCMVZhWWQyei1PY3daeHlNVnpnemUwQkl2cF9jQk94T2owNWMzcEgyVXdHN1F1cTZwS0FDQlZvWWpLYXdXUFNYZW9vNWMwVVJIQWxYM0xOVnBFVkdqbm9zbVBPYmFwRC1QOUpIZjAtVm01SlZPa1ZlUS1NWGFuUzlCTnpHSVNnTkRzMjNpUUZrakxGUVV0TzU5WUE0S1NqREtXQ3ZYZk1ub3RrdVRhMmpKaWlKb0p5WDlaZGJLcHYtNFNhSkZSWHh2YTUweHNWcGl0WVM1eUg4UnY5QmxYNGJmRFNERld3dS00LWJJZWFWOGNPaEVRaTVNbg?oc=5",
-"ts": 1798006843,
+"t": "Top 5 Best Laptops This 2026: MacBook, Lenovo Yoga, HP OmniBook, and More",
+"src": "Tech Times",
+"url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxONTFyNnBqUkVudW1Dc0Q0MWVEbjA4cXplaS1jZG5IQm16RHVDejhQTXo0LVNGNGRzcjdUVXlRRkdmYktFQ0tuVDdfNUZuQ1BzclFYVlAyMXZsZVg2QnRqQjYtcUxhWWQtR2NnYUdKQXdDSkxUbjFSVHVGUG5JbGMybER4Zlh1aklXd0F6cGFXX09RdXZUR09MeVZ4U2Q5dkY3LXBFRTc1UnV5Mk9Nbl9FMUlyUFdGY2pSRzVsQw?oc=5",
+"ts": 1798196402,
 "cat": "Laptops"
+},
+{
+"t": "Do the Zeiss cameras make this one of the best Android phones for video?",
+"src": "Notebookcheck",
+"url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMkNyM1BuTkVGLVN1TElidmJmWjJlVXBPVmtYVVU4ODNqLW85TmtHbTVQOEtyQkw3bnVEQ1RjSVpJYVdIUGZCS1V0QjB4WHl4M2I0YnRRMnNTMmxvay14dnVidlRfbndwZGh6N1dOS19UU19HUzBEdmoyQXR3Wk45Q183aUNxTEFzYnJ5M0JPYzFZY2VYTDlYVjlRSFJKMENBOEhmN2liUGp1RWUtLXBKNWtRd1VWNlk?oc=5",
+"ts": 1798202880,
+"cat": "Phones"
+},
+{
+"t": "Best Compact Smartphones Of 2026: Vivo X500 Pro, Samsung Galaxy S26, And More",
+"src": "NDTV Profit",
+"url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPak5rSlVxNWJPd0xKSUZ5YmM0akZKUHJpY1Mtems1d21SRHA4QVdCaXU5NVU3TmRWMHZITDh4aFNxbklvQ2VaVjBMVXRfTVdodndLTk44cVhvcjhnbWJCUzBrOU5xSjlMNUd2LTlNdFlvaUZTcThkNks5dzFGNElEV1ZpWjdRWEpnUjNrLTJBVmVQT2ZVdHdNMWRvbHlYSTR3eUFHZkRSWU1DTVBlUHV5WWJHS21OSXJST3FWdl93?oc=5",
+"ts": 1798200327,
+"cat": "Phones"
+},
+{
+"t": "Best Value-for-Money Smartphones of 2026",
+"src": "Gadgets 360",
+"url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOYXQ5R2JNQzhRMnkxOTRXQXpVdkVDSzNxYlY5RWpYdlJ5RWZTb01LVk9MN0hETWpqelV4alp0dkx5dm1pM05RVHdkQUxLNjlCZE41bWVDeEo3dlN4RDdGUmVGQmlydjlyU3FvZElkQm5RMm5qVzJ6WjUwQVgzQ1l1NHZWQkd4ZzlCbEswQmtkTFBRUW510gGaAUFVX3lxTE5iNC04dENBWXZYeWRpMnQ0YlRsZ2NUOUYtUzlQamFjOXNwRFZ2S1pXNElhcEZwZjN2TzRyRU8yd1lDUGVhWFVsN2FzNDRQUlNRN1BZdUd3QmxXa3FzdjlZWmpsbHh4a1l0Ym5zSWI4c0dnRHpfWDM4Y25iTlJaY1hfNnVxb1I2SVFCMEdwMThrcDhRSkxManllOEE?oc=5",
+"ts": 1798187401,
+"cat": "Phones"
 },
 {
 "t": "Best Compact Smartphones of 2026",
@@ -166,53 +187,53 @@
 "cat": "Phones"
 },
 {
-"t": "iQOO 16s: 7 Things That Could Make It the Best Smartphone Under Rs. 70,000",
-"src": "Smartprix",
-"url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOX2hCTG9VUGxwM29mcklXUEhzRW1HcDg2Wk16MVlVSmhyTVIwZ2oxYXJ6dEVvcklhNU1ZQjczTXNtbzZaWnFjTlhETm5mTUV1b3ZnUF81Yzk4YlMtNUxLQy03MzVkX3hyLVBsZExGWjZPV2hLQ0xGcDV3eFJqOFdlS0FPYTdEaFBod3ZjbFE3Wnc2RXpHRXFybjFPaFoyR1V5YVhDVF9YUQ?oc=5",
-"ts": 1798030160,
-"cat": "Phones"
-},
-{
-"t": "5 best mobiles released in 2026",
-"src": "Sportskeeda Tech",
-"url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1ETUU1aVdmS3NDNWtyLXI3Qm9VWmlJc011Zjhpa3hPV25JQ3ltX2ZOYktkMk5qNnpZUXBtV01wcTl2akQzd21WWGhVX3pnalNMWUVSV1Jtd1R3WmlCRWljSmxucEJsVzhmd1lkS3UtOEpvNUk?oc=5",
-"ts": 1798027887,
-"cat": "Phones"
-},
-{
-"t": "Smartphones with best battery life under ₹50,000 in 2026: Realme P4 Power, OnePlus Nord 6 and more",
-"src": "Livemint",
-"url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQenNLbHpVQUl5RGZUZlpIbzZLWWhuWTNjeTBpcVVkVjctTGQ2emtEWHVtcnhUQlhKaENzNW42YjI0NGtUNS1jamU3T1FrdDRqQnlSMGk0YVZBNGtDbUF4a3Bud09USkZTTmlxeTl2eURETEhYcEJScXZqZUdsbDRkaTI4QVdQUTJWaTNTaVYxS3JrcnBGV0hOOWZTZ3FqdVNjSDRkR0VUOXh1dm1UeUhtU2ZMUlhkbmxzWGFlSnNrZzJyeVB0X1hxZFM2TDVkOUgwZWZ6OHlweHlsZFRkYkxYVDZvRHZhNFItc2fSAe8BQVVfeXFMT1M4SW9IbDdwNTFPYWFmRDdWd1pIZm1iVjlhZm9jbjVHdkpqQ1l5ZEtlWmd2X05HUjBNdVNPdEdqbjBNdTg5bDFoRUpQalliN00zSEZiS2VBM0ktaW9oRWVDZ042c3M2UkQ0RzJWdTV0aWsycXdzc2c4WnF6RFdlY3h5XzRzd3VRVF9LWHBldkpmM3ZWaFE2aDJhN2hXaTRuRXBVNlp3Qm5xN3p2WGJvZzE0d3QzNk5XZXVkRWFFY01WWGR3VmdNSy1jbDA1dVNPVDlQclQ1eUF0SFJocXQ3TjJMdTBfa3J1VFlVangtNk0?oc=5",
-"ts": 1798016529,
-"cat": "Phones"
-},
-{
-"t": "Best earbuds and headphones of 2026, from AirPods 4, Galaxy Buds 4 Pro, to Sony’s anniversary edition 100",
-"src": "The Times of India",
-"url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxQWTctLUhBbDNRa2c0bnZnaDhiVkdHR3AtcTV1TGhwNU1GWXFpcEcyYm1NSHpPa29HX0hNcG5GY3ZZNDFFR01FOGxfVWNPcHBlNklYemVSck44TzE3RWJUb2pFQ3EwT0hBMTV2alluXzB2SWV4Vl9IZkRvWFpJbm8xTGVveDJFcUNsVVpCMUdFOXdCSGlMNmR1Q1JjcDVrU18waW8zdE96c0xWU1BaT18zQXh1VFJqR3p0cWJvN05DRVJtV1ljNkwxMmd1d09jaUkxQkdQVHpGcVJ2TmNkX0h6NU9MdjFyV0VzUkpFSDNMVUxMT09SdHZHWFZsZ0JxanBEaVlOMHV6SkNQSWw5d0JVYWpLbTFfc25vbmVUdGhyYXAxeFdUOUt30gGsAkFVX3lxTE9WR3ZWTWpONDlxbnRMU2RpRmNUYm5vZmpSdEtFaGRvTG9zN2Q3ZGl1eTFETW9YSUwzSzVrcDRaOEx5MzlnRTNuOXdXMW9PV2U4cUR5ajBidFdmMzd5YVVIZUhmb2VVbE9vaGRKM1Z5clppTEZWVHVRdE12Q2VienNlVXJyZVFqUXF6dnN1M2FzVDI4dGJUdEVBVHRQaVRkNVVGb0diam9DRGd0OWF6SzhlZDhvRmlPS0h6LUs1YTRzbU1lOUpHeW80VW1EeWxONkpJNFBFa1U2YTNtM3R0TUE1Q050anZQakZlSjQ3dUhqNUhscnZQUEw2emN4U0d0amZqU1FjQ2dUQUtxOURMYmQ4UllsSEdKQkcxVEFGc2ZMempGSzFteXUtUGQyTQ?oc=5",
-"ts": 1798107900,
+"t": "The best headphones and earbuds of 2026: We tested a few dozen and picked the rockstars for you",
+"src": "Digital Trends",
+"url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1Nc0hCbmtlSFlnUXgtNU16S0piUEtWNU1kc1FydmNZVzlVYmZuQlFLZ2d1bXoxNkJNOW9PQU42WHp6RE5qOGJfQlR3TEFKbXU1RGF1cmR5VC1ZbWFTaGs3ZXJWdkl4Tl9mM3k3NkdyZlBpNmxSdF9aWDhTOA?oc=5",
+"ts": 1798222486,
 "cat": "Audio"
 },
 {
-"t": "Best Headphones to Buy in 2026: SoyaCincau Awards Winners",
-"src": "SoyaCincau",
-"url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE80aU9VelNRdVNsN0tFWXRHUWtiZkVVX0RWeTA5ZkNDb3liRWxKVWNrTUp0QkZoRUZmejRwTm9rcnFDQjFNSEVOUld6Yl9lRzVhcWlQSVhORHR0LTg4dUtQZ0J5SUpKNmE1S1MzS3lfTQ?oc=5",
-"ts": 1798083888,
+"t": "MakeUseOf's best of 2026: wonderful headphones, incredible wearables, and of course, GTA 6",
+"src": "MakeUseOf",
+"url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBzVmcxOGNyWDJNbW9ITE8tMllvYjZjdDFOV2RCa3hrYVFYTDRRWXpiU2V3TjVXN3MxU2ZUX1dhMk9zN2I1bGQtM29QX2pfOEFvTjB2aFJrNWgxZzdJenc?oc=5",
+"ts": 1798221616,
 "cat": "Audio"
 },
 {
-"t": "The best tech gifts for travel fans — from headphones to instant cameras to smarter charging",
-"src": "TechRadar",
-"url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxONHp3a2xsMXM4cE0wVVNKQzVPaGdTN3dwUklxT0lCQmI0amt0dTZTalR2YWNBWTJ1NlVoOWhkTnFCWnlZQnY2U2hqbUJWZmJtYlYxNjI5TG1hOVB3WmE2MTdCWk96b0NhOXMtOXRSbFJLdVRXVWJEdlZlcXZicUlZckZtOGZUMmdBNzRWMVh1WU5wU2xkSk12R0ctRTFtNTVfUDNRNjdkWmYxREpYYWM1bkhaUjNlVUF5djd5aEF3?oc=5",
-"ts": 1798047492,
-"cat": "Audio"
-},
-{
-"t": "Apple's new silver (RED) AirPods Max 2 just dropped to their best price since launch",
+"t": "7 best open earbuds of 2026: Expert tested and selected",
 "src": "Mashable",
-"url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBZbkpOd3ZibEZJZzRKYWRKVmRwQy1SWFE1U2xkSm1IY0w1WmotS1JCY1h3Y0t1NHpjWDVBY0NDcExmVk9NVTdUOGFTbWF6R0JzaGZFb3RFMlVWMGVsTnFxeG1tZzJXODZXYVBiMWMzMkNzckg1dVNR?oc=5",
-"ts": 1798039296,
+"url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9FVGwxRkFwSy1GV3Nub0dFLUp4Y2NjTkpDU2N4VmZ6NEVjNDc5TUxXbTAyYU1DcDZBazBYQWJaRTEzbEp5N1BubVVsQUpFVm5rS0JtcE5aRUpNdWpLcG1NeFcxcFRGVU9fUHc?oc=5",
+"ts": 1798193944,
 "cat": "Audio"
+},
+{
+"t": "REVIEW Moondrop GM-01 Pro - Best For Gaming Under $80",
+"src": "MyChooz.com",
+"url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4weUVVRWtqbHBUeVQxY09BeWNMNm5rd1ZBNVkyT3gzbEQxRE1zcmpLV0pHV3dYNW5tQVVIUkFDOTgwaGxzdE9nbkJnWG1UYkl6U2l0SU40UGRod05YbWw0eUIzcWR2VG8?oc=5",
+"ts": 1798114075,
+"cat": "Audio"
+},
+{
+"t": "Users have selected the best unofficial GTA 6 ports for NVIDIA and AMD graphics cards.",
+"src": "GameGPU",
+"url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQjY5QTdlLU9KdnBVWWJiUEpxcHlub3hQRFJiZDVyb05VOE9GOF9DNEdCYVZ3dUZscVhLLTRKbzc5T0ttVFlHSXhfZnJfbUF3WVowUEt4N2FlX01fcTMtV29JZlFjQ0NsU3hzMHJWYlFERzRZZnhjMDFhc01mMTZCNUUtUjB1enlCQXNrSGxkOHBiTUJFR3FXQXhrcHZvX3lvNmpKMF90TGhMTkRtd3VkOWQwS1M1dw?oc=5",
+"ts": 1798240950,
+"cat": "Gaming"
+},
+{
+"t": "The Xbox Series X community has compiled a list of the best games with GTA 6 and Forza Horizon 6 by the end of 2026",
+"src": "GameGPU",
+"url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQQTBWODNXazVZSnFEVTFxT1c5UnllRTFYUk5KX2owZktmVVNrWTJRa0oyNnYxa3JwNVlsd21LZ2dWOW1kWERfMXVLaDVBZlItaXo2WG0zYmtERVlpYXJycmFwZmxyY2p3aHU4TG15ZHh4VXRTR0tNejU0b1ZNZXduQ3Z0V2hXWHVFdFFXZ3lpWlU4czFablB0ekZjUWNrWjhaY0FlRzR3TzJIQnhkUEk4cFhhSFRZaWljQVdyNG1ubk1lRzhFcEl1MndZRjZJNHdsXzh3?oc=5",
+"ts": 1798235670,
+"cat": "Gaming"
+},
+{
+"t": "Game on: The best video games of the year",
+"src": "Arab News",
+"url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTW9DalBhOXdIU2xXZEVLRnYtVkg5bU5lb0Qyd1dIaVhiSmNlOVhxSUhDMXE5VHhhM0dRcUVmeEhMbDVMR2xnMEJ3VngtZGNlbU1VMTU1ZzQ2WkFsOGg3T2EzVFBKamFkLThCT1RaWno3eFY2UXVGcVdCOU1IVm5LelZBR2tXU2JzZi1n?oc=5",
+"ts": 1798179182,
+"cat": "Gaming"
 },
 {
 "t": "The Best Video Game Vampires of 2026, Ranked",
@@ -220,30 +241,30 @@
 "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE93NkV0bWExUmRJbXl0Q0RWc1Uwd1dlMklVMFBLQ2g1T2NlQmJCTUh6Sk1WckdVcy1WNkVJTHBLa2NzVEVpX2VPN1lydWhKbWoxcVc4VFFUUjZJbFQ0RHkydDZmTDI?oc=5",
 "ts": 1798131679,
 "cat": "Gaming"
-},
-{
-"t": "11 best video games of 2026 — our GOTY picks for PS5, Switch 2, PC and Xbox",
-"src": "Tom's Guide",
-"url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPS0ItOHI3dDE5dTE0eGFRM0plT05nYUZJZlUyR1FkVnRaZ01kc010UFQ5bWM1X29ncWFKMFJaMFM4RUhWM3hpMTZOeU5qMXd2b1lMTF9DakRabk9IZ2VkZV9vRVNGOVYxaVEzX0l2Q1NqSmtaNzRkakFQazNVTXlxemlWNnBiY2RCNEZfUC1BN0V5clFmWDdvNk5QTWpTc29OYVFtZURCYw?oc=5",
-"ts": 1798092900,
-"cat": "Gaming"
-},
-{
-"t": "50 Best Game Boy Advance Games Of All Time",
-"src": "Nintendo Life",
-"url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPaHNqdU1XdXN4eWhHTnFlV21oVlNncTVZRGRXeS1GYThVd0NDbi12TWlFbXhEYkxRTVREbXBWWDNCTXFRdE9oMGxnSnVLZkRvR0d1Z0IwalQ2WWRGSXVZSndwWW5xN3BfU3h1YlRHanhTc1M1SjhTNnFHNmQ2UGRzYTR5MGY?oc=5",
-"ts": 1798078356,
-"cat": "Gaming"
-},
-{
-"t": "The 20 best video games of 2026",
-"src": "The Guardian",
-"url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBkQzJGbHoxVzMxTWViQUYwSlYxY09qcVZRWjZ6MEN1azFxTElKanUyaWdmVXc3U2N5NER6MU43QkhlN2RuQ2w4eGJfd2dUZ2c1NWROclFlZ2ZkOTlibTZEWnFfaTZMbFNVV2FRMmc3VThTcEFERy1fN2NjOEVXZw?oc=5",
-"ts": 1798043640,
-"cat": "Gaming"
 }
 ],
 "howto": [
+{
+"t": "ChatGPT for Beginners: How to Use It for Everyday Tasks in 2026",
+"src": "Online Tech Tips",
+"url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNLWN4SFFzUC1LQXBuQzF1VjQtRlRpeTNuallpakxYZjAxenVEamdIUDNmc250OVhzVS04STFKQVJwZVJRaEpNQzctWjhrWkdLS3VpWFZHTFRQY0QwX09HbDNWdnB3TXpZWkpRX0diamhWQkkwSkFhcl84Unp0WFRseg?oc=5",
+"ts": 1798261279,
+"cat": "How-to"
+},
+{
+"t": "Got a New iPhone? How to Get Free Temporary iCloud Storage",
+"src": "MacRumors",
+"url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBSclRfUF9OaW12TlByZTlrWGVMNldtTHR1bUNDcnBlME1IcVptLTVGTHA3ZTFhS0ZyY1FaWlpmLWhud25pTThiRGgxcWVrVVF4TVlDaFo5c0JUOVNrOGROUkllUkROSWY2WElLQXNHYzdjVTFpZktn?oc=5",
+"ts": 1798232400,
+"cat": "How-to"
+},
+{
+"t": "Reusable AI Prompts: How to Build Prompt Templates for ChatGPT, Claude, and Gemini",
+"src": "Online Tech Tips",
+"url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdmtGOVdWSmJyQkNMaFM5S0RSRnhSZzg3TW9oVk03TjdybHk5NFhyWDNyYmVQdVRFTUxEQkl0eTljcE9uS0RoeXpkc0R3TlpMRkcxNU1NSE5vaHI5OGNGczUyaWtJYTVfcVkyTG55YWFZZDI0QzFHbnFDOFZYdXRGMW5jY0dTcW95UWM2YWxB?oc=5",
+"ts": 1798207525,
+"cat": "How-to"
+},
 {
 "t": "ChatGPT Wrapped 2026: How To Get Your Year-End Recap",
 "src": "Mathrubhumi English",
@@ -277,27 +298,6 @@
 "src": "SitePoint",
 "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE81TFNXWGp6LWtWNG90LWJ4Y2J5LTJ6MGF2WDhYb1pVbm1pcV9jOGJUSFcyZE42cXlrdzQ3OTdUMW1MN0hMS2tDRWZoa0ZVTlBreDdQdjlfYmJkUUZWWHdjSWtLR1JsVDRVU3FyVEpBbmROUGlteUxnc3pvV2k?oc=5",
 "ts": 1798125593,
-"cat": "How-to"
-},
-{
-"t": "I tried the new Android Auto redesign, and you should too. Here's how to get it",
-"src": "Android Authority",
-"url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbnZoSnE1TXRQeFk5TndxSXRkUUNpQTNpSXdWN2NVWFB3ZTVpU1BDNUdTSVZzUmpzTWl1WEcyLWpZN2N4bkhwSlkyZTVJOF9JTTdtTm1ZcXVCVUVMdF96M2NzTlhVOWhVc3l3UllCNF9jR0F4WmF4U2J5OEJQbmZqeDhqUHdCcVl4?oc=5",
-"ts": 1798106400,
-"cat": "How-to"
-},
-{
-"t": "WhatsApp, Meta app most used to send Christmas greetings, and how to personalise them",
-"src": "Euronews.com",
-"url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTmhpWlRGblBxeUs3aVdESWRsSms5TGdlU0FTQms0eUtuT3VxeGx1TF9VRUhPX0ttN21xUHJpQ2xaSTBxVm5fa2JKZEJPeEdrRzl3YW4yMEN0a1QybGt6NUp3eDFLWVNsUGVUX0FzS2hON1UwekFJRjhLMmZYalBGTFEtd1IyNXBjUTZUWWhvZDNBenpKNFhXMm9vdXE5b3ZydVpZbHFQLVM3d1o0dkdoOVBLSC1VWjJGSUtJ?oc=5",
-"ts": 1798095573,
-"cat": "How-to"
-},
-{
-"t": "How to Enable Feature Flags on Windows",
-"src": "Guiding Tech",
-"url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAwTGRiRkU0aWRyaE1aeGxBMVZCMHNBMU1HOVByNFJGcEdmSXRmZnRGMDFOQ09mQ3VpNzFYWU13T0xtZGpDOGdTNGZnSU1XOXJTMGZlcTFKd19YNnpuSEYtNU9USmtuREVxckJHR3NRbjh1UDVpdnc?oc=5",
-"ts": 1798089146,
 "cat": "How-to"
 }
 ]
