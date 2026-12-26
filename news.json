@@ -1,84 +1,602 @@
 {
-"updated": "2026-12-26T08:46:03+00:00",
+"updated": "2026-12-26T15:22:40+00:00",
 "source": "Google News",
 "failed": [],
 "items": [
 {
-"t": "Sony MDR-3R Headphones Review: Does nostalgia hit the spot?",
-"src": "Unbox PH",
-"url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1qVVVOY2JSeDBoUHZUQ3pCNEUxNmhYQlQ4YXRISE1LM2NMb3AyZDJMdG1XVEJsOGdYYm54R2tzSmk2NmhDNlpjSnF0OE9qMzRYelVhYklaVjc3SzFFNlNEUl9nSWdreWpQbFJCTVgwSkItUQ?oc=5",
-"ts": 1798274443,
+"t": "I changed 6 Windows 11 settings in 2026. Here's why.",
+"src": "Windows Central",
+"url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5wQVNpblpQMnBMNWc2TGJlekRnd3dvT1BPR0R5MlN6UFUxcGswMFRxVmd5LW83QTcwNFZ1OEd0d3NPZ1NaSF8tQnE2anVCa2oyZGg3TE00V2VsYlpyOTljNGZOSTlGM25zRWw3cEoyalVuQVU?oc=5",
+"ts": 1798298317,
+"cat": "Laptops"
+},
+{
+"t": "Berkshire Hathaway Owns 35 Stocks. Only 1 Is a Big Bet on Artificial Intelligence (AI)",
+"src": "The Motley Fool",
+"url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVXpZZEZDNlA0ZDJnMF9neFU5c1FZOVJOMWhyZ3lvUUUwWU5VaHJRWHNKOTFlejBKVm91MW1nSXkyMVoyVkRkanNWLUZQSnJpNzVxLUl0NTlGZ1ZZRkFQb3kyRnBwZ0dxMDlIMjM5LVBoQjBKTHhwWU8zcnRpVWVzUExYejNfdmxfbUU2Ni02RFNtWFMxQ3ViTW1QU0o3VmdQNURSTW9TYVhfX0ZETkRtYzRaS2pZWnZvQVpuQVd0U1VNRVVJ?oc=5",
+"ts": 1798298102,
+"cat": "AI"
+},
+{
+"t": "Hackers stole card data from 42,000 Nexi payments, some including CVV codes",
+"src": "Arageek",
+"url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMXlibmJaZTRNXzU5Rzd4Nkc2Wm92Qm1nU0ZDR09SWHlGT3gySjBxTDVmM0dESnhIckJ3Tm0wbGJHRmRSMEwzelRSNTdVRm1sQTFHWFpBd3BYTE1pRG9UNDNVUVdMTDllcVowWm5vVml0UGRmSUlEZXQxVko5VkRHMnpfaExLaFNoWEZJVUUxdWg4dzhCdE1VOVNrZGxrYkxydmc?oc=5",
+"ts": 1798298007,
+"cat": "Security"
+},
+{
+"t": "Need a Bluetooth speaker for your New Year's Eve party? Snap up a deal on this Award-winning JBL - What Hi-Fi?",
+"src": "What Hi-Fi?",
+"url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNc1paRnZkdVNKVDNPaE5qbjBnejNqVVlyRUR1cmI2WmNuTW9kSmRWQWl0T0xzYlRqLWRuXy1VTlNnYzUwT0VMa3plbkFEeXNyQkI4ejRYNzQ4WHdVNU0ybklOaFY2NFFIOEY3T3l0RFNaYzZHdlN1eXNVTThkY0VEVHM4RWhoWnVTbmFjdTdSOWdaT1NVZnZ6X19ESnRlQ3g2cmRQaFEtMnZ0OGUxYWhMV1BETDlKTmRSdlZYYlo1eVd6WXY2OXEzX0FoamVsWUhYdWpxejEyWm1OZWlVSmln?oc=5",
+"ts": 1798297994,
 "cat": "Audio"
 },
 {
-"t": "Japan Post Bank says remittance system breach may have exposed data on up to 45,000 customers",
-"src": "CEO Economy",
-"url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMnNsYTNiU3R4bHNoOEkxQmFfUzVzRkFQZUN0eF9zVXBUNnp0UHN3OGh6OThLMHJidzhIaTFmdXBhbVdmaUpCLUtJcl9wZDBySUlKU2xsaWJMWTNrM2x5R0NYNlRTS1ZPLXF6dE5FSTNfN0k1aFFYUFdkc2VtYnNjcXFabjFFTGhqN0owc0JOUVBoWGdVNVlRc1hiMTltNThCNGFF?oc=5",
-"ts": 1798273663,
+"t": "USAEL Announces Potential Data Breach Affecting TRIPHOO Travel Booking System",
+"src": "TRAICY Global",
+"url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBJSk5nV0VITHlTdkhLb0F0OG8tdkVfUXp1OXNCNTV3cHI4XzVpTkd0OFBtZWhDYl80ZFBoenlFV2UwQnpjcENodUsxTG1RbFFSeXFqVA?oc=5",
+"ts": 1798297875,
 "cat": "Security"
 },
 {
-"t": "THE MONEY WAS NEVER THE POINT – AT&T’s Three Breach Settlements And The Security Program You Now Have To Build",
-"src": "Legal 500",
-"url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxONlRQSGZ0MTB2blBuZl9pWmNjTUdyS3VGNTVSTDZtVGp4WDN1ZlpieWVMalJPR0xXM05pMUJNbTFwUnV3TzhnQ3pNRU5FSmtORG51ZlVVY29yaGxLbFFaenF5bEtwRmZ2czg0cmV1WmdmZGlXc2dMZTF4UXBLdEJfenVBWWxlc0JWMFU4SXo5dS1mc0xsWmpJdXA0NnAycEphLTBQZWhDV1lKOE5pMlhQdUhuZWs2TW5IUmtaMm52SEVxZ0xHLTJWb1FNYUx4b2dlRVdLaldyYUxyY0NSQWFKYVIwYXVQVzZEZlBBLXpEUXRTWXN1Vk5fOEpBeVFwaFo0eDk3Tg?oc=5",
-"ts": 1798273390,
+"t": "Phone Service Bars: 5 Levels, Full Is Not Fast",
+"src": "shattered.io",
+"url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQWtlMTFGaUJQTjYySENWR1NkVHlPbGlXWmxEZ1BKSXY0X25BN29obHQ5UzliSlRzemc1VDhFSk1Na1NVR0VTTng3Rl9BNlpCQ083M3NTcFpWNUZGS09MR1ctc09FNHJMSDhTdnNMM0xCOHhlMGtMOXZ6Y2lWMWE5NmlkYXNxTEVRVGZNMFVxYw?oc=5",
+"ts": 1798297354,
+"cat": "Phones"
+},
+{
+"t": "Recap: The Stories from the ABCs of Time Series in 2026 That You Don't Want to Miss",
+"src": "Monochrome Watches",
+"url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOGZRNVlDTkt3cVFwZ0RxTmhzLW5kcExyazNPYVFMUzZ6eDJwMHBzX0kxNDZHV211SkM3bDdlNVVTZXF0T0V5NEVEdW0yYUlsRmFfN1BOOVNwMkN3OTdDRmFUNmVzUUZEQWdJeFRYSUpQenotb3U5X0wtemZwWFQ2OGpqdmVtWENPbUVaTnVpc2lQd2RXckJlbGdwWkdtMTAtZWtWNzFpWjBFV3c?oc=5",
+"ts": 1798297219,
+"cat": "Top"
+},
+{
+"t": "Hackers access HelloFresh customer data",
+"src": "CityNews Montreal",
+"url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOTy1JTG00QU93WXBjOUpMR2gyQ3ViTWYzQkQxS3JaRzVuektoQTVpOUZTMWYtTkhpd05ac25kQWlQQVpkcmRHcnM2UWNBc1ROY19mQTNSSjZkb0ZlTmJlLTVDM252LUI5WnUzM21iWEhDSU9jOHZzR0xDSlJvdFhHY2lWWEdlR1E?oc=5",
+"ts": 1798296756,
 "cat": "Security"
 },
 {
-"t": "Android 18 Beta 2 gives some Pixel users app icon parity with iOS",
-"src": "PhoneArena",
-"url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSlM0QUF2M2hzdnRDZmZNdTd1QkptTGVVbjlvR0l0MlVWM01MYnEwRWo1a1k1RDdtZnlzc0U2MVBOc0FJNXQ1V2hIUm1lbnFEYzZRSXgydlpZS0pWekk1RXVXNWRVbllCMkpwYXN0UVE2UnB5aG9aOHZoYVFSdWJwY0kxelVWUk9IYWhEa0NoOWM5ZkY5dFJrS1prd1pfRDVpeHVyTmJUUnFkLXhYWWJSajVTR2V6MDI5c1V2OGJB?oc=5",
-"ts": 1798273336,
+"t": "Rogers warns customer data may have been accessed in cybersecurity incident",
+"src": "CBC",
+"url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAxV3ZDVkFZRlVORGRaaHlqVzJyWkpodjRmNm9zdE9kZ0tUNll3TlRyYVoyV2E2MFNmaGlENDBxWUprX1ppV3RPajlnTDVCdXdaalpZSXJXUmNwWVZhdGtMay1Id3RhcGpWMHNIVWxDMGt5ZTZu?oc=5",
+"ts": 1798296528,
+"cat": "Security"
+},
+{
+"t": "What Do Your Phone's Service Bars Actually Mean?",
+"src": "Engadget",
+"url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE85QVh1N1Nfd2dfZDh4NWlxMTMzTVQ0OUMtc243aThhUXYxTHlBTFVxQTNOMEpLdlN6NmZ4STRIakJMd2xfcHFOVmV5TFBsd1FzaGI2TGFjRDNGTnNKUUNGNVpmdHJsT3dUQkdyTjBjbVJBMU5DVkNhd1Z2NA?oc=5",
+"ts": 1798296300,
 "cat": "Phones"
 },
 {
-"t": "Phone storage full? Five mistakes to avoid before buying a new smartphone",
-"src": "The Citizen",
-"url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPM1JuUktDYWJpeDlRN0lrdnM4ZzduM05pLU9XamR4UHpvMFlLbld2N21kQjhLc2xIYUsxSFBLMlc2MTdwTUFfVmRiQ3lFNzFnX25NTzEzUDVvbXBHRDBaN0sxYmVOWnVMSTZvQ25xTTloY2lLZmZ0YzgtMEJVVTViM3NYcXhrTXR1OU1hcldBSGxsMk1jMkc5VEliTGZLcVVRSm5uRU9lMXN3TkFZRUVHd0RhMG1NQQ?oc=5",
-"ts": 1798273161,
+"t": "Artificial Intelligence, Real Consequences",
+"src": "MillenniumPost",
+"url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOaXNOVDU0LW9DLUZzRlppemhVYXRaS0tNWHVlOWhIS0NIampZX1FGVFR3dDU4TmtzYkhEN2JVSHp6eE01N3JPRzZWMlVqVE1PM3hjN25hSjdCbmE4a0tCOFoyNUYwc1BOaEc3NllEMGhZZVZvb0NLWnVLWTZlV2Itb0w0NkZhUFc5OFh0bWRtSWdid3FhaHpCcnQ2RDVlQdIBowFBVV95cUxQUGZzV0N5RDI4WUdUSlQybkwyZWdUcWlSeEh2LWdaREJKSnZzQ3lmMmJCVHZMaWg2WnV4REFNaTNnQ1BSWlN6YXJoYjkyaXlUZUFyZm5QVXQxRG94Zm0wNS1EeHRtbUZrWXNmWWFlc0s5Qk5reGs0V3JVb05qRnpualdiY0pNWG1TN2JuQTFSRXdWSVAzMVdqaHZFNzR1RUlROW1z?oc=5",
+"ts": 1798295972,
+"cat": "AI"
+},
+{
+"t": "How to Reset boAt Nirvana Crystl and Zenith Pro",
+"src": "Gizmo Times",
+"url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZVE3N293MEsxVHU0bkxiR2NuVFB1OFFPdldRaGFxcl9xSkNwQzRIWTBSV3NuQ2o2b2VjRlhlUHVGbWFZbmtQaUJWWlp4TWJCbmRzMlB5c01UUFFiNUgxVnpDYUs5dVRhRHZqQjlublJvdU5DR1c4RWZaSzBPemIyUUd3?oc=5",
+"ts": 1798295418,
+"cat": "Audio"
+},
+{
+"t": "What to expect from artificial intelligence in 2027",
+"src": "Pasquale Pillitteri",
+"url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQmEtdWNRckZ0MDBUR2oxRGYtZElVaXExQXI1Szhib2U0NDd0UDNsUzlOcmYxWVRYMC1FN0I2S1dudC1pUW9NN1FKR0JDZGpnd0xVNk5XZlhERzd4RnlfaFd1UmJCd1NNQzY3cU9wcUNidU9zUDJjNXVPa3FJelF1NWUtdGFqcllVc1lCUEp0Rm5XN3hZSEJpbThpYw?oc=5",
+"ts": 1798295345,
+"cat": "AI"
+},
+{
+"t": "AI you've been using for years without knowing it",
+"src": "Pasquale Pillitteri",
+"url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1hd0IzOUcwQWlCS0Z5amQ4UnFLOFJyRUcyZHp1OWFUd1EtdDYyN2xRbmVmbzVNVTd0ZUk4RVo2WXpDeDV0TmRSODhVRXYwbGhtdGwwMGR3WFYxaVhFeEpOYWt6NEZYeThYYS04OU1Oa2xRZmRYdUVPSnVxVTA5dw?oc=5",
+"ts": 1798295264,
+"cat": "AI"
+},
+{
+"t": "Italy’s Nexi Says Hackers Stole Payment Data Linked To 42,000 Transactions",
+"src": "Forbes Middle East",
+"url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNTzI3SGQtR2dNcS1Xa3E2QmdBSTBMQ0RoZHdfLV91UGNuRTB1dWp0V2NyZGZlV1RDMUhLYTJ0WDBBSTJ1RmN0cTBCV1kzbkd3aGdvYnhoTkFlNlM3UWpETWFYX1hJeGk4N3FUVW9zR2dvUWE0Z0tlbkMybUJOV1pyV1ZwQWotMXlVRG9mNzZGT2JxZ09nMVhTb3FaNU1BY3RQZUdza0VFNFh0YmNFakxsUGU1U05kU0s0UXE2MktPQnM3WUt1bGprSmJB?oc=5",
+"ts": 1798295192,
+"cat": "Security"
+},
+{
+"t": "Why Android Auto's New Widgets May Not Work For You (Regardless Of Vehicle)",
+"src": "SlashGear",
+"url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPRHEycEpGd21iRkdYaU1nSDc5SjE0RC14Ukl1NHB2d204cDVWR1lQU09pclpHWUhuVUNuZnRrMGoxbGJqRzNXWmFMdFQwYU01czZpa1lUcmtRTzhwaE12SE4zM2FnMVYyTHppT09oM3Z6THFxc2xXVUFtS1NTRE1mbi1UbFkyRi13ekhBcmY5OA?oc=5",
+"ts": 1798294500,
 "cat": "Phones"
 },
 {
-"t": "Microsoft caught hackers ‘arguing’ with their AI agents, chats pulled from hundreds of servers that hacke",
+"t": "Nexi Confirms Hackers Stole Card Data and CVV Codes in Breach Affecting 42,000 Transactions",
+"src": "CyberSecurityNews",
+"url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBpeTNGb1M3c0ZQU2FrdTYzUUVYV0pvdGZ2QWUtNUZYaElPdndqbEp6QmkxUW5JZ2wzaUNEQVpHSVRaaHlKREIySVo3VjRQaHE4Ykg4TlVrYzN0VFXSAWBBVV95cUxNMWRwRGwtdzRfVEN2aU1oM2RhcjBYaDc0VUZCelZvcjd6bDZzRjNwZ0kyc29yUm4tNVVrQ0VscDlVRDl6cVE4cmVVR3E3eXR0enE4bFFLVkxvNWlwWWhnTFc?oc=5",
+"ts": 1798294423,
+"cat": "Security"
+},
+{
+"t": "South Korea Suspects AI Hack Exposed Personal Data of 860,000 Travellers in Major Security Breach",
+"src": "techtimes.co.uk",
+"url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTTJ0MFN4T1hfbEhoQk1sZ2hfMS1uRFRsbXZ5TkljNWhmOGs1Umo0enNpaW5PeXJraU9HalNrVFBXR2RNc0tDNFZKZ0RXVEtRaUlvX1dWN21TRVI2VTFYek52SGRCYV9vRFgwbE41UTR4VnR6ZzVlRllVLXp2VTI2VHRYMThoT21jY3p3WE9vMA?oc=5",
+"ts": 1798294383,
+"cat": "AI"
+},
+{
+"t": "CyberPeace pushes for human oversight of AI-driven decisions, flags risks of over-reliance on technology",
+"src": "ANI News",
+"url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQTUxJbVBYQnp4TjZXN29fRHltbk5aQmVqOUJPSUpBa2R3YVpoNE9lRmRCLXNZamg2RmFXd3g5MDFiTzhwZ1V1WTlOeW9GMHVETGNxejdvd0wtaW9RY01aM1MxRWs4WWZWMU9kaF81RkVXU2Y2eVJBcjB1YzNOSGNRMkdkRUEyYVJQUUtXSWItTC05Zk1xVTNIcDJZZE1mamlPTnBtZmlkMmR3RjYtQTdfclZacE16RW9uSEJnWlg2MXlQQkhTWjZOc01tMjNUNS1RMTRGTTRQRHpSNndXYm1tNHUyZVE4Uk9pSzdj?oc=5",
+"ts": 1798294320,
+"cat": "AI"
+},
+{
+"t": "Nexi says data breach exposed card data in 42,000 transactions",
+"src": "The Cryptonomist",
+"url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBKdWJ2U24yMW1EZFRaZzNablJja3NzRlF0WjU0c2FtOXdPWTNoaXo2NkdlZEYyWlhtQWE0dzJ1XzJHRGtpaGlneWk1U1ZCWkNDNEp4SFZPTUF5THprZE40NGdPeXZxZw?oc=5",
+"ts": 1798294233,
+"cat": "Security"
+},
+{
+"t": "Data breach impacted more than 23,000 South Carolinians",
+"src": "WCNC",
+"url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNZlNBX2R6Z0pRZ3FYLUlORThTR0hraFMwbThmblJ2RTlOU2NOY1hVSzcwOU9mN1pUTHlxSmlIc2I2dkMwLW5yMFBld0RNQVRmM3FfbnZGaWp1UGRqdEZ1aGNVX25DUkdsbDJ0bUl0cnpPakZNQWRDaDBXTmRfRDlEeGZkcHkzT3NvbV96RnpWVUIwOUZ2VlliVFFvWDc4UEpWbjB6TGVydFo5Q2dLMGFwdE1aNDVLX1V0NXlpU00zZFNGVEh0cFpIaWV1QnNIdw?oc=5",
+"ts": 1798294200,
+"cat": "Security"
+},
+{
+"t": "Unwrapped a New PC? Do These 11 Things on Day One",
+"src": "PCMag UK",
+"url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNndXZno5YS1RdkJfei1Ib1hmMzlVSElUVGNJd2RnaEJvUWJvZWRxbzFtdUsyNFlkNWZrUkdfNWpjNkdLTURHa3lLV2djZldlYmx3RExNZ2Z1d1BxVWEyU2VrZ1NXd3pZbHI4aExnaW9Qd0pCLTZzTDNkQ2dqVUgwbkdpY3k5amRNZm1R?oc=5",
+"ts": 1798293689,
+"cat": "Laptops"
+},
+{
+"t": "I turned an old Android tablet into a second screen for my Windows PC, and I use it more than my second monitor",
+"src": "XDA",
+"url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQmVvUjhpTWtCMmZ2dWtUZ3dnQzdKNEg1SUxyOWVlNm9ZQ0M3aFpCdzEwTllqekRIcUlJMFgyRTZVZDd1ZGRmemxfVlBzNWNCSjZ4US1fM3A3bUotVTVaLVJZaUljV19kLVZ4dEFxYmRONVVPdVBBR1FVVnNKSzlOVmVkdENfdllsMVlTTHgzWkhVVlVjZGVjU1M2S3dDZ3QteTBkdE5EdnpPMjlwanNBREt3WW4xb0JfeU5TTG52bjE?oc=5",
+"ts": 1798293621,
+"cat": "Laptops"
+},
+{
+"t": "Is Windows 11 better than ever for PC gamers after 2026's improvements? Let us know how you're feeling as we head into 2027.",
+"src": "Windows Central",
+"url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMFdHYXZqcXZyUUd0WmI0MFdlSzJtZE1ZdG1rLUtOSGc3cUxhT0R6Q1BrMXo3WVkyLTlmOG1PbHl5c3VnbW5DU3ctR3NraHZPVERBOXlNRUVURE9TNGpySDJyaGtuUkJGbkp5aXQydnZab1pTeldLNFZoQk1jOGdhWXVRSUNjVXZBRzV0QTBUQzFqd3h1dTRNVFdfMXd3ZVh2WklR?oc=5",
+"ts": 1798293600,
+"cat": "Top"
+},
+{
+"t": "AI startup crams 26.4B reasoning model into 4.8GB file for fanless MacBook Air and 8GB Nvidia GPUs — Neutrino-2 hits 102 tokens per second, but early testers report endless loops",
+"src": "Tom's Hardware",
+"url": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxPZ2tkcnpUYnVZU005UkIyLUxRcjVDTE15aWtlUUhPWmVFTmRUbnk1OFl2Z1FiMU5jRjR4RExRSllrU0RZMVExcGdyLVUwU25CTlN5SkJiVF9pMWd1aU9ZSWZfdFZLN1BKNUcwSjFmejE0QmpRcmhESjFPT0lJRXIwWmFPOFhqWGNpeFl3OUhXQkpIb0Vid2FsZ0JiRTBtQ3BuaWhGSjFtbmNkVmxVWTQ5MDVGVWR2X1psaXpjVm1YRXJhckVQa2s3Y28tczNQcHc2MV9ubEFPMFM5YTRkNVZ6cGJyQTBpSGdOQXhxZnZQS01qbEE0RjJuS2ZwUzNWSUIzZ1Zmb3dwanZBYW1LREJWSFZxTDBXSWtiV3NxSlFINjdpNU0xTTVPY2hYbnU5MnFPVjJwY1ZvY0ctdGpSbC1qWmt1dFlUd2hHeS13ZHFLS1AxdzBCcUpYY3RhWmhyOTA?oc=5",
+"ts": 1798293600,
+"cat": "AI"
+},
+{
+"t": "GrapheneOS Pixel vs iPhone: 7-Year Security Winner",
+"src": "shattered.io",
+"url": "https://news.google.com/rss/articles/CBMingFBVV95cUxORVl0dnp2MWZMTVM0bXJwSWdxcnBDOGg1c2NyZGJoZjhtMWluUzhYWHQxVk1ZbmRiVWkwWFBTTjl0aEU5X0hNTEhxZmxaTlpveWl5RUw4ZWU4aE85dEJoVS1NWkdNSlpreVQ0aDdiZkkzZGZ5QW40QVV3N0REVFEzOWZuQVVEWENMUmQ3Q3VrNDB3RnNaS1I5d0t3dU5idw?oc=5",
+"ts": 1798293023,
+"cat": "Phones"
+},
+{
+"t": "PlayStation 5 hardware running Windows 11 matches GeForce RTX 4060 in Geekbench 7 Vulkan test",
+"src": "VideoCardz.com",
+"url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOR0U5QllPaHZJYldQTXpfeUVGMzdZTU1NQnNVRjNqOUk3eWRPbFNYcEFLZnhXX1hTWDV0VTRYd05KLVd2TlQxRms4UEhsdlluMGdMbm5CQVNJS0pNdVJzNmFWTEozckZNZGlHU1oxNHh4Q0REMmhtSFN5b1pkNG1xQXktZHd0d3F4bnpSaG54b1hUck9kamlQUDRqTG5ONzhJNmM3dUlEMmNxLVhGRGhZNHEyc0x6RjB4al9PVkt3?oc=5",
+"ts": 1798292745,
+"cat": "Laptops"
+},
+{
+"t": "6 Changes Coming To Android Phones In 2027",
+"src": "Engadget",
+"url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9YRFNpeGdBcWpuSEJaM2VCSDVlbVhBdmxHT1hPNU1JZVBrTUNhM2ZwQVctWUxyb0NlalJXZHRJS242OVRwT09jMTV0QUJLVWV4ZmV0NGR0NmE1VmY5eE1wQ21GcUVnVUtydzVVWjZDVTFJaDZyTEVhWlBR?oc=5",
+"ts": 1798292700,
+"cat": "Phones"
+},
+{
+"t": "North Korean Hackers Use AI Chatbots in $400M FaceStealer Scheme",
+"src": "ClashReport",
+"url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOci1kdUQ3QTktUUhGa3JZaXZiTlh6NWRId0xQcEJFUklWMGxuUlZYdGJYUTNHYUVhUXB6ME5KdW1DaDUzdVh6SkdvaG5PNjdsa0tlRUFuUkVXWTE1Y1dabHF0UUxKVWRYdnYzOGxrZFprRDV4UnpJa2tsU2VrM2dMRjhpWlJHWmpsdUU3Z21LWlNiZVpIVngyaHlNSlJnLVhXMXhoYzZKVWRQVW1KRnFZcmx4NW5XaHEtTEFvZ0FUVQ?oc=5",
+"ts": 1798292280,
+"cat": "Security"
+},
+{
+"t": "Pick your fighter: K Narayanan writes on the year in videogames",
+"src": "Hindustan Times",
+"url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNWnNPdDJPNEx5Ni1lX0hlTFFiM0EzMXJZUVJsZnFnVUhLeUxmRkhDM2JpLXdYaEZHaEVyOW5kYkF5Z0VVZ281MF9mMi1MZjJISTQ1Rk0xUDR1T2pEVlBxdGNuMXJDSTFrczExcmQwbGQzNl9FRmhKeXZqMmliQWxUMVduYlVaSEVQWVFxWXBpNzFHOFhnZExIYVJXWHQtbm9wTDdxazRLRDZ6SzJkYVE4YnZPVkpTNnRWUUNGeF9La2p3UWh5bHVDRktpc3VoMGxKaEE?oc=5",
+"ts": 1798292277,
+"cat": "Top"
+},
+{
+"t": "North Korean hackers used Gemini, ChatGPT, Claude, and Grok for a year",
+"src": "The Next Web",
+"url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWmZ3Y3gwck9HOTBUU3lKd0VtUVYyMkIyNlZxWmhMSEtFMHBQQkF1emtCNlYxeFM0TU1NU3VycXpNWmV5NVA2NnlNdEJoN0JHeW9GanEwRWJKMG8tRmVYNGpYYTJ2WUpyVXl3MC1hMW90TzRPY1IxY2FmdndsbGV6VGpzTWZhQQ?oc=5",
+"ts": 1798292172,
+"cat": "Security"
+},
+{
+"t": "Grado’s New S150 Makes Open-Back Headphones Affordable",
+"src": "The New York Sun",
+"url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNakg2MTlRNXNBUEN4dl93WHV0NnhtZjhhTGxGQkZ6RFUtT09FWnNFQnMzWkdYUkg3dEhpUFRYaDBWMDdmQmFvcGNJcEV0cDN3SjdSRXExcHQzY19PTmszU1JUNkxqX05jQmU5b3NrSzJMc1VkWUtPcGxWQkdBR2tpR3pqSTZ0VndIeElV?oc=5",
+"ts": 1798292126,
+"cat": "Audio"
+},
+{
+"t": "Supré Data Breach: 32,462 Shoppers’ Cards at Risk",
+"src": "shattered.io",
+"url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNX3JBYXhDYk1GS19TaGExbnpGclpLYVotcEx0ZDhVVlVIQjVsR204a19GZkNsaDV3UWljUFJHRGQyV2xNSHM1ejdodnY4S2ZkbTVYRTRMUm9MblNxckYxNFZuWlM1bjVsZ1N6UEx4Q2dUOGxBLXY5UXBwTDgycm1iNmc0MUV0T1Y3T1A5ZQ?oc=5",
+"ts": 1798292022,
+"cat": "Security"
+},
+{
+"t": "MIT scientists use bacteria to turn plastic waste into protein and vitamins",
+"src": "Türkiye Today",
+"url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOOF9Fa21DeWlwQ2o5VVhTblM2OHJLVW4yc1B4LTNwcjN1X25ld1d1bWxhUk52MzFHLXdOUk1aV0tTTEdqMHJRZHIzMUJrTXEtLXl1Yy0ySld1WkhJUDBIVUtjV3pHMGZwN0M3OTF5UHFJZTg3cWhVanBCQVdIby16TlM4OFFQQU54UGxqNUZ4UjhlYnFoV1lnbXdSLW5fN3lORUYwX3h0LVBYNGJMdmlVMnVEelJUb0xRNzV1bEdBMA?oc=5",
+"ts": 1798291679,
+"cat": "Top"
+},
+{
+"t": "10 Emerging AI Companies to Watch in 2027, From DeepSeek's $15 Billion War Chest to Yann LeCun's Paris Lab",
+"src": "International Business Times Australia",
+"url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAzaTJDNXB3X0NRQ293WGlZZTkzVmI3Q3MtN19uQkFaSkNPd2NqMHRzcFdVX19FelJGanBtbTIyNV9QbS1jaThHTGZiU242TmllaFEtdkRzaUp3NWhRNVdVbzZoaTFZbkxWSldOUW81Yk1hVGtaakM4?oc=5",
+"ts": 1798291459,
+"cat": "AI"
+},
+{
+"t": "NTDEV Shows Windows 11 Verbose Boot and Shutdown Logs in Hyper-V Preview",
+"src": "Windows Forum",
+"url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWmtSN1Q3MnJIbVVWUmNYeXBhcmlGaFEzVDMxZU1IQUlSdENvTl9iMUpTZzN2dF9oUDdMWG5PU3VqMXR1LWRMalZ6RmJiaHV6b2E3M2R6dWltRHY3MUZVcWU0bF9Qc3VKaUJTS1Z1eVNwUE5DVmRTTDFnalo2M1IwRk1ES19ITWN6TXdoM3RITWlPYlNVU3ZaS3k3YVN2cUtLc1FRQ29DQ1doMHNtdUIw?oc=5",
+"ts": 1798290737,
+"cat": "Laptops"
+},
+{
+"t": "A Christmas card hacked an iPhone 18 Pro over AirDrop, and Apple's iOS 27.3.1 fix does not stop every att",
 "src": "The Times of India",
-"url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQRzA0S3ZIbWVzRVZESmJaN1NQYlFoV3JnZ1BQNlJJSEZkLW92MktIZklRRkVJWHpBZUtjU21iSWtWSFlCdTVTQzdvSE1ZbGtPd1pDT2R3MXN6SGphSVVwX0RhUndoZzdCVWd2WmRfcFgxUENaSlA1dzBzd3lTYkpydHR1NS1YbzdhSlV0UEJHYlFXX3kwRVNGRVpDTVVvazZ2TGxZTll1dVQwOWpIZnhlNjJsczJRVmhrZW8wbEhzQkJrc1FIejJXY0ZUajFhSnF2cDlwbzdtZGFYNUJsN3lkYnRyTE80N1g0dVJJZmVCYWQyVkV4ZnZJa2hhYzhTU054QjByem1ISnRBRVBxZzktdHlQWndXamFuVDMxeUd3UWUzZWPSAagCQVVfeXFMTWV4REh1UExLWDFfaHBERDBuU1ZUT1ZEeFNacWNmcnY1VlRzaTNmbzM1d2RaS0FDdDJxdVEtZFdURFFtamtjVVNkeUJfYWV4dDdjbUVXYXBPSjdLWUhHR1N2dHQ4dVlWS1lwQkhjVGt1WmNFWjlxWjlGQnlWY2ZlTlpJMTRpMFdnQS1zdjM0YThhTjVGMm5tNmZxamY3blpuZzl4bXBLWVcyMnNuRWpOMVhWZ1dBVmFNM0c4LUlZSFRJdk9oTVVjVEZua2Fob0szWDNmU2x0RS0wLUtlUURzc2Z5VXc3cDlUeVlwaHFLSE9qZjRWallLVGRpRzM0U1JVOFpPR09CZEJwZVR3VGxyakIxSE5DZkpHRzllWllHaWJGWVd1eGZSd2Y?oc=5",
-"ts": 1798273020,
-"cat": "Security"
+"url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxPZVdtT3doSGYyWFlkXzM0YWV0WGYzLXZnbnF1S2Z2VEdNSTc3b0dNMUJqNzE3MXgwMUtDTlNORWxBcmxTbWM3eU95Smg1M25ZZWN0Z3Z0dE9pbHdSNjlWajJKQlJ1b2tFNUJRbG9GNW1FMnZaVWRrZmlybFB1dUxva2loQm9mcURQWjdKN3BlM1lqMkZsdnBHQkpjY1BaTmlnNkQ0R01PRHp0cjV1Ty01MmZoaThDaW5GSEU5R2FMV25XclNMRDVhN21ibVd1d2FjRkg3c3VQYkFUX2xyLVh5U01wV1hRUVlrZXNxaFdxR0pGNlZQOVRxVWFxUFc2TEpyYllZR18yWWJucTBOd3RmZzhoclBHZWdmVndYUC1BbGFET1VRTzdaZkNaTWNTa1NyUVpPWkZaaUFucmVWa0hIUDJBWFFKMjhVOVVn0gHQAkFVX3lxTE1icV93MmFydFkxaThfcTF1cGVhSjc0YXNYS1AxZG5aUnQzU2ptSzdCWjZhZWRINlVDTE82M0ZTOGFqTU5yakV2VUstcl9SV3JsU0k0eU5XLW1HUFlFTmNNakFYUXRpdjJZVlRyaVZsaW9yUzV1aF8xRTlueUFuWVJtd0tvNktiVXFNODhwOGFEZ0RQNjRPeGFHQ05UOFJnaHhCRVFxVGY3c3o4WGVyZFpOU2ZMMGJ4QTJHWEtOWjFWMTZ0UnZaOXZTNE1XdDJXR21IXzlsXzBTOEhMektKSFhxR3A4NEJWeWdYR3Fyb3FLRzhJSWYxRy1zTnVMWEE1UUZJTGhueVEwTkhQNjJEeE5wMGZaYjdKSTZRS3RDdnd5OEdlZDEtOGdONWtCTmFoUURfSEdfNlNSTlRPUW1pSTZmQV9PMWlFLU5DVHJKemhqWQ?oc=5",
+"ts": 1798290720,
+"cat": "Top"
 },
 {
-"t": "Hackers Stole Payment Data in Cyberincident at Italy’s Nexi, Company Blog Says",
-"src": "Tasnim",
-"url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPaEl3MldDOGk1N2dod2I1dFFsR252cWZvVjdiV3RUTTRZLVZBeGJHMDNKUWpEb0dpRFgwTGx5T0RyazE2MUtKU21RcU1LdlhMWWoxNkVuNWxvYW5udkN0c3NaWkNWZXNDTG92MENMY1F6SFZGMHNXclppeXpkYXAtQm9iWnd1UTA1YTVneWxzTHZlZkYzRVVkRjlwcWFrc1pLQ1VmWXZsWmRCZ3Mxd2ZpbjFDT3JXMXFla3RadkYtSzRCV0pjV2dxdlpB0gHPAUFVX3lxTE5lTGlKcF81eGJQU00zZ2JPMFdYTnBic2U5bzRYMDZFRWNKMmdkVDdZSnpJbXdmang2RV9nSWpmN29HeXNpblI2UW5wQm54SGdBT2hiUnQ4N0tuWTdDbWQxUEdwcVZqckVpVG16dGkxZjVxWW9jVFRyVHJaeFdIb3paRk4ySWVhdHp6T2p3ajJwV2txOTlEYlNENkJWV1Z1Mnd4RldyLV95WHNLY0ROWVktWkJRa0xVclQ3eUhRTUFPYTJwdlMtQW5NSEZoT21XVQ?oc=5",
-"ts": 1798272940,
-"cat": "Security"
+"t": "Apple (AAPL) Could Be 36% Above Fair Value After AI And iPhone Leasing News",
+"src": "Simply Wall St",
+"url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZjd4c3hldXIzQjNsTzVndzRjOFJuX2EwekFhZURuejZmVzloTHFGT1JkUmpwckVOMTVuWlJsWm42Y0lIanhyT3QtZXVJS2RCQnFXZG1GbDMyRW5OcFNiZldBNWFGUnZaU0lxc25rNlFaTDVBVkhoS0tia1QyWkVGNllfcmxKYjBERll6YU85YzJjV29lM0ZHVUwxdkd1TDFCdGFkb0l5alJPdEtWaXA2YldnQ19VZlhlcmZj0gHAAUFVX3lxTFBBd1FocjRiVnZnWlNyVFJFbGhDYi1laTRBZTRFc0RzSGlLWFlXQzQ4MVJNckJzX1hOM1VKSGtwVHFENVhPV0VvUF9CdU5SdDZqWFJUREFBUWlkb0RNeTRkdUlhaVpaM01VUXp0LU5jY1RRMGdheFRoTFZkekhZcjJLMnp1OVcyOEFGYWU0UnhnNFpqTmZ4RXZpTVA1bWpOUTA3ZzhMSzBOVG1wdGJaeTkzY0NEbk4xd2hjWTR0S1FNTg?oc=5",
+"ts": 1798290599,
+"cat": "Phones"
 },
 {
-"t": "Mangalayatan University Online MCA AI & ML: Fees, Eligibility & Syllabus",
-"src": "PW",
-"url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcnBJOXdfWmlOc25rTHZKVk5BeHhHbmtUTFpRLTBnWTNBZFhndlQ5ajFSTUZzcHY2Y19QendOQWNUNUVyX0F4bWRtQ2NJYlUtN0JMN2drYXBFMEhWa2lTNnhPMy1HQ2VVeGRsOG5KeDVGcG9pOExPRFdiY2RGelZaaXpRQXR6Y1U?oc=5",
-"ts": 1798272612,
-"cat": "AI"
-},
-{
-"t": "Western public opinion towards AI defined by distrust, survey finds",
+"t": "If AI is so good, why is no one using it? | Eduardo Porter",
 "src": "The Guardian",
-"url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcjRxWF82LWtLZkZUNkJpT1dPT2hVWWV2M0U5d1ltZS1fSnFHZV93YlZuTFBrWWhfelpZaUhkdFc3c2JabHA0ekJpa3hIeEFFUTA5ZjVtTTNId1dyUENjbnJMZXFkUmc0QkM4ZTBsUHhhTVpRbkhjYWdFUXlSaHRxbUI4YTVZZXV6aDRsYXVaeDVoSFFYZU8wcUNrN1o0UWtyY1BDb2twWGVyMmpRaVNTQ1h6U2dkMEwy?oc=5",
-"ts": 1798272600,
+"url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTTFjMzhDeDNoTnhPVmU3SlBiZWpEejc1MGFrQTI4dkszN0FoeHJHbEhLYUJBWFpaN1pmTEdreWNfVENKLWdhZE9Ta1NodkpZZlp0dnhycWRuN2dsREZlSm9ucWFNOGVuSUEzRGd3eXI4Tkp4ek15WTh0bl9SRlZ4THkwejJjX1BIRWc?oc=5",
+"ts": 1798290120,
 "cat": "AI"
 },
 {
-"t": "Lawmakers set out stances on data-breach defence fix - 香港電台新聞網",
-"src": "香港電台新聞網",
-"url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9PTkRtS3dRRG9pc3NoZENTUG9JalRHVFBUODNlWlp4NVJ2LWU4Y2dEQnRuVUJac2FRa2dIQkQ3MTFzMHRKRWlaOFcxOEw4ZWhRNHppSUc5N2kwVVdVN2FSNGprZnB5X1JNT21TZTJ4dw?oc=5",
-"ts": 1798272240,
+"t": "Could Unionizing Give AI Researchers More Power Over Safety?",
+"src": "Gizmodo",
+"url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNX3JHa0djd1RYOEV5SVgwM25OdVFKRU9WZmZEU2IxaFppcWRYaUlZWmVlcWdlUHBBcV9SaHJkcHBCcFpBT3N5ek95Tm5jbWVHRmtrNGUxc3JKRzFlMHdzQVpYUTNycW5SY29VazRaLVZfTEZOako1OVpWZHRlX0g5VkZRX1RXNWFBR1NtQ0t4emVBUXVkQTcxTVFLUXZkU3BmeXpGMWdKWnNKZ2oyNHdiZg?oc=5",
+"ts": 1798290013,
+"cat": "AI"
+},
+{
+"t": "My next phone is going to be a Samsung Galaxy Ultra just because of this single feature",
+"src": "Android Police",
+"url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSFlWOVhDV2JDSDZXTEpyTGllWHo3dF80WEhwYmFTNmVENWgwcTJzc095TnZyRng4QkdTYmYzSVY2Z19qVDN6bGFtaXB4MHhGTnFGejdMVTlBVlhqdmZkMk11dWF4YUhnWkdYcVRyakVwdk1BODRFZTZCZEg2UTBBVmVJTGlGQnRDTUpzajFlWGotZjh0TXdsbmcyT0VPU3dyVXk2TlN3anNZeGRrc01FQVMydG85dXNzbGc?oc=5",
+"ts": 1798290010,
+"cat": "Phones"
+},
+{
+"t": "Forget premium headphones, feature-packed earbuds and super speakers: 2026's best audio news was open-ears finally sounding good",
+"src": "TechRadar",
+"url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMDhHS0tkZWNIRmo3MzlORHFZVjFsZG1qTENlX05ON3N3TFRoNzlGTTVmVUNRcW9kTjJnbUhwemt0dlItTy1Uak1mMVExRnZZVUYxNUtjUmVPVDducXBfRFVKZDBQdVhLVXpYT1hNZi14UERwRXBiaUtCUkFFdzNxMkVPR1NVcENxZTJ6UlQ4SU5CeXFyZE1iQnhPZE1uZmJUcVBRZHZHVkNlTkp3VG84?oc=5",
+"ts": 1798290000,
+"cat": "Audio"
+},
+{
+"t": "This Is the Android Auto Redesign in All Its Glory",
+"src": "autoevolution",
+"url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbThoZGJiekJIZzhvbUsxaDNGdV9CbEd6ak1ua1lYbkNjLVJYeDZ0Yms3N3RWRTlGTjJ5SjBWZDcxWURPM0IwSWZZaXVEaXRpU3BNSEY5dmR1blFKaWItWkYyX1VrR042am1aclRSWS1QV3JwVWNlcEl6d1BLcnpJMTVTaDJnc1dER2FjeEl6a0wwLXdxRzVyVmdqWS1IUQ?oc=5",
+"ts": 1798289898,
+"cat": "Phones"
+},
+{
+"t": "‘Run’: Budget HP, Lenovo slashed even further",
+"src": "News.com.au",
+"url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQYThTQ1pXbFEwOHRfcEZOTkc2MmF2REZHNjRPcVVqTEdUd0JHQjFLbXdGUTVjVzZpd3NsQ21IaF9hQVdTTXZSeHFPUl9tNHBHWWx6QjlSUGFISHA0eUdubE9Ib3JtbjNoOVZydEtyMGh0NF9wa0FoamdVdDgzcHBmVHVvYVBOdHBnS1BxX1hNNUc5azNEYlBGbmZNa19yNXpUYncwekRURW1zMnR2Rmo0aHdNRjJhLXRTalhXWDBJM3lzdmx0ak9fX3IwTnplSktmYkhsaXZvZ0VrQdIB3wFBVV95cUxQOThkOXB0UkRGSGNOY2F6RHk3R0lzSDVKWlV4MzY4aFNjeVIzd1JFVXhGWWItSThBdjM1QWRQa2lPUXlFd2psaUlFZnhyUmw0QUhXVG9vSW81cmJyUXMtS2liWm9GVEg0YThTZEJ3MFYtSG45SnlwU1JqM2VSMUNHTTZWb29Jay1RaTB0ZUVKekRtdy1JaDJOUERhRzhQcWJlWXFmcTczdFVnWTBZWFotQWUzUkRlT21jMDlHeFFFMVR4SXprSXZLekF2VVNpZElSWVRrc05GemxXTHVjYjBV?oc=5",
+"ts": 1798289763,
+"cat": "Laptops"
+},
+{
+"t": "How to clear phone storage without deleting photos: A complete guide for iPhone and Android",
+"src": "UkrMedia News",
+"url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZTFFOU9EUzBiclEtYUpzM0tOaFF1bVU2cVg1RnQxSzlHX0NDRGJLX1hIYldGM0FoY2trNEVXVkJoVDVLa3V2V0RDTDgtVmJvYXZJZGQtUklBaGF2SE0za0JSNHlFMkxDeGVyZWVxeEk0cWRRbUgxRC1UM191TVUxSjB1SlUxRmZyYlVNM3gtWm1BUQ?oc=5",
+"ts": 1798289481,
+"cat": "Phones"
+},
+{
+"t": "As Congress stalls on AI, Stanford's Rob Reich on California's push to regulate it",
+"src": "NPR",
+"url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSks1cDEtMFhmMDZoTlVJZTJKUzM1WGNldDZkVm01YktQUTVvdlVWU01JN2FOVk9UWjd2WlZCS1NwYzVyd0lxcl9FRWtUSXdOMkdacUpNTU93MUxGdjF5ODZTYlkzWDVIUW5nUzdpRGZtN3I3cDQxZ0ZKby1UR1BmUGpqR1hRckR0anZKSG0zcHNWUm9XVm5ZOHJjRnF0Ylk5RGN3RS1BSGVKRGxFLTVod1pDQjJiZUMzeTZVdWhZTEZLZw?oc=5",
+"ts": 1798288700,
+"cat": "AI"
+},
+{
+"t": "Acer Predator Atlas 8 Wins PC Gamer’s 2026 Handheld Award at $1,449.99",
+"src": "Windows Forum",
+"url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSk0zazlwNDI1d002MU9YNHdSYmk3UExfb0NoOFNoUFF4N2JWTExoZTllWUFNNzdXU2xOc3FEclpHMTNmNDNZeDhjdmtjS2p1UVptZXRadnF5c3VqbG5VNFBDbjRGWTNOQUppR29GTTI1Y3Q3MmZfRlhFQlRqS2VfOE1ZdDhjWUpJVFAtT3JlQUR1QVpSbHoyNkdDd1dWRFJiVUpINFBBVW9iUQ?oc=5",
+"ts": 1798288699,
+"cat": "Laptops"
+},
+{
+"t": "LLMjacking: How hackers steal access to AI models",
+"src": "NewsBytes",
+"url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdmFxY0R0cTJwdF9XQzJQMzNXR3FaZjZva0VUd25rR3dWM3cxbHE4RURBMmZvc2hXc284UDlDOWt6cWlpVjJlQTh0ckhRVEJjTGQ4T0tvWmo0SmRHZFI0OWRnV1NSM3NqbklWR3gtbGJRcUVKbHJobVlOaXdsTWNJV2NObjJCODYzUGNtU3Ywd1o0cU1fUlVVSUNHZzgtSk5GXzVNSzFqa2dtc2JRZnNYMWVvSDRGZw?oc=5",
+"ts": 1798288437,
 "cat": "Security"
 },
 {
-"t": "AI, Divine revelation and the future of humanity: Can artificial intelligence and spiritual consciousness coexist?",
-"src": "Newswav",
-"url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPajBfM3hPazdKUllQNHJRTWpSZVhCTG9PRnhob3VSTzJxcXlOTDNTTDk3X0xkbWtTSXgyYlBkajk1clJoZ2lIa25xa2pfOFhqNmNIN0tNVkNjQm14dFBsbHQ4SUZDMFFTV1U2WGZRMkpXbS1TbzU4QlBOWXhWUXljWFNwaktfbHhQRjRBT2ZVMWgtVGpyQU5mNGI5Q2dUQ3lzVFVFX2hrTTFyNTAzVWtDd0Q2aDZlNlU?oc=5",
-"ts": 1798272025,
+"t": "Christmas Day AI Hack Disclosure Reveals Personal Data of 860,000 Travellers May Have Been Exposed",
+"src": "techtimes.co.uk",
+"url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUlZTcWxUa3ZLejRURjNta1RDMUxpUTM4cm1TLXUtWHJXdkFYbk00dzVDNnA4dTVYZ3hEQ3EtYW84ek1VTVJ3UmN2NkM4eGRQU2tTdFAyc1paT09zSWVOQWM0aHVNTWNiM3h3dFBkQVF2SmlBRzk5SHJGd05QRmlnUk5sUFYzRWM?oc=5",
+"ts": 1798287965,
+"cat": "Security"
+},
+{
+"t": "2027 Gaming PC Specs: RTX 5070 or RX 9070 Meets Recommended GPU Targets for 11 Major Games",
+"src": "Windows Forum",
+"url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPeVBOckQwejlNNTNzdDN4VmdHM2QwbmZpXzRxRWs5NGFQU1Y4MkNmQUtHNW9oSHJXSXZIZXhPRTZjUXJmNm94Q05TVTVBWjFEZlVyWTRmRUExd3VjSDdLZ0hoX0tDaDJCT2JQbUhzM2RyN2ZlZVJPSEprWWk4T0ZVaF82VGtOYVcxUWFtc1lRSTYzcWVaSDY1MzdOUVVPbENuWDJ0MFczTWtJRWxhM0piakxHUTJNRnlpSnlpbi1XTl9Ra2Qyd0E?oc=5",
+"ts": 1798287753,
+"cat": "Laptops"
+},
+{
+"t": "Apple iPhone 18, iPhone 18e, iPhone Air 2 Launch Date Leaked",
+"src": "TelecomTalk",
+"url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0xY3ZWMDRnRmxHbUVpbk5QZnJTYmEwNS1FQXAtNW5icVZBZGI5MV95ZTdBb2pObFp3dm5PX0hZOU92TGxkOHpScWREa2gyUjRPU0I1NFIyRUFjZXhVdFZKRXVPVDQ4Yks3WFpzQ0hhQkhCaG9Bc3Z5NXh5M2Q?oc=5",
+"ts": 1798287473,
+"cat": "Phones"
+},
+{
+"t": "From Imagination to Reality: How Artificial Intelligence Is Changing Digital Storytelling",
+"src": "Morocco World News",
+"url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNUFpaWEx4Zlg0bFFUalNsemFsN0NBRUlucXBjYjhfLVBVZ1FHTTREcTVUTC1hTjM2MWx5YUhINTB6ZGlObEViRzYxUUhrRHhTWk9ZWXNXelNkaWxHRVpsSlZQdmtNdTVMQ0EwVGJUVVlrTEoxVWVKa1FpaTYzNnNNcnB1TTkwaDh6aE5VZGVtMmtWc0JQUml5dVVpM2l1TzRzNmc2QnFlUi02TUwwUmpSeFktMV92RXBhRXpmb3VMejVzWEpaeVZxNV92OUFJNldfWGpz?oc=5",
+"ts": 1798287335,
 "cat": "AI"
+},
+{
+"t": "HONOR Tablet X10 Note Is a 7.5-Inch Phone With a 9,000mAh Battery",
+"src": "YugaTech",
+"url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSlI5bzRZLS1sWnVuaU0tTkd0R0FNb245eTM3Y0I2c3gxQ2ljTnBpbDktSE9HWHRaM0NvZFhPR1ZzTi1GNDhVSUpoRTdYR2NlNGg3SjV4LWRiaUtEWVlSQjJtZEZTVkRuMWRJV3ZFVTNxNmVTOUVoaGxxNDFMeVRyMG5CRlhkeUdobnVFZ2xCdEo2aTQ5a3NHTHEzREE?oc=5",
+"ts": 1798287054,
+"cat": "Phones"
+},
+{
+"t": "Italy's Nexi says card data relating to 42,000 transactions affected in hack",
+"src": "Reuters",
+"url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTXI4TzgycDdSQnppVFkzYmpBaTlfSnB1a1d2cGF4WnZZa0xFVWtWRzlsT1JJUlV4bEg3Y0puTHF3Vk9BSTVjUmp5R2x6SDJfbnZxcHI1bTJnQlZTRFRHQjczUElzd2lBTkJvUVByVmI5UlRjMjVmbURxV2VoSWNCWVpaWDV6cXBnWXJQUGhfcS1URmVHT0w2amtpcWNSNG1pUkE2SFRvZ3R2QzJOQl82TnBzSUkyVzRlVTdqeGlDQmN2dw?oc=5",
+"ts": 1798286963,
+"cat": "Security"
+},
+{
+"t": "World Internet Conference Releases Action Initiative for Jointly Building Global Open Artificial Intelligence at 2026 Wuzhen Summit",
+"src": "Somali National News Agency",
+"url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOb2dfNzJBVDlTYXYwMHprV0g3N09DSHZPaDlTaGFBNzQzbjlwZ3RPOG9sWnJ3UXVNR2g2UWtlaWltNng3em1Dc2dsV1MzcVVVTGN4YnVNc29ld09UMklwWUdpX25YWEltR1pSM2FtLWF0NTlVV1NCc0FxbkRicXdpMWQtQmpIUkNaSUk0QkpIU0I3M2I5WklhblVxd2ZHbXZPbjhXM1NXSXNlWDlqVFZqWkVnMUJBQXVfcXNOM2RSc2tCZjFnYjNaeE1HeHYwcGlrdGpYWlFLUzBNVFhEWWM4UG8zdEM3U1BiR19uRXFINl8?oc=5",
+"ts": 1798286774,
+"cat": "AI"
+},
+{
+"t": "Manusmriti burnt at Bidar protest; speakers call for action against Madhya Pradesh lawyer",
+"src": "The Hindu",
+"url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOblhkQXZMVHVFbGxHbG1TTVJxY2N1WEgweGx6NklkbE94R1VhWHFSbF9lYU0tdWNGXzFPZm1BNFNPQnZ1OExXZERCNHNuWEFXRWlxOUtha0htaGVhcFpONXNtTUJWT3lOY2hCVkltZ0J0WWhjeXA3Q0FhbERGSTNjWERlQWRYajdhQTlWcUNtellyeG4yUmM1Vml2VjJmaGVrUlcwV1gxR1EwQjFEa0VEZjNRRlJwdTNtWHlXOS1vTVFtVERMQ29ma0ZseENkZS1TZ1YxSW5DWlBiSHVvc0ZRbEZPb1k3U296dnNhY3lB0gH0AUFVX3lxTFB4VHpQQW85T0lxSUhyQVdaVnVCemMwX25aaGk4cy0wZlo2NWxibEw2LXdNbEMxbnBPeFlBM21Gb1ItbVBoc0VOSnhJck5XYS1YcmRjSXVqUTJQNXJWbDdqa2tWc3llVy1fdGFhNXlNTk5tTlZfaVpXaEh3Wk5XTllRalc1WFY5SG1IZ3RqemlTVy1mMEZpMi1QT3IwV2ZWQ3Z6NkhQa085LWtrNkt0ZFdWVzIxR3d3Sm9lVGlZM3BEU0FCOW15T2xYWHRySUlDdEdHZHVKUC1hSFJfZ2NXU01xX2JrUlBkS3ExeS1jNm1JMkxXZ1c?oc=5",
+"ts": 1798286460,
+"cat": "Audio"
+},
+{
+"t": "iPhone Personal Hotspot Not Working? Connection Checks",
+"src": "Gizmo Times",
+"url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPRUY2Ny1JNlNQd3QxSFUxTWxvTFdnU2EweXdlVWFia01qc3ZHZlAtTkM4c1hwRFJ6dF9hT2dvM1ljV3VLZFRWbWFTUjNnYy1RZEh1dTJKdXRpWDg0Rzdaa2Ffc0pUaDZFbVNvY1E0LVA1U0tOd1VqNElSQ0lFdTdzZHRUZXU?oc=5",
+"ts": 1798286450,
+"cat": "Phones"
+},
+{
+"t": "Google Lens does the work of 5 apps, plus it's free with no sign-up",
+"src": "Android Police",
+"url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWktWQklmeVhiYnpxVkpTZExJTUgxU3F4cFFIclA5dE1VdjQxVW1MZWMxMHRhZ2NtblV5WXJpSUh0cGdnaUl0QTd3TnhaREoteVFFMmxyR1V3bHg0TWJ4VjlYYVN3UFVnc1g4cmtJMFZlelU2M2Y4dWJZWHFnTkZVR25SOTdLclcxY3JVY1ZBb1Uyb1RfSkRlWF94SQ?oc=5",
+"ts": 1798286410,
+"cat": "Phones"
+},
+{
+"t": "AI Q&A Part III: Artificial intelligence, science, robots and the economy",
+"src": "New Castle News",
+"url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNdW50Z0t3TE9KVWhOOHhHRXJ3UGVIS2xtREF4aTYzSEliRTd1LURyZHlDOGRkdjBTWEkweGp0dk9DNWpod01paDhzc3VYSWpPYXBhTVZvakVFaVZyanJseWZ4Rl9KWmV6WFVCVUR2ZU9ncXJfbDRTS3lXMVA1dWFWWUJzUkNyM0VseWQ2Sk9lTUJ5anp1QXREN3MxOTktYTJ6d2U1bDlxajR4djdVdFREX21HWFEwWWRLd2xPaE9pS1ZycExXUVE5NFhLdFBtbHRyNDNiYmIyY0RZU0NOVWd6SWIzU2c0enVQekpJTW4xTWh1VEhZTlNBNw?oc=5",
+"ts": 1798286400,
+"cat": "AI"
+},
+{
+"t": "Do You Need the Apple Pencil for Your iPhone Duo?",
+"src": "WIRED",
+"url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOeVBWWWxja1VSaXhNbXJCNndzQVZzZ1QySmY1X2RBdUVLaWp2eTkxOEJPVXJCV3pmbFlQVEN2MDc2VTV2VEp3S3BhRzAxOGpMZktKWmNZSUVHY2hTa3hXZDFLcXZFbUVxTUxkdHdLVnk4YVlrY2lTLVlPOFFDdjR4TzRzWQ?oc=5",
+"ts": 1798286400,
+"cat": "Phones"
+},
+{
+"t": "Bose Sport Open Earbuds Review",
+"src": "Trusted Reviews",
+"url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBzclVodWV0N3ZlUldKd3BVSkZOMmt2QTBPc0NKbjhfZFRXd3JHN2xzZXE5cnpWd3JLQkhWSjNQV3pZMmZ0dnlCVTNEUFBzai1rM2RTQzZPeHl1dE5VYUN5TVYwZl8zX19sbjFpLUV0OA?oc=5",
+"ts": 1798286400,
+"cat": "Audio"
+},
+{
+"t": "When Product Reviews Become a Cyber Risk: Kathmandu and Rip Curl Data Breach",
+"src": "HackerNoon",
+"url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPb19wdHRfbHZybnVRQzZ0UjNRdXF6WnJYR3JrdXphYXZrQ2JMN3I2QUJ6U2VydjZyYmMxSzROakZRVHVjdzJIT3BrQmYxU0gtVjhIaUpoT2ItUVZWMkxGbzM5SFllbjM4dnlhTkdvZ3NDNTdyRUNBeWN6TVczc1ZDd0ZHQ1Z0MzdhQ21nSTFGeTd1TXdHZ2lscGZHYk5lczQ?oc=5",
+"ts": 1798286338,
+"cat": "Security"
+},
+{
+"t": "‘Run’: Last chance for epic Oura ring sale",
+"src": "News.com.au",
+"url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOWFBjV1lvWmtrTzA5MFRJZFpyeWp5Y0htQXlWblFFMS1SckJqbWJBaENUZU1XYXBYS1I3WVczd3FmLUg2OXBQa3QwTC0xa1B6X0lzV0tZdjE0cjdUZU9hSjRhaTY5dXJJd2tCdVd2a2FjbnpTaTVfcjVsZXVIQlEwb3NCcHlsNUdoUUdGRnY3TnR0cUdZUEhIZnppNHpKQXM5ZHN5RV9QMk9jUUVlQTV5MFJaQXdZT0VUUC1YOEhZZnIzREpiQ1J3T0VweWgyemlzVVAtN2VhazJ3T2Q0NFBONldCMFZLc21iQzJUZ3ZtLXfSAfYBQVVfeXFMTzE4SGdKcW41cldRNlZhVzBKVThHaWlreHp0QzcwbDJ5ZU1oLWxwRThBQm5xVTBmMzFVdmJwQl9hQzVOSThQczd2Rlo1Mk1QYzJaNXo5YVlCcXpJSXBJUVI0UU42YnJGd3d4VFZUeXVwaUQ5LUptVVVhWDlxNE5ydTBSVW1NMjNCMXN6RXpZNFpWWlZpTW54QVVRa3FpaERkWTZWT0R5YkRNc3pzTGVianBRZU9obVVTbzdWS2c4RXlnWlJJY1pRMlhTZk5OQzNhS0ZkZzNnNTJUc0JSckp4TDFiZmNBRjVTNlh2dkczaXRpRUxvRmpB?oc=5",
+"ts": 1798286273,
+"cat": "Audio"
+},
+{
+"t": "Currys launches huge Boxing Day sale — I've found the 24 best deals on TVs, laptops, Apple, Dyson, headphones, coffee machines, and more",
+"src": "TechRadar",
+"url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQT29zQWRXY3ltaWVNbWJoQ1BHakZfZkQxUUVOX2lfc2RIek1LQTRLOUdnOHZieGh4Q2xaZWVncDFSLW4teUk4T2RBX1FVZURlRWdOSmthcThYZllpblN0MmlQZk9Nd1o1ajBGX2MyWE5HNlhoMW4yMXVZa210YU5oYzBMTUw3UzhJTFpvY3ZIYVBMRFo2UnlZT1RqOVBuU2ZqSzFmRGRtdTNCakZRaHV1UnVsdGRYQ1lUdWdVb0dCc1dta0M0SkszZW8yajZQeW5CX1ZFdmNrMGVZUW90TlRZOS02Wmk3dkt6WkN3WVBpOVdTeDlkaVc4eTln?oc=5",
+"ts": 1798286108,
+"cat": "Audio"
+},
+{
+"t": "Amazon end of year sale: Echo speakers, smart displays, and more up to 58% off with deals from $18",
+"src": "9to5Toys",
+"url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxORXM0SDZwNHJuMjljYTFqbE9SSUFhYWI4emdMNHowTGxCdWs5ZGJJb0RJTDMyR1JxUWcxZDRnQTNxYUhkWWw3REMwY0VNNnYycHEzZVhWR0dubXJzTElMZkREZkZBZ191SGs1VmVuckhGcWR1VHVfWndWRjFIdVFZZWhPNFJrdnMzaHc?oc=5",
+"ts": 1798285620,
+"cat": "Audio"
+},
+{
+"t": "Best laptop sales in Australia: the best deals and largest discounts",
+"src": "TechRadar",
+"url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBEWnZ6QmlWTTlpQ3B3WHN6TDFZMWZFTGN2Z255SVNhY1R5M3JNMFBNWXF5ZXVlemhKTmlpUHk4US1MSDljMUJBS0EtMkFiSnozVTNJU2NVYTk3SXhCY085Y3hwUW94UQ?oc=5",
+"ts": 1798284953,
+"cat": "Laptops"
+},
+{
+"t": "I changed one hidden Samsung Galaxy setting and got a huge battery boost - How-To Geek",
+"src": "How-To Geek",
+"url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNeVFCSnpEb3ZabWtZZnhKNnN1WUlOTmdIcHExWElCeXFSbll6RE4wUDdYLTRIenFnYmhnLVRub2hUSFhpVzI1R2U1dDZ2MjN2UU40clMxTjhrZWhGay1lbFp3ZGJxd0FVRW1CanRtWEV1QlhUM3RabzdzeW1SekJwbUhvb3NlU09xVXZUSzJDZy13Wms0b0RuU0tJaDdkNGk2?oc=5",
+"ts": 1798284615,
+"cat": "Phones"
+},
+{
+"t": "This Acer gaming laptop deal saves $200 on Amazon – ideal for entry-level 1080p needs",
+"src": "PC Guide",
+"url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPci00MUFjVmNVdzc0NE42OHU5UlAwRUZkYUpybVBEamFoSGtlRFJyRWM1UzBud3M1X0k0ZUxzTGFsM21zWlB0M3daNFU2VnhvYlN5YmZrRDhsVFIwZUxKQjlWTkJmb1B3NzRlYkJfeVZZNTBJc0gwQmVZNFFxZi1UNTBfUnNJSm1vQTFQRXVyblBvcUJ4c0gwTzRCSWZpUWhLQ3I1MWZmazI1LUVoWDFER2Njbw?oc=5",
+"ts": 1798284143,
+"cat": "Laptops"
+},
+{
+"t": "Hemicellulose-First Dissolution Enabling Full-Component Lignocellulose Recombination Toward Ionic Gel Electrolytes",
+"src": "John Wiley & Sons",
+"url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBJcW1BVUFTaXFtRmc4S1JZWGxtUkJfS0JWdENYSTRzcGNKSDl2X01XaEJCaGczOHlXRFpUeDQzOFRFNmxMVmQ5NzF3bndzTjhvQmNlaU83aGQ3Ry1XYzU1akU4VDU0a016T3RaZThkOGNKRFg1d1hZ?oc=5",
+"ts": 1798283911,
+"cat": "Top"
+},
+{
+"t": "Global Energy Show: The 2026 Executive Conference Program Is Now Live",
+"src": "EnergyNow.com",
+"url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOLTNheFRPM0VtbnhDWXcwcWlTNlVwV0QwaUd5NlZ6U0tpRzhXSFdsM3hvSVdLZFpmd3pxX1lvdFUzNmJHeUhPZmRPTFVOcVFjZXBkRWtjcTBOVjA1ZGM4elJOS1hmX3lnZFp6blhjR0hJenRxeFhIVXV6V2s0WThlcHNlM3JsMzVKUEhrNmdlcjZUVWpPd3MtVVlXYXM2S1cy?oc=5",
+"ts": 1798283276,
+"cat": "Audio"
+},
+{
+"t": "AI In 2026 Wasn't All Bad: How Artificial Intelligence Is Transforming Agriculture, Healthcare And Startups In India",
+"src": "NDTV Profit",
+"url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNOG5XM0w4WUJWaXd2REFpNGZldGZLbXpBd0UwbUpjWldsXzZrRGJUY1FDZUlKaHY4LWtjUi1RUFlobl9OTXN5YmN1dHc2dU05X0llTTg2N2ZyZXlnUVdOdUZuQUlNUHRZdVczU2Rrc3NDZElLZEc1T2lmXzZVREUtRXhIalQyMDJraUlNdHV3emFiaDVIaGtWTnVvLW0yRzZ2OVM5SzhwVkxmTV96QUQtUkd3?oc=5",
+"ts": 1798283048,
+"cat": "AI"
+},
+{
+"t": "I found a free app that cleaned up my PC better than any Windows tool - Pocket-lint",
+"src": "Pocket-lint",
+"url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWDVyWEd2X0tCd21NeUFuM3ZNZXNZUmZyQ2ZBZnBSdUYzMzV4RzJzT0ZpcWN0RWVsbTZ5eWNpczFKOHJQd0FLNlpVc2ZsWVFGMDNNbHMyM1ozaDdNTXlhU1pZd1F0X0lFSWh5RHlnOHlTX3UyeU1YRHBFN3puSWpUSTczTFBzWTg?oc=5",
+"ts": 1798282817,
+"cat": "Laptops"
+},
+{
+"t": "QpiAI Method Cancels An Unwanted Part Of A Quantum State By Interference",
+"src": "Quantum Zeitgeist",
+"url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQYVJyb0JYUkZnUGZ0NkYyT0xtWl9ERlNSd3VIT0FoMlBUYnRlQTVJX2pOVGFYeTFwSG1EMXhSQmlrLXVMaHZHRHR1RjRTUjdCdU5UUHZPUUU0dzlURU0wd1FqMTNiaWs5WTVVM2NUOFlHbklXS2RqLTd6NEYyaWhLR2d6MUctLUpGR2d6bmNvOERTVlQ3?oc=5",
+"ts": 1798282258,
+"cat": "Top"
+},
+{
+"t": "How to Reset Nothing Ear (3a) and Pair Again",
+"src": "Gizmo Times",
+"url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1OOExfY3ZWNFl6dXZUSE1md0VoZ3VPeFA2NGJFd0JRNVNHM0RoZUNna29lV3lUeWV3cVdMY1ZtZVpMakcyR0VqdFJxYUNDN3Jub21SLUM4Ymt4a2hvcjVCTlVhY0tUMDM2OUdweQ?oc=5",
+"ts": 1798281023,
+"cat": "Audio"
+},
+{
+"t": "‘Worth it’: Rare price drop on Nintendo Switch",
+"src": "News.com.au",
+"url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPMEtoelE1TTk3dVpuLVczdnZGaHdOWE9JRE5TZmpGaWtXUU9XREhSR0tfR1BnUjdOcEdMMFk5aURHM0NwTk5wUTB1T1NfX2NOVm1QZ2dvWDNhTk92eUREU05HaDlLRWFENnZCOFRrbl9BOEVsY0xrM3ZFRHo5enNNbFZSUzUxMFMyblFiY1h0MnJSTGxZYm9PTGpMb25iR1VtUFhhRTIyM2FRWENJR1RyWG4wdDFCUER0WUhkd1VTNWJvUXBYSHJNWDkzdUZEdXROYXRiQy1mZ3BDS0VRa3h3WHNGMGXSAeoBQVVfeXFMUFM4WDRmOWtzelFNYzA2MzU0MnV5a0txRDVZS2NHUHY4VDlYc0F1QVlBSV82U2xqUnNfaGNISWZ3TUZlekZQTzd3N2EzUkVBNWVjN0RjQTRpZDl4VzJGaXNuZ1VUVjRwWDhrUmZydDQ0SGQzTW42OWFzVC1vV0dJWjdLUTBnT3JMMjRFUEwxQmduVHJyTFh2UTNaSF80ZFptRmRuN3pRLU5sd3l1VE0zTE4wNW9tcmUyV25VMW9kNHVmZmtfakFLTUQ1YlEyeWsyRkV2c1AzYk9IR2l2TjMtSVYwdkVtX29CVHlB?oc=5",
+"ts": 1798280596,
+"cat": "Audio"
+},
+{
+"t": "The Epic Games Store is repeating last year's DEATHLOOP giveaway for $59.99.",
+"src": "GameGPU",
+"url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMzg4UnRXUW1iSEY0a21sMHBHN211aTlQQkhHQUtVMjltaDRiNHJRa1BiYzA3Ulg1ZUNsWGswTDEtQWhVS1hVclFUQ3B4NnpHNC15c1M0VGhHQ2tTa2dkY0pMQ1paaktBNVVoVjdVLW0yYjRDYmNaVHp4czZTSmJQOXY2eEQxclhDRmlleG83Rm9OcElLczNXMjBqOV9fT1JKU2h0NDVKa1paR0hKUW1TWjV0OA?oc=5",
+"ts": 1798280542,
+"cat": "Gaming"
+},
+{
+"t": "I tested more than 100 gadgets in 2026 – these are my top 10 of the year",
+"src": "The Independent",
+"url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZDF2bFdROVFsS2V1MVFSMDZEODl6cUUxM0V5bmlaaHBuYm4xeFhHeFV5eDQ0T1dxT3dBSTZjdnV6NGp6RGh3OXpjT2p2QmFlUzBXRkkwOVMydDhGME10dk9JTlRHa3dBUlJvdU82Z0d1Qkp4cWhmMGdua1R4NmJBeXNfYTVPTzhyM1ZBRXg0WVc?oc=5",
+"ts": 1798280100,
+"cat": "Audio"
+},
+{
+"t": "Use ChatGPT, Claude, Gemini, and more in one lifetime app for just $64.97",
+"src": "Mashable",
+"url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOc2hCWHhLRnZIZGlGalZZV0lhZGRMUVVvM3BiUlUxMXl0X1FtbDNDLWhSdFdVM3dtRTlNZWVqd0ZHOVlBb1JUdVphRkd3U3ViUi1RZEp2WUpxOFpWcno1bHlJZzI2aE1HUEpGeGxxY09kdUdNVFRjR1VkUm5kazA0MlFqek13OGoweXkzXw?oc=5",
+"ts": 1798279200,
+"cat": "Top"
+},
+{
+"t": "A new Windows 11 update awaits you — 3 new features coming to your PC",
+"src": "Mashable",
+"url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5KV29pLVlSdFRON25GUFZ5VHY5bDU1NDItdWU0cnNCcC1CdTVfMDlya0c3bV91OUlZVVVfcFhhZ1VEMHhwdDkta1NqTHVjeHNBTjRpODFJZ21URUZ5WV91Ng?oc=5",
+"ts": 1798279200,
+"cat": "Laptops"
+},
+{
+"t": "The Bose QuietComfort Ultra (2nd gen) earbuds preorder: Release date, pricing",
+"src": "Mashable",
+"url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUWxVVFJqR2EtaTdpNGtVSUlkQmdFSWl2Z3MxWVN0bnRJbS1BV2RaRHdJN2RjWVJnN1k1Z3JXVFRDQ1BOaENTazlTLTFWVmFlbmwxZkVnak1Yb2ZMeElSaG9meDF5bkJucGFvd2pwMC1RdnRXRmtxaG8zMHFLdU5tUmR0dGJYcFVNbTc4?oc=5",
+"ts": 1798279200,
+"cat": "Audio"
+},
+{
+"t": "Review: Nuheara IQbuds are like AirPods for the world",
+"src": "Mashable",
+"url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5wTFkwMEV1cW50dFR0TmRfMDdWeGdDSzdzY1phUzJvbTk1Um1QTUpaSjU5YjFsWWJsSnl0UVhEOUIyNllZQlY3eFBHWmNMM1h6NFY1RU5oa1VTVUlBVTFRUnVYOA?oc=5",
+"ts": 1798279200,
+"cat": "Audio"
+},
+{
+"t": "CFD Gaming will release the compact Crowxis Intel Arc A380 graphics card for $295.",
+"src": "GameGPU",
+"url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMVRrUVdDdW9XUlVPWlpXT2pnSFZDa0JFS3o2MzdjOXJ4SGVub2trU3RtV1dCUmU2WG5lODVPZTRjS2x2by1waHRiUEs4ZllmemtiR21fQ2czQ3lIMVhncm4zMVdSZWMwSjFqRF9KaGV0eFJqMHZyTWhhUHBuUWZjMERLSnBoUjBwN2ZQU0Jra1plcC0xdDZJSlhKb0YyWkxKbWVtNmJYVktCZTBTbHEwOA?oc=5",
+"ts": 1798276562,
+"cat": "Gaming"
+},
+{
+"t": "Today’s the last day to own MS Office 2021 Pro for just $29.97",
+"src": "Mashable",
+"url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcDJPU0lQSUJrZlNpcWctSVpXcFZrU21NZHN6b0NPT1hZWFVKeVNWQVNzVUlKTFVfNHl0cFM0MkdGSmpfRDhXRFUzLTZhbHREbExlZmJJSEVhSi1ZNF9PUXlfUWxTcEZoN3JHR3NFakY3UWJLS3ZNWUxZelN1c1dyakxFR2lXRERfMkVTYkltOHQzY0VhZk9MY0VtWmg?oc=5",
+"ts": 1798276222,
+"cat": "Laptops"
+},
+{
+"t": "Sony’s 1000X The Collexion Headphones Make A Lot More Sense At $500",
+"src": "Forbes",
+"url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZXYybVJvVTBHQzVVbnN1NXQ2YWU0X2MwUU9yaTA1M1d4eE95aGRTWkZ6WG9McjgxS2RYM183bWo2WmtFei1Ya293cjROSHotRHJWUi11R2ptRUgyZ19RZi1jbTZ3bUhsWDI1U19sbThGaHlsNy1fUHN5TllEOWhmUGtyUVpuaFZjMWpmWndzaHFxZjlFa2hhQUM0SUV2MXlvbG5NZUtRbFcwOUZyODZKbFAycTFWQ0ZrRmpLSA?oc=5",
+"ts": 1798275755,
+"cat": "Top"
+},
+{
+"t": "If you must vibe code, here are some projects we'd like to see",
+"src": "The Register",
+"url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOUS12aVotTk85ak9GOWtPMzhsZVQxSGxOdENrTkVpN1UzMHc5cldmODUtOVRhWW5MLTQ2YmVUT2FpZE5pV25tN2R1dDNFVTJHYmgxOGlSS2hlMjNvX0JyN1lkeEhRbTlQbVZKS3ExMHp0SDZhTWRiR21YYVRTTVdkZTVIZDZhZkkybGhvMGVCRThQa3JqWHE5UW44M3VBQVNZdXQzbjlvRzEwNXBZR2hsVDg1Vk1CR1l1LTlQaVc5VWhjbloxVjRyS3d0akNTV3JTYms1M040ako3Zw?oc=5",
+"ts": 1798273920,
+"cat": "Top"
 },
 {
 "t": "PlayStation offers huge 50% discount on GOTY nominee 007 First Light amongst hundreds of other AAA games",
@@ -88,48 +606,6 @@
 "cat": "Top"
 },
 {
-"t": "Poland Data Breach Reports Hit Record 90,000 After Supplier Hacks",
-"src": "ClashReport",
-"url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPV01wLXhiSDFGM3dSQmNkLUtEVmZ2Nk40UWVyTklxMXVVWk5qM0VFZ1YxQ1lOQnJzOVRKdTdfR0FvRUZpeThHMzZtVHY2aUZvREJKRXBZaXNza19UTGZtUFpZSHZrMk4zQ1VBU0FqaGF4aHl3Y0ZRU2c1NjhTS2ZNMWZ5Wkprc0taS08tVklzWVU1M182VzBYSmthdXNuM0RzcXFRRTRZb3lKV2FaOGRXVXg5cVRSYllMdDRyR0phQQ?oc=5",
-"ts": 1798271340,
-"cat": "Security"
-},
-{
-"t": "Elon Musk Calls OpenAI a ‘Side Hustle’, Revives Larry Page AI Safety Dispute",
-"src": "https://ascendants.in/",
-"url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOY2VVUnVzNEg2ckp1TFVHaW9weDg5UFBTRk9McGVzS2NPWDNTNXpERUc1Ymd1N0k5VVhxZ0d2ZG1CeTFudi1zME4tUUp4VEdmaGo1R0xUaHJUUVozdHVrc3VqSW9UVElFM3NwTTdsb19WdVF0bVlFRGZBLV9RZDVyV2JtTHExYXoybFkyRFFBdFZ3SlpsYmMtbnZVQWozNUxweGlpTmRRQlZfUQ?oc=5",
-"ts": 1798271324,
-"cat": "AI"
-},
-{
-"t": "Chandigarh University Online MCA AI & ML: Fees, Eligibility & Syllabus",
-"src": "PW",
-"url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOMGJ2YUw3OGk3ZVJQLUE0UFNyT1pKLUJMNDJXYzV2eFNtNXhxTVBQUnZLQVBPVGFhNlMwaFhKQ05kdjJLLWk3S0hjZlR3Q0pzZFREQXRBY2pOY3dDbWNhY25DX2NzY0xacHZfQnZoVkltM2l0YnlLOHhDME44RmhmS0JNTFU?oc=5",
-"ts": 1798269965,
-"cat": "AI"
-},
-{
-"t": "Banks face surge in cyberattacks powered by artificial intelligence: report",
-"src": "The Express Tribune",
-"url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOLVN6MzVJTzJMeUFWTXFpMGR4Y3owX0dkb2dZbllGaExmb1RFcnE1dTlPcDZpSE5hUG9Rc0hJaEt6c2F1QmFOUzdEeUdPTDJva3JuSVdXZTgtWUNVdlMweVB5Ry1HcXBMdloyX0pGV0ZvM0lBcjdrMUF1RVJ1YjRiVG9KZ2JVMmpQZE9jakk3MTllV0tnQUFqWVNxNmFQZndZQmVtYVcyUDAydTVTcUtDetIBuAFBVV95cUxPU2dJamN0elkzUC1uQlBHUnhVVkJ0RzFJdHlZaG9LOENRZFFTYVpqdFdQS3c3T1VYQ1FwQi1NNW90LXdOQXlmeDZ0aEFTWkZNbjNldHpfOEVEaTlzNEFOdFRuVnloRHdGMW5YODlDbFlVNnpNRmtDbjVGQkpRakcxT2ktOGQ4X2Y2b1VoRlpxRHFWQkJsNlEwcGx6Q0cwazl2MjVyNDdtSmZ1bk5mSk9DMUpNeGdxOHNB?oc=5",
-"ts": 1798269653,
-"cat": "AI"
-},
-{
-"t": "Apple AirPods 5: New features, price, where to buy, best deals",
-"src": "Mashable",
-"url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9KUEk5Z2ZMd04wMndtSS15MTVwTG5OOWFSXzRiVDlDTElFR0tlMnlkTy1PTDVsclZpZFVLV21Jb1Z5aGEtQlVqU0tHZlRieVc4R0lCSmxneXFvR0N2V2VKVnNGSVE3M1ZkcWkxNkJtZGt4aXVxbEdVdDNYbw?oc=5",
-"ts": 1798269544,
-"cat": "Audio"
-},
-{
-"t": "Cyberattacks – a cross-border threat",
-"src": "Nhan Dan Online",
-"url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE93UlJRWEh4aUZwU0NWaHgxaU4yNzBvM2ZSWEFnN3ZZNFZGQ1ZOZTNVc3JCUVc0akhiMkZ1LVYwbHVRVHZNMm9PZGloRGZBRzN0N0V5VDlqTWE2SkxhRzdrZDBQN1dTUTdDeHQ3aTY1ajVMSTZzSUVkNk9SNWI?oc=5",
-"ts": 1798269433,
-"cat": "Security"
-},
-{
 "t": "What Is Vodka.exe? How to Check the File on Windows",
 "src": "Gridinsoft",
 "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE8xRVhfRG5oaDUwdlA1NGNrb0p6WjNhVURjV0Jqa3hXSTVfaHIwbzNSZWR1VHJVNzY0LWNxOEtSSnoyd25IWDFDc1FqVkc5Sm8?oc=5",
@@ -137,137 +613,18 @@
 "cat": "Laptops"
 },
 {
-"t": "Simple steps to keep personal information safe from hackers",
-"src": "bdnews24.com",
-"url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1UX3lTWGhJX3JOcDNGLVFKTGo3SG9jbHhkM2hkQ1V1emRhbTJHRVpOZ0ZrQ1lGamF2RWxrUjN0SjE2c2NQQ3FuWGFMWW5CMGs4WkVuNQ?oc=5",
-"ts": 1798268580,
-"cat": "Security"
-},
-{
-"t": "How the geography of the Welsh language has changed in 20 years",
-"src": "Nation.Cymru",
-"url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUWZFTnF0NDdMdVVkWEUwQTl5bzVXMUVyZGdOSUkxbndxazRObi1sSVBHc2R2Zmx1VHd0M2tlYnh0Y0h2TG9DdGRHb1NFeUhFY210emk2YXBLQkdNVEs0WEpBNVZFY2Uwa1N5NHdxcXFYelJVZkU4UDhhMWFKdXF6aVhwSjBYV25sRmJoU0MxdzY4VjZPeGR3?oc=5",
-"ts": 1798268410,
-"cat": "Audio"
-},
-{
-"t": "‘Run’: Budget HP, Lenovo slashed even further",
-"src": "News.com.au",
-"url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQYThTQ1pXbFEwOHRfcEZOTkc2MmF2REZHNjRPcVVqTEdUd0JHQjFLbXdGUTVjVzZpd3NsQ21IaF9hQVdTTXZSeHFPUl9tNHBHWWx6QjlSUGFISHA0eUdubE9Ib3JtbjNoOVZydEtyMGh0NF9wa0FoamdVdDgzcHBmVHVvYVBOdHBnS1BxX1hNNUc5azNEYlBGbmZNa19yNXpUYncwekRURW1zMnR2Rmo0aHdNRjJhLXRTalhXWDBJM3lzdmx0ak9fX3IwTnplSktmYkhsaXZvZ0VrQdIB3wFBVV95cUxQOThkOXB0UkRGSGNOY2F6RHk3R0lzSDVKWlV4MzY4aFNjeVIzd1JFVXhGWWItSThBdjM1QWRQa2lPUXlFd2psaUlFZnhyUmw0QUhXVG9vSW81cmJyUXMtS2liWm9GVEg0YThTZEJ3MFYtSG45SnlwU1JqM2VSMUNHTTZWb29Jay1RaTB0ZUVKekRtdy1JaDJOUERhRzhQcWJlWXFmcTczdFVnWTBZWFotQWUzUkRlT21jMDlHeFFFMVR4SXprSXZLekF2VVNpZElSWVRrc05GemxXTHVjYjBV?oc=5",
-"ts": 1798267860,
+"t": "Is Americas Launcher Safe? EXE and ZIP Warnings Explained",
+"src": "Gridinsoft",
+"url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE14bjAyN0dLUkpBUk85VXdBUFdDcmU1YWRzYi1oNWJmVVcyUUlXcW1OLXRJUWJaNVJiX0I3UTQzSllERThKTUNOOEwxVHAwaFhVdXd3Ri1pRW9nSXR5MnVCcw?oc=5",
+"ts": 1798269208,
 "cat": "Laptops"
 },
 {
-"t": "Just unwrapped a new iPhone for Christmas? These are the 7 things you need to do right away to get the most from it",
-"src": "Tom's Guide",
-"url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNbnBJM1Y0dFE4ZmF4WVpwZzRRMW9GN1paUjAzekFIZ3g0TnpEZ1JmTHhYQmhQdXZzUkVCODVRd2RZcm9JbTRuWUNnMGRpVVhSQk0xOExoUmw3bllmdWFFRUNoWDVDbDl6TFVuakxkU00wU1ZWNld4VnZVb3ZlUHBkQg?oc=5",
-"ts": 1798267651,
-"cat": "Phones"
-},
-{
-"t": "Zoho founder Sridhar Vembu on the ‘paradox’ of AI coding; says ‘world is still learning how to …’",
-"src": "The Times of India",
-"url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQVFVhUHlySzlaYzI4THNhbXBIOHQyRzV5V1dKRzRBd1dSZnFBUHY1XzZnaHdMc1RuTFAwVWhWdTJIbVVSNzFoTkl1ZW95aU9DQngtVnpiazN2VFpwZ3pEZUJuUXIyOUg4X3JsalJCek9UeGZhOUZDSHpqVkFldjZtZHU2UXh4anBZWWdvaG1qV3hyRlh1dG14MU0yWktoZFpEaEt3Y2N2aVhEVzg0SkVsenlFaEV1SXFIbDNhZThoVzdtM0ZKdnFYdWUyNHpBZUtBVWFqaDBJZ25vOTFPVXZfQWZVRGNnQ3cwUmEwUVZNQ0JzcGNQMk1vMVlXVVFCWkx4alRZTdIBigJBVV95cUxPaFpfNGVRekNlbDB2LUZ3WklCcmxwZERlT3RUXy1iT3ZEQnBYV1J0aG10R0tqXzRUb29fa3dmNjJnNWVIOGZTd2ZocjltbTVkbTF0VW9mejk3TnpBcXJDdE1yNkU0aWpmeXlKcjA5SHRNbkFVLVplb0RFQUZhNUxaWmR5Zjh3ekNuTEJGcnRJR3otTnVEc1RYNUNDS3l1ZThfSnB5WHVtWjVMLVAxTGlpdzVjN3ZOb1diNUZmYXA4dTVDcVVLLWVoSXA2cnlnYW9DRXktT2FIV1dGWTBwWHdmeFRHN1h3VlZQbmdCcHduSG15RHNsRGtfdkZVXzdTMjRxVTFOX2Q2SWJOUQ?oc=5",
-"ts": 1798267620,
-"cat": "AI"
-},
-{
-"t": "India's year in AI: 15 themes that defined 2026",
-"src": "Moneycontrol.com",
-"url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNcjBuSE5WdHREM251LUhnUkVVUENzcllFY1ZSbDVWVmJlY0NBeTRFeGZ1Wk5jU2xtUmFZZTM0NGZaY0xJdEN2RnVraUhkZFFnelgzaUhWaUFNajFQNnRLNVJ2RUZ0OWFtNjREV1JNN2FOY0J2b19aMm5JdzJNMVl0Mng2bExGTEJaeHJKZkRlQlZZNERRNHBxT1RHbWRJcFlGaHp4ZWY2THBYYlJXUEIyZ3pVZjByeDVyN0s1ZTN30gHDAUFVX3lxTE9RZzg3Uk5BZnlKUlZlak90Qnk5UTJNanNtbDNIWHdiaVFnSERiRUpvZGlIVUxxV1hmRkJUd0F2UnZPRGY4Q2RselYyZkROamp0SjBOSzA1VC13akhTbldZMlJLLUJUQnM4RVZUWkQ2VWkxUHFFWmRaZU41TnBBd1EyZlVndUFLcU84U1J6RjN2eWJUNUFCQ2YteTRLY2p5V2RtVEs2VkpJOWtKdFNNU29FVEYyanlEMGV5SURFZEgtV09uTQ?oc=5",
-"ts": 1798267516,
-"cat": "AI"
-},
-{
-"t": "Biggest Smartphone Innovations of 2026: Bigger Batteries, Wider Displays, More",
-"src": "Gadgets 360",
-"url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNa3E5MksxajRfX2ZyS0wtQjJaVVQ0T2dXZnNOSjhPSGxnRi0wd1JWbHpEamxhZjM1UUhJRDNhX1UwXzYwS19QbHJ4VTRDd3VPbk54Qm12VTJGNlZfeTlxQXpqVzFTazdKbU1WV3lKcXozQTNpWEZhUzl4LWVOeHBUV2FFeUVwZG04ME5qSERzQzNTYnE5TE1Ib205c2hFeU1zMVUzc1NYcU13MWZwTnZRTExSeWQ0SllFQjRaWWtmNFlzTnhsOTlfX3FyOGkzZHBGbGdQd2I1T1k?oc=5",
-"ts": 1798266601,
-"cat": "Phones"
-},
-{
-"t": "Hackers Exploit Microsoft IIS Vulnerability to Compromise 110+ Servers in 34 Hours.",
-"src": "GBHackers News",
-"url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1jY3dDSlVOYU03Mk9BUndfeEdMeWVNTm5NZzlPUEVpRWJUZFVkRGttckhBMlJPaDZyeWp5X3MyWWplYlVwWi14Q3VIMC1wLTNZWjhldGpHc1JvZnJmeFFr0gFkQVVfeXFMTnd1Q2kwYW8tY3ZUR3p0VjZ5MUJSMUMxa0lTYjFLUjlNTDNyQTRRSVNMVkowYm9LYUxQVlpXakdtR0tDRW9YSjVwcXdnbmlsaUhoWVFfV3hUaU93bXRtWXdtRGxWQQ?oc=5",
-"ts": 1798266283,
-"cat": "Security"
-},
-{
-"t": "Huawei OSTA smartwatch, tablet and earbuds may launch soon, reveals trademarks",
-"src": "Huawei Central",
-"url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYXI1ZkFjb2NvTExaaC1VVVJXVjJhMXB0M0daY0ZIUEdBNkF5Tkc0cVFaTmVBN0VtVUVpVERYWDJJOFF4TFlKaThrUm1DYnNOalcxTHFlQ3N2ajUwVElmZ2p2NWs2d29lSzhWTXU2eW5DSVVkRV9OYjJTdFdQcGhJN1o1VzI5bmwxdzZOVHBlZ2pjZFJmdG9sSnFtaF96a1R5NjViTC1FM0JvXzDSAbABQVVfeXFMUFp1Z0ZfQW4zVjFtLXd5U0c3RjZuWTFlS3hKVW9EcXBoNzJFM3ZmaUNHU1FpeC1PalRFSkVMSUNKXzNPWGNTV3BIOFpPTk1JRWp3ZDNSYnpydEM4dGFVdVhTRWVweW1yRmZ2RkpweU1zcFlRZHBMbDU3TGk4T3Vfc2VmTV8zRHFiZVBOa0FoV09GTF91RDhKWE5RUWR4WDloaVAzR2ZlWHFVUGYwUkVOM1Y?oc=5",
-"ts": 1798266185,
-"cat": "Audio"
-},
-{
-"t": "Coastguard New Zealand confirms database access through email provider · Dec 25, 2026",
-"src": "Hacked.com",
-"url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE54MHY2TTg0b0ZOU0dJbnBWbHllYVJ2cDNuWFBmZm9VWmp2YjRnUDVDanQ2X1ZYdEtSdmUtTTNjVjlKYXNXMXhfUmRFUTgyV3VUblp2VTVVelRDMFBTLW9jZ21rc3BrTmd3aFhj?oc=5",
-"ts": 1798265976,
-"cat": "Security"
-},
-{
-"t": "Bank of Baroda says it suffered data breach in July",
-"src": "NewsBytes",
-"url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNYjlILVUxZ052QURtZEJGZlFoV1ZrOFl2bnNYSENLa0hwUUZNQkVUS0RjRXFsYVpndjNQdDFDcDBER2dzTzlFSmZVdi1nQWZBVGNyLXhvbXhTYlFpRmFsdFF3SERSUnZ2NHdNeE5hN3hKSGs0UUxvb0c4MmRWSE9HMUF1djRrOUtFY3JTcDJaQXk5eTk0X0JHaTVoY0VZaE1BYllHa3RUVWFGQzl4QXc?oc=5",
-"ts": 1798265730,
-"cat": "Security"
-},
-{
-"t": "Japan Investigates Data Breach Affecting 300,000 Mynaportal Users - اسلام تايمز",
-"src": "اسلام تايمز",
-"url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSEppUEV6cXg0UTlFUVVtQVlOTjh1MzdMX1dKa1FUYUVDdkVlQUZJMGQxdEdWVjZ1LXByOTJRUmVqdW1lYjMtcXU4d1UwN0oyYXNkMzM1ZFZ1YVZNR3BtRWlVUVNvdEhRdWw4dDdEdG44VG1CVnAxclE3WWF5VjZ4UU1NSHBnUGNzaldMcnZFd2pPMFRhbXhDOEJaWGNWcFVmWGRzc1otQkM1M0RP?oc=5",
-"ts": 1798264823,
-"cat": "Security"
-},
-{
-"t": "AVIOT WA-J1-PNK Puts Three Driver Types in One Headphone, Shipping Late January",
-"src": "stupidDOPE",
-"url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbTlza0R3QVk0S29YRmkzeVFVMjg5T0NRNXVheURWVjQ0OC05bDV2NVRRTzFfdXR4Z2lQZG1XZldJNnlGanBjOWxyaFRSY3k1d0VXTDllNnFiM1lsdnR4RTlIUUw4VS1SWEp3OTdpeGpORjRMY2JRNkE0X09RQUxRUnUwR0hUUWRJTVRhWVVB?oc=5",
-"ts": 1798264769,
-"cat": "Audio"
-},
-{
-"t": "KFC Japan data warning and Boxing Day scams to watch for",
-"src": "Hacked.com",
-"url": "https://news.google.com/rss/articles/CBMickFVX3lxTE82Y3N3UW1Mdk96X2FaclZEY1RhRnRsM1BQbkd4S09aVnQ3OUZRTFlob3Frd0kwRllLUkRuWXRra0VFbUJqTkdnWjIxWmZZN0EtNHJsMDhENnY1cmFMNG95aFl5a1MtOHBpcVBmZjRCTDltZw?oc=5",
-"ts": 1798264558,
-"cat": "Security"
-},
-{
-"t": "iOS 27.3.1 Update Fixes iPhone Flaw Hackers May Have Used",
-"src": "Geeky Nigeria",
-"url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVC1Vdi1KVXh6el81TF9MQVNZbENLWlhfX1NvOFhfOTVOS0UtVmNaXzdySnp5aG5pWi1JTUNVdUc2RnlQSjNFTVFPWmlDZkdJb0xsdExUWXNTZWp4V1Zka0twSGRpeHpwZ1FiYUl2d2RVbV9fVW4zUVNWczJZdXdpeUd2Mlg4bk4wd1pXdzhDNlFJMGpT?oc=5",
-"ts": 1798264381,
-"cat": "Phones"
-},
-{
-"t": "Bridging Artificial Intelligence and Renewable Energy: The Research Contributions of Dr. Dinah Punnoose",
-"src": "TechBullion",
-"url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQOUZPdjRPRnlpWlU5cTZPaGV6R0czV1BLLWZCSmxnY3NGaTNFMlZEN1FuN2ppZlg3b1hxTUgwT1lNV3NuRVJ6X2FqRkkyaWlSdU9meU9HYTBNbG5WUENULWw0LUdWN0NyT2ZhNXlUa1VOZnZzVWZJSDBOek5mLVhmVVcyTXVmOVlxVTY3TlFtU3doVkFhX01sMURJVXJ3dThXb0piUlpzMU1pNGJjUEtlWGsweUZuTUVmOVhwSWcyS1JnR1h2?oc=5",
-"ts": 1798264176,
-"cat": "AI"
-},
-{
-"t": "I let Meta’s Muse AI manage parts of my daily life. Here’s what happened",
-"src": "The Indian Express",
-"url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPUGZfdkxDSnMzeWRPcU84TkdURDc1T2wwWDNQQkU5eWFIdXRlQTRNYndwOE9aWDJoWndfeGxsam0wWWllMnR0Ty1Ya0JabjJQMzRtWDRBcUQzOHhHLWgtRFo1MURfdGJOYkNjaTM2OW02RDlMa1hRTDRjTUg5UGRNOWZWSmRMUGFGS3F0WXk2aDlXQXdYRDlGWHBBcVFGbTRYQTZzN29rR3MxR2FYamdtaEFzSDl1bWVPWmNUOW0xclJ3NkNjVVVv0gHOAUFVX3lxTFBVM0xiX0VqeVlXdmJxNi14a29WaHBoamVhTUJQOERybjByUm5nanlROGxwbE1OQl9ocEVQaWp3ZTBmSnV3REpvbEhLZ3Z0dm5jdGU2M2Y2dHNoN1BSR09ib0xiVTlfQ2MxcGZBTjdtQ3ZZTk90V3VmSWdzQWRuRzJJbXpxVU1XMEhpcGUzQVBJTzBfM1IwMUpPN1g1QjZsMHpDTEtVMGdfRDNfc3o4UXI5cEJ4Q296a1JxTGxEelZzdWVMbjI0S2xIUUtJenFB?oc=5",
-"ts": 1798263977,
-"cat": "AI"
-},
-{
-"t": "Multiple banks report cyberattack incidents in December 2026: Know your rights and what you can do in emer",
-"src": "The Economic Times",
-"url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPaHk4OHhTRmpic1dTX2l2VTB3SVdkeUNkQW9EWmNxQ21FaExJVkdfTk5GdTVoZ1NzSDlqTW5LaW52emhBR0RNYTdXMnRuTnJEOC1GTHROM3lmeEVKa3hUM2lDV3ZuVWJLZjFVWGJmNHhKRmpqdF9kZ0pHcThwa0dGRl9hUVRCcEVmYnpFeGtjRGdyYWF6X3RTYlVxQThtVEdQV25ob0gzVDNrTkZVZEVzS3dyRWN1RlltbXBvRG5jT0hPanlaWFBGdlY5ZVhtRzhNcGcyaXVBbWtDR2ZCQmp1ZVR0WjNqUjk5WW4weTZoamJPYkQ4ZjRFS3NVSEdxV190NnZOWWFFMUQ2b2h4Y3BRY1lB0gGXAkFVX3lxTFBGMG1ZZ3NaeDdJZENwRnFZWnJEdkgtei1KZ2VxakE5VFV1bmpXUHNteTJLd0V5RkR0UXdJby1PNnlhdGdWNTMxcWRLbjNGTnNRcE9tNHJJWHE5VEluUFBKNnZKb0xaRFdLSDRpY25xRlM2b2Jua0xxb2t4VDRac08tdnRWcERLTlhSbnphakVVMC1yOUsyNVpRTkI5ZnkwUUo2bEF4TFBNdUthbV9HMUFzdWRuUkRvMDZHS3I0emk1NjIwZjZCRWYzX0FBRW1ZR01temRneTA2YnVjbnFXY2tjMXdkYlR5SkZCbENiaUwtY3J6dU81OXcxU1ktWHhKWkctUXh2YU9ubzlpNXdQUU9wWnNOOHU4VQ?oc=5",
-"ts": 1798263024,
-"cat": "Security"
-},
-{
-"t": "Nexi says hackers took card data, including some CVV codes",
-"src": "MLQ.ai",
-"url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWUdGd0lJMHlEZ296c2RKcUp3UGlTVUJXQ0tSNUZRVWVYaGJmMWFVLUtjWU9hYU5rZUZLVlNtMUNwMjVWUHlrUG1qdzJtQnRuNGJWOW9Pa3VULUo0R0pYLTdkVFJ1d0dPem1ZREtTWWJkSmFKZF9SUHViaDFQMkxwdkNONi0?oc=5",
-"ts": 1798262669,
-"cat": "Security"
+"t": "iPhone 18: A leaker has a launch date for Apple's cheaper 2027 iPhones",
+"src": "Notebookcheck",
+"url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQYmlEV0YxVjh2Q2twV3k4MVAwZ1ZzLVFWSkN5NnY2ZXRLdU5pd3hpb0ZSY0VwRE1BNjVONWI4NHJ5d0JjdDZfUGc2c1JBcXVHTVZXN0JJak9jVU5kWGNveVpQMU0zcnZWY0thZEk5ZlQ5ME5wc2NnNTRoaGtRbFBURm1HZXJ1V1BORU1QeDByZ3FUekJLWTlLS2R5RUozbXhlYXV2OUZiVGJpQTZjY24xOUhveS0?oc=5",
+"ts": 1798269120,
+"cat": "Top"
 },
 {
 "t": "An unofficial PC port of GTA 6 turned 6 FPS on a GeForce RTX 5060 8GB into 84 FPS thanks to texture compression.",
@@ -277,158 +634,11 @@
 "cat": "Gaming"
 },
 {
-"t": "Tencent Hy4.1-Flash on Windows: GGUF Downloads Start at 125.73 GiB for Local AI",
-"src": "Windows Forum",
-"url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPMnBNZmhOQVlvQzhCQ21LUHJYU0JTM2J0b0tzSWhJUGt4UndQVFA1Rkw5ODFLWFpYZl9TRXdSaUJUNWowTzBBREpvSGNNOXc4WUVaRVpjdUZFdHZtSzdWbHQzZzIwWllxUjBCWlY3aDFobmtvY0pXaXpaXzB5TENmOTZhM1BGYUpZZXJvV2t2U3ZzRGo5bjVSbElEdXptbFVPd2ZQQUNsZ2JVU25Uak1oZzhQd2thZFFxempKaGtYaw?oc=5",
-"ts": 1798262339,
-"cat": "Laptops"
-},
-{
-"t": "How to Use ChatGPT on a Windows PC: Browser Setup, Prompts and Privacy",
-"src": "Windows Forum",
-"url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQazBRWkNrOUNBcGZuNVZyWmdxbURQQWJwNXBpZUNHdEFMaHFyaVdiWDB5Uk5qMmJTYXdqVllZOTY2UG1tMkJVVmxGVGRBbl82SUZNNW1kb1RBYzVYTVJvU1J0S2Z5ZzZqbUNTVjcwTDhRbl91UTN5SEhkWkVfUHNnVXpCa01nQmhwTDdVeU5jMHRpeDVwVDBreGgwNjB0UG1TaDN4aWMtQXNwdw?oc=5",
-"ts": 1798261967,
-"cat": "Laptops"
-},
-{
-"t": "Calcutta HC Uses Artificial Intelligence to Reconstruct Murder Crime Scene, Upholds Life Sentence of Nine Convicts",
-"src": "Court Book",
-"url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPZEVReTRwZXVURmFQNmpQd2tqTThvMWF1U0phX3VVYUxiaFRRemRhWi16dG5nZVFENXRBZk5ub1Vlb2lWUGhiQlFkcXhpaGQ5NGw5N0lmSjBIV05mQ2RxUXJZa2tzMzk2OHRrRVdvQ093MkR2cGtqMFVJSFdkQWphWkQ3WGdfQTJ2cWpnSlZHNkRzblRsY0FhUG90VnVIYTd0WDl5bThfejFEeUZYLTNHemZ4dnZsWUZLSWprNktnejRRcENrbVR6dVZvS1M3clpRYTdULU5nenJyNEp4Rkc2bDFB?oc=5",
-"ts": 1798261858,
-"cat": "AI"
-},
-{
-"t": "If you fear AI will kill arts degrees, you’ll hate what’s happening in China",
-"src": "CNN",
-"url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZV9RUXUzWXVLUGV3eEZ2WDJWbVktamF3VGRMaGVBWEhpUk11S09DTXlJNDVCeGhOQjMzblE4bW1nVUt5aUowVEVHZExwakxRbHdLRlhpUlB6SUhZUHZOd1VvS3BZaGxJOGFjbWhPQTdYdEV3VkhJV056MkhsZjNoeg?oc=5",
-"ts": 1798261544,
-"cat": "AI"
-},
-{
-"t": "Elon Musk challenges rivals over their artificial intelligence capabilities",
-"src": "AzerNews",
-"url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBNNWh1YzI2dVRFMHVjVkpwNU8zR2o2NXFUZ0dnZzE0bEprdDZnNDVraVZxUkswSThoYWpNOXVUb2tpWVV4YTRFNzkwVzRIZU5XczVFbA?oc=5",
-"ts": 1798261200,
-"cat": "AI"
-},
-{
-"t": "iPhone Battery Draining? 17 Free Settings Tweaks Can Add Hours Without a New Phone",
-"src": "BigGo Finance",
-"url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5Nd1F1Q3lnN1NhbWxsVktOUFZXdVl6X0VqNy1oek9ISTI3NmhPc2FwS2QwdElwMkFPMTE5UlQxLXJySmRIZFVSTkhqVndQd1FCZk1LLUdIeXVmbFVwaGM1S2d6ckptenJlQUFOa3F5NWlRSk9sVnc?oc=5",
-"ts": 1798260900,
-"cat": "Phones"
-},
-{
-"t": "AI girlfriends vs Sophie Rain: After earning $121m, OnlyFans creator blames artificial intelligence for losing revenue",
-"src": "Livemint",
-"url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPcFRKRGYzbUlST2NfbEY4YUZybHdYYkF4d0l6cmM5bEQxWEZfaGs3MENPRGNxemZseWg1c0plaEN4TGtYTFVUS0VkYmN3UGRfcW1SdHREamxlaEZWdXo4MG1OSl8xVlNvcmRpdWoxOWktbmtaOHBLUW1VaGVuTXJHa1g0ZjdTRTFWbjlYYmpVRlhoclhUTnJ1Mm9NeV9SZXJMVDRaVEczLW0wWjRDRkp6N2tJNlJERkRUZ25BSEdNdTlyNjVOYy1kQ0NUejdudkgxWE41ODJVMTVFNkFHQ1VmVkpQMGtyb0JqRi1XVE1hcGc0aXJjRWVaQkRn0gH_AUFVX3lxTE9nMUxfZlA5a1BUVnRWRzBwN2NfVGR5elVNZ0VGc2JUSjBpcmdvbW9TazVRUlM1WDJ0b25JYzRKUkxHa2UtX3pPTkc0RXhVc1JiR1BUQ3pBX051MHF5bkZUS2VqaHNHSlNnT1hZUFIxX0VINGk5cFZmQzBsY19faGtmRnRVVUdoVU1tNF9UN2U3TjU3RVVTSTBwWkJvdGJoaHR4dkp0Mkh6Mk5IbktLTFBsc29QcjMyNFR6d3BhaThaTndxNVJiaUd0eHo5ZUNhR3lqa3JPaVBRaG9Rdl9zMnh2bHA5QVJEd1BFSUFBeHZXTmRUZ01XT001VGFlR2dtUQ?oc=5",
-"ts": 1798260594,
-"cat": "AI"
-},
-{
-"t": "Andhra Pradesh Clears Rs 1.03 Lakh Cr Data Centre Projects, AI Education Policy",
-"src": "BW Education",
-"url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSzQySWRvVVhGZlRldU5yWlJyX1R6Wlh3OUFwSTJWaTFMR2lqNmFOY2tVVmc5Qll2UUM3RDJQeTF1ZlRab19qYWJXMk1mT0tvalNkWG0wVF91eWZTbTNEaDZvak1UcUd4Zkt4LWpLMjZJazRoYVpXeWE3cGRQVFBwRUd5MWFhbHIwNl9JNHRycFFESTBOZ2t3NGJrYTJtOWtQLUExNmZVRUQ1endLYXRaS2czS2VDNDFpUHhUY2pR?oc=5",
-"ts": 1798259589,
-"cat": "AI"
-},
-{
-"t": "If a MacBook has been on your wishlist, this price drop might change your mind",
-"src": "Livemint",
-"url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNcjJmcms0Y2tXR3htSGNEUF9xdTBodzc0OW9Lbm5QRGgwSklUTjRCa0V4ZHVyekhvZGd5MEEtdVA0ZnItUlpONVNXSzZ1YzU4ZE40STBDajVHLUNNOTNLQ0s4SlhvTkdLOWhta3lRTUVrWWwyd18yNmRzQzB6VGZWbExyYkp4Z0ljTHBZbWh4WERnOGd1cDVfZmNUaU9tZnVRZFAyNXNFcGF2TGlIZlZPRkxEUFprbTZaN21mVFVWajdPeVpGbW1aa0UzN0gwTWtXTkI3eHhxakhHak1vMkHSAeMBQVVfeXFMUDFPMWlnV2FURDRFMWhTSmVHNEZHckg3S2pmNU1MazItUy04OVRJZ01IX00yM01reVNQYk1vLXdBMm5SejN0cTlRNzJjWXNmbzJlYVJESmplYjJzdWV5YmFJbjhOenlXQkNiZGluelJfbVJHMFFueG54U0pZeDc4TXpRUHNmQ2RIV3NaOG14enJtNXlRUVo2YTRBcVJVaDdGeWJ1SldvZ2RZbnFsS0FEa0ZaZ3g2Ul9JVGFjWmt1d3BkdURkX1E3eWxqYmZCQUN3d0NjcVYweUd4Smtqd2k5NS10Z2M?oc=5",
-"ts": 1798259444,
-"cat": "Laptops"
-},
-{
-"t": "How to Reset boAt Airdopes 101 and 441 (Made in India Editions)",
-"src": "Gizmo Times",
-"url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbVg5bFU4ZzJtSDF1MkFHakhNektfODRsVXJHQXdWYkRXRHpHUV9GZUhnUHRZWmc5TUI3ZFNybUcxUnlJbmY5RHV4QUUyTTlOYjBmU2tRYWdxLXdvSUtjR0Q0TzN2Qm9LSHhsN1FJYXFDczI3cDlTSXZ1VEd5amlKdDk3NDdGTWlJUmVQUTVsd056NkVTZ0Z3UEY4V0o?oc=5",
-"ts": 1798259438,
-"cat": "Audio"
-},
-{
-"t": "GALAX XTR Station 395 PLUS Mini PC Offers 96GB Shared Graphics Memory and Dual 10GbE",
-"src": "Windows Forum",
-"url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTHREdDA5MGloa2JsV254QjNTVmExS29uVVI4ZmJ4SURiRVpNclpxeWZjQTlTU1FtVU5NVXhXMDA3X21LSHlIWG9wX3J4bVBVaE4zc3BuYktVWWxaVHZjZ2RmeDV5ckhJejVHemJjU0lyal9VcVo0ZURweUF1ams0YklxRm80eDlDbTlRY282cmhrUVlXbVhfUFAtbHFkblVZcDladWk4LWw1Zjg5dUhBSFkybDBfVzZGVW8xU2VESQ?oc=5",
-"ts": 1798259108,
-"cat": "Laptops"
-},
-{
-"t": "12+ iPhone settings you can change today to noticeably improve battery life",
-"src": "ZDNET",
-"url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1aYTBDOFRtX2dxSTRPaDR3c0ttQjlIN094WkY0dFFJZmZsMnJJSWZDUV83clkyUHFTYzhtcGxPcnRhU1BQd0FfbUdMNzJXZS00aEZfWHA4SFFzLTdwOFpOb0s3blRMOFRlSUR4WFQyQ19RdndNcEpaVzFn?oc=5",
-"ts": 1798259045,
-"cat": "Phones"
-},
-{
-"t": "vivo teases new Pro Max Phone",
-"src": "YugaTech",
-"url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAwdTVyMnBDZ3JFMmdURUZQUVBfSkdrOXNlekpUalduSEhfTXZPS1NSSVlXR0x4d2M3blJ1U09aR2ttNm1JOEV4NGQ3YlJFX1B0X1ZJZVMxMjF6amh3Q05fdU03cl9ha1hzTHUtWQ?oc=5",
-"ts": 1798256700,
-"cat": "Phones"
-},
-{
-"t": "DeepMind's MultiVerse pins top agent at 70% across 35 apps",
-"src": "AI Weekly",
-"url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPX1RXVnVNbDBwRllkNVBqRndGbGFJalVEbWlDaElZZEdFM3MxOS1YT1VOUFlDM0lvcWI0QlA2UURGaGEyQjJLU2NrR3pOejBhNWNlREZVNF9kbFJ0a2tkMGtMeV9lS3ktSFNReGpINDU4aTRRcGtwNWQwNVM0MjZtdm14RmdkUGg3SHFZ?oc=5",
-"ts": 1798255554,
+"t": "January smartphone launches in India bring new options for buyers",
+"src": "NewsBytes",
+"url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdEhqOXlrVmFiNHhENXFKM1d4N0syeTJUamd6U0wzTXd6VjF2UTA2dlhOcWlMRjZKSzJpVE1QSVBnWnZaT3V6eVoxS1gzaEVpbUg1V1BCRWw5dl9kcENQWG5PaFYxMW1OUmxMN0Zpb2xOTGNBcC10MjctQ2lPSmdia2VDMU5XSWZGclpNaE5hX0xsRkV6dE02eWdMX0lpcVlpTXg0NlRvaW1lN1pleXkxcVJ3?oc=5",
+"ts": 1798257019,
 "cat": "Top"
-},
-{
-"t": "What Are The Oldest Oppo Phones Still Worth Buying In 2026?",
-"src": "BGR",
-"url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB2ajdMMzBPY05oalZ3alRPQS00V2JBODI2ZlNiOGdya3JrQkxONFk1Mjh0OGtHNVlhOFI5UDRtWWFsbjNaWVdTNndmdjhfQ3djaVgyWFBlLTE0VFJaMnYtODl1NXl2eWoxMm9PWFJKc0RjSHVG?oc=5",
-"ts": 1798255020,
-"cat": "Phones"
-},
-{
-"t": "All have rights to get information: speakers",
-"src": "New Age BD",
-"url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1rTkJYMkJNZ1VUbjJPNHRnTlZFLW1XNFB1MFljQzRvTXBKUXgzdXZiZFRwLTZISnJsbkR2elJxMjAyX0ZGMklwRHByZFZzeWNqU216bWF0N19ELVlMY2I0THkyak82ZmxybzNyUkZSMW5pVVE?oc=5",
-"ts": 1798254675,
-"cat": "Audio"
-},
-{
-"t": "Amazon Launches Year-End Flash Deals with Up to 60% Discounts on PC Accessories",
-"src": "The CSR Journal",
-"url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOQTMzNU1KRWk4M2dHX25ReXFtcV80ZVVTQWlkcVVNdXM3UVBHOUEtTmN0QTFZRC1yMm1kREVSLTZYcEdJODVFemd2SnVsTXJRTWthcGZMamhkQlM5VVAzSFRzRWJkWlJ4UDFhVVlHYmsxczRsTDJtSmNmNnNLZWFOajZYNUdFODdTZGhmQS1menl5NXAxdGRMR3otNkRHUmlsY0FwZ3FoTXdYX1g4MWFCdTRHTmhlT0dJM3hma2hYUUU3bWdYY3ljOU5scHM4WU1fMlNkNU92Y0JvQW9pY2R2Sk56N0dxRElGTS00?oc=5",
-"ts": 1798254365,
-"cat": "Audio"
-},
-{
-"t": "Best Wireless Earbuds 2027: 7 Picks Matched to Your Phone",
-"src": "Memeburn",
-"url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1SQko3eW5TZ0l3TUlON0FpRHltRXdQV0JZeWRZZGFWbkJhSjl3YVRMb1poS19QemU0NUNxM0Z2eFVQdXBWdl9FRXM0b2lSdmkwZ2N1NEd3?oc=5",
-"ts": 1798254240,
-"cat": "Phones"
-},
-{
-"t": "GeForce RTX 50 Series and 5G Graphics Card Prices Radeon RX 9000 have grown by an average of 41% since July 2026.",
-"src": "GameGPU",
-"url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPc0ptMDhzd2FoYTVNN19jSVptUkRZX3JMdUR4d2YzdDROVmpqd2JpMW0yZU1rdUpVNFNQN3phMWd1WlVxVzZrWEZRQ05CN0JPcmF5elczZVBLZ1F6c3Qtb1BMNF81REd2T1dYWS1fekVydmZqN0dPdVJ3U1c1NFNTbm45dHpJb0lkYWRsSUNKNWo5TjUwVGtXMVlpeEVrdFl4U0VfMFdoRFlkYWxQTDBaUlJPbWRQSEQ0TEVyYWx2YjNSdmxoX0hCQ1JB?oc=5",
-"ts": 1798252680,
-"cat": "Gaming"
-},
-{
-"t": "Google may fix our biggest Bluetooth complaint in Android 17's next update",
-"src": "NewsBreak: Local News & Alerts",
-"url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNUnBCSVF3MHVoakpRTWRncXBDeEoteDNFR25nVm9CanRwTTZSeTQxblNTS2dMa2xhOHlaRjJMTXprd1RhOFIyOEd1c2RzcmcwamRaR1l0V1hIbkstd1ZVSjFnQ2ZDZDlIdWx6R1ZxdGJxZ1p6a01NNWpqcGRmeHlURWJkRDNNZlpGV2JGd3pLMkVyRm4tYVBOTlc1MmItNFZfa19xZVhZRnNrdXhnbDBPX2FEUUd5a0gxNWZxc0NGRThta3Rid05wcXpBdElhaXZrYWc?oc=5",
-"ts": 1798252393,
-"cat": "Phones"
-},
-{
-"t": "PlayStation 6 may cut off access to physical games for PS4 and PS5 owners.",
-"src": "GameGPU",
-"url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcW1velMtSEIxNEtfaHhPdTRQcnZlLVJfTmVFMmhwWXFHUUFzaGJtTGd0T1JRZTE1UEh2aVp5TFlSX0dDUndYdU9vblpOY0NyMVI2RnRIV0RUYlJVUmpaYmxGMzNDT2FLZzlISFN1c3ZFZ05sOEJkRjBSZUZTclZrWU5nV2p5V0dKTVk1UV82VWFNbjhEdXhPMmhDeGVDUGxTWFp0ZFVWbjg2UW1vWGRxNkdR?oc=5",
-"ts": 1798251300,
-"cat": "Gaming"
-},
-{
-"t": "App Lock is still missing on my Samsung phone, but this built-in workaround is even better",
-"src": "NewsBreak: Local News & Alerts",
-"url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPYUdQTDRLb1JFS0lzYUV0MDdjVmhFc21WUEJLRGRVVTEtYVlXYW5tT19KRlB2Wkt0LThjMVVXVi1wSVlwaGVuZUt4cmp0SlRuNnM5aTNUb1ZlNGZpd2hGdldfRkRsQmdVbEhrakIydkVhY1lYS1JMenFuX2dLejZGUTNpcVJ6bXE4QXVBck5GNHA4TmRFRTJEYUQwbUk0REJ4YmN3NnNDU284MFltOGpDVW5OM2xreFlCQ1VrRTNmZkNCNWY1QzZwb1BXUlY1M2VaYWV6NmdzQ0xyaVBvUE0xWHg5eVkyZw?oc=5",
-"ts": 1798247054,
-"cat": "Phones"
 },
 {
 "t": "Crowxis Launches 18mm-Thick Single-Slot Intel Arc A380 Graphics Card at ¥47,800, Targeting Space-Saving PCs",
@@ -438,74 +648,11 @@
 "cat": "Gaming"
 },
 {
-"t": "How to Use Snaptube to Download Videos and Music in 2027",
-"src": "iDiva",
-"url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbzFyNUJTT2tlYlhZY1JnaFFycWJJVDNJRmRhRlFmNU0wRDV0bHpfd2RmMW9ySEdwektYYXlPZGlOSXEtUVQ1YlQtYkhEZk95ZFhSbmZYcl9KRG1aeE5aRmdNUFFsM0pmQkRrQXUtVUdHT194UUVPRVlSZlo3by05X2dPWVVMQnl5Vl9abTgtTDlCNFA2U3pKT19OWklIQlpPNEk1SXlwWTJHRDTSAbABQVVfeXFMTUd2Z05ReUEyUGtGdkZrU2RqMUFockNZVkk5ZDQ3cjJNNDNNaE9EZlNXSmY4ektwdEZZUUhHSkpES1BnMTlkRDNJNDc2VkhTdlpadF9xcEl6M1pDRWlNTEYzcjdkV0kxZ1g0Ym8wX1J5dWVHRmM5M3U3WnRlaFh0RlZMdEo1SFVHcE1WNnZ1N1dFWlpFTUR3SzFxQVBxUnlQQjJscnZzamxKbXd3bUk3cm0?oc=5",
-"ts": 1798243956,
-"cat": "Phones"
-},
-{
-"t": "I’ve found the best iPhone Boxing Day deals on iPhone 18 Pro and more",
-"src": "The Independent",
-"url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcnQxMjR3NFlKNm9FVDQ5MzBVWkJGaFl2YnF0Y1drNmRySk1Hc3Y0Smg4QXdsMzYzWTdTdmR0UEh3UERXNVVaelROanZjeVRrSDdxeGRjbENZZk55UXdKOGxNNXV3ZmpYdHhjVEhmRC00TTMyNktyZHNsTi0yd0NVMjNneWp4UHJyamliQmZFQkF0a2VCTmZxZk5lTFppU0tseXZUX2swNUVfaUt5eTA4?oc=5",
-"ts": 1798243320,
-"cat": "Phones"
-},
-{
-"t": "I tried replacing Logic Pro with apps on my Android phone, but it's not there yet",
-"src": "Android Police",
-"url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9CRDNIWFI2c2tqMUdCdS1mQ1YtNFBJdkVqa3dHRl92LWI4Z0NQRVFrYmlEVkFaMnM3TlA0Rmd2bkdyYjk2Q2EyTldQRDNfeXVHSGJyVzF6T1cyOTVFRkY5eGZQclBPQ3Zubm1iYVRreGs?oc=5",
-"ts": 1798243200,
-"cat": "Phones"
-},
-{
-"t": "New DUNU Vault — Planar Headphones with a Beryllium Diaphragm",
-"src": "MyChooz.com",
-"url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE42ZjRvVzJyZnN4TUxGcEYzamFSU180SVRYcnBiNVB1THNGYnBudTBEOWc2ejIzalo5X0RfeEliQUlDcXN0N0VUTGJvdUV0NVc0R0toTmEzMjE?oc=5",
-"ts": 1798243063,
-"cat": "Audio"
-},
-{
-"t": "TVs and portable speakers are on sale during the Tet holiday season.",
-"src": "Vietnam.vn",
-"url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5MdW1yM0ZkQlg5ZURNekttcHFFN212RlN4MDQzM3JTM3RYeXBtRFM2bzk1SFpqbE1Sam52TWU1ZTJZRjlOZ2xhSnlxM0JaZmF3ZGJLcEFjMF90RXhUOV9TZXBPN2lpdFU5N29EdEg4S3lTYWplQUxJQ0E2Yw?oc=5",
-"ts": 1798242904,
-"cat": "Audio"
-},
-{
 "t": "Android Circuit: Galaxy S27 Ultra Pricing, Google’s MiniPC, LineageOS For Gaming",
 "src": "Forbes",
 "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQNExVRTJvdDZGOG92WHFtQTRhWlJqSDFfeUZDb3pwWUVNNDV6STIxcl9yMkpiLXo0bjM5aUhES0NRQmtoaXZWc19CR2tma3VvaWZCUjNrT3dMQ256N05fT19VQ1BSbHVqalB2ajlaeEg0ZnUtZUlLbXlFV1NvcWRENVdJMFNUaWNjS2JRWTZadXNQZnJ3VGZIVDRlclh0c2hVeV94VG13X3NtY1ZTV1RsWG9mdVJIQmc2b1RtWTYxaDhFRW5fVlBPcDZKWXBXejh6?oc=5",
 "ts": 1798242333,
 "cat": "Top"
-},
-{
-"t": "Best Sony headphone deal: Save $121.99 on the WH-1000XM4C",
-"src": "Mashable",
-"url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBvdFZJSy1yQXZPd2ZaRHA0bTR4MW5yTEdXaHZGZmZzbWhqMzY2VWpKUDNhNXNQX3hQN2k1WGtLMG9jNEhGYmtDdDJGdFcwUF8zN3p1V1JSNUtfV05rY25FSzhtR21NYXZzQ05hOER2b3VOWUE?oc=5",
-"ts": 1798241453,
-"cat": "Audio"
-},
-{
-"t": "New 15.6-inch gaming laptop arrives with RTX 5060 and built-in cooling stand",
-"src": "Notebookcheck",
-"url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNaDJ3WkF1a05EbkR5VnR0WVoyTnFjU1dlRVhhRVdYOEQ0WFpOWWJ1SVF3emVGczB3UU5yLXhiSlZXa0lET3E5OWp2T2tpZlM4SkZPcEJLVXZ6MEpQU0lTelJjdGtETVFFUDV4b19iakQteEFxbFZXTklwVDZQQmh3LWpkTUVnZ09laE5uZ2NHaWtfdGhNcUZkVlR3RzlqdlRhMXpjWXc1SHMxYmhUTVFVN09jR2pVMlFBZHdjSnBR?oc=5",
-"ts": 1798240560,
-"cat": "Laptops"
-},
-{
-"t": "Lenovo announces IdeaPad Vibe, a $699 MacBook Neo rival",
-"src": "Mashable",
-"url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNGxhbVd1Sy04bFZZc1NFY24ydjVfcGxkeXZUODRyZHh1VGZKMVBGem5xNXhOb1pOdHZYdXNRbExTaHFvUHBkbmp5N3QxV1BraWJYZENUdV9sdDVqLWFPNEFESUc2OGVfbkdERVQzMjdNblQwTm1YNFVuMU94U0RCc3BWbDk5ekU?oc=5",
-"ts": 1798239600,
-"cat": "Laptops"
-},
-{
-"t": "The wired earbud renaissance finally has major audio brands on board",
-"src": "Mashable",
-"url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9XU3IwWW5ldnF4WTVyWXdJR1ByUkJTdXh6bVp3bXYtZWxOM2I2V3RLXzlYd25ibzdzc0FnY3hCQUFRSU4zSjNNMUVRdVgwNE5IQkFZSWFXdUZFOW02WWNvYVZob3N0Zw?oc=5",
-"ts": 1798238806,
-"cat": "Audio"
 },
 {
 "t": "Geologists studying rocks buried off the coast of eastern England have traced them to a volcano more than 450 million years old. Debris from one of its eruptions points to a possible supervolcano",
@@ -515,157 +662,17 @@
 "cat": "Top"
 },
 {
-"t": "The best Aussie Boxing Day laptops deals that make upgrading a no-brainer",
-"src": "TechRadar",
-"url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSVhHUVlaMUZKODNhV2owemV2d2F3MFRIRkp0WmdGYUlHVWNPTzJ4RW1XcXpGcmxiMWFORTRMTmdyZE42dUdIdFlicXlwUWE3VmwzeHRMTDVuRjBQZlZUcWVfNVR0STFWb3JaVDFSSU0zSktKaU90REFUWTYtckxycG1kTmktT1QwZ09ONA?oc=5",
-"ts": 1798238322,
-"cat": "Laptops"
-},
-{
-"t": "Samsung Galaxy Buds 4 Pro are now down to just $169.99 (32% off)",
-"src": "Neowin",
-"url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZmdkdURMSTBBd1Vjc0tQWVpzNTBBMVdfQ3N3WEhTVWVQQjBaMk5sOEYycXJEdzJvNnpITU5VNnRDdndWNzg2Y0dleW1uM1BsN0hUbUVDdFA5S0RYX0VFNllRR2RTdlZZSjQ2bGxMWUpQeFR5OTg4cGYwaDQ5QlljOE5iVHliNTIzRnE1VnFBQ3J0Nnc?oc=5",
-"ts": 1798238041,
-"cat": "Audio"
-},
-{
-"t": "WinPOPBit 1.1 gets Windows 11 running on PCs more than 20 years old - عرب هاردوير",
-"src": "عرب هاردوير",
-"url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBhYmJyNl96STR0dWdNRFdWUC03N1BMbmJ1TXQ1WENEN1UyVkJFdjVuM01BX3hhQXBmaTNLR3hKSHZ6TkFwX1YxUVk1YlJTc3otYXpEMDdNSEx3ZlZoNzljS2l5SjNQdzFfc25OdWhubDZNQl9aUlE4U0ZXYw?oc=5",
-"ts": 1798237263,
-"cat": "Laptops"
-},
-{
-"t": "New Technology Uses Your Car's Speakers To Cancel Out Road Noise",
-"src": "Motor1.com",
-"url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9DTHRpSUpKdUVMZkFiWUVkbFZnOGU3dHNROF9wQVNFeVdVdy1GZ2ZMMkxZVl93R2NiaVpGcDhISWF5MDBYYWRhQ2h4ZDhyM09EUVBMVGpnRVpCcDVjNWxaUVowa0I0TW5VYTNsYnhaRUpGZDg?oc=5",
-"ts": 1798237253,
-"cat": "Audio"
-},
-{
-"t": "foobar2000 is the free music player I've used for 20 years, and nothing has replaced it - How-To Geek",
-"src": "How-To Geek",
-"url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQYnY5dUJDNWc0X01CaTE0ZmFiakV1WEhMTVJBTWkwaUwwQ0RGdWFwRUd6d0JEMl95eVg2WDFQQ0VSalFOWGEzSTdpMTNnT0VuOWpDZFlsMERnbXMwR1VGWVh5ME9rWm9TU294eDd0Q0RkVWpZbVBKNWhMcVBfcVU4ZHc4Z1p5NUhTRW9nWHgxSElQRXk1SWRvS2NESUUtZkVzVXhWVTEyWlh4Z2NISHd2TGVB?oc=5",
-"ts": 1798236015,
-"cat": "Laptops"
-},
-{
-"t": "Windows 11 26H2 Can Now Run on 23-Year-Old AMD Athlon 64 CPUs Thanks to WinPOPBit 1.1",
-"src": "Wccftech",
-"url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNR2pNMDI5bWVxZUxuWTJqMXhENk4xbXU3eGZPUjNieXVYY1ZORFZnaC1GTVVUSFRzMGVDRUFHRGoxNkhJRy12MDE0UEVwWkhjVmNsRlJCbmFJVDJJNThaZk1keDZFeW5FS2YxSElJWVZVcEpqc0RGUVF5dlZCQUE3WkpyRDlBS3hOTjJ1RzB0YU5YVmt4Mzc0NG1Ic2lGNWNTWkNfLXhfZEFEblnSAbABQVVfeXFMTUhBVUdHTElHYnVHNEY3M3lheTJXM0d4R3lvdXd3SzM5cUV1azUtdk15Yk9tSlpzTmdpZ1JuZHcxcGFDbXlNbU5ld293dkFpYUJDdEx4cHp5NVpndE4zWHNneG1JN25NbFhnWHRmQldCR3BJbV8xdE5ZczljSXZiN1JUcEV2bjBBY1RnZnVQT0NIcE90TVZhMkdUQjZhU3QxUVpzTnJnbHBzOGJtaEhiLUU?oc=5",
-"ts": 1798232476,
-"cat": "Laptops"
-},
-{
-"t": "These 5 simple PowerShell commands revealed things I didn't know about my Windows 11 PC - How-To Geek",
-"src": "How-To Geek",
-"url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRjlvSXlPb0lkZ3c4N1NkMDZ3a2FQNGhYVWdEOEZYeHdDSlptaFcwdTRIN2ZRU09uNWJXZzVSbm1xMU1ZZFdnMWZxbzNLT3paVUxTWlVSZDdPcVBJbE5KQ0x3MUZDLVZxQ3NGYWstUWt3NjUyNzRhbm5ZTW5VZjN5ZC1iR1BhN1pOUE1PQg?oc=5",
-"ts": 1798232415,
-"cat": "Laptops"
-},
-{
-"t": "5 new open-source apps worth making room for this weekend",
-"src": "MakeUseOf",
-"url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5xZHJhUEJYV3AyemNwQW5KUzAtaEZQVjJ2U21VMDNfanRROHYtbm9pUXRDcmplSXZoSzI5M3ItcGx1Q051VktRX1J5Z2pYMjFKSWRLU0RlWFF3TW9jRUIyNXhRQjh1UQ?oc=5",
-"ts": 1798227076,
-"cat": "Laptops"
-},
-{
-"t": "New HONOR Life FlyClip S Pro — Earbuds with an AI Translator and Voice Recorder",
-"src": "MyChooz.com",
-"url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0tZVFaMGg2Y0JYaXZOMXRNZ2NkZmVEUzFESUtaX2ZwQlpuYWZTUzVYRWZmdy1QdE92c3JmQW14ZG9xdnZGcGdTYnZuZ2F5LU1ObnUtQ3AwMmJPQk9sUFlERGxiYlFQcXFYVE9J?oc=5",
-"ts": 1798226999,
-"cat": "Audio"
-},
-{
-"t": "Physicists turned a festive holiday card into a single 39-atom molecule",
-"src": "TechRadar",
-"url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNc29Pd2xad01pbGY1c0RXZlNZRlA2NUNKazlYRzJTUkZpcF9VYWc0NFpGeXN0TUNmZjA2U1RNWTZielIxaUNzVHJjcUoxVEs1V0lBS3lqMTBCczRmLTNzbWJGY2pPTzNTZ1RrX2pQRWpKRWFURmJXQ2lVR0t6TmRIaFZTdFM0SWw1dkRoX283M211LWlXcGdYNmticDZIYUpQbzBndEFRZ2hKR1IyWUNndFN1eFNYTVhXcTJuVDN6N0lEVlFkcFk2Nzd2UFVfc0xzQ1RxcEJsSQ?oc=5",
-"ts": 1798225500,
-"cat": "Top"
-},
-{
-"t": "Uninstall Valorant on a Shared PC: 12 Steps, 45 Min",
-"src": "shattered.io",
-"url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUGUyQ3hkMzVUd21wZEd3eVN5LXRoWlM0RlJGSXU2SmluV1ZfMVd1VWx4c3FHNTFjQkliTGl4bl9xVkhnc2VSa0wxVERKU3J3c2tnWGlTdUdrTDk5QkZqa0NyRU1kNVhmOTQ2UjlNTzhDWngwY1A2VzNJeG8tS3ZkaHI4eWlPU1FDNHc1M0NQVWZOV2c?oc=5",
-"ts": 1798224216,
-"cat": "Laptops"
-},
-{
-"t": "Camera Signatures That Survive Photo Edits Could Also Resist Quantum Attack",
-"src": "Quantum Zeitgeist",
-"url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOXzZqNHZXclk5b0wxanl0X0tGTHQwNzJNdVQ1TDF2Z2FqT0xQd0VWbXRMRmFxWU1iNG5FVHlCTFRFYXA5NEtuMkxvNU8yZ2YyTmtFazBKS1gwaTdrY19ZeFMtN1RGYUFJaTF6bUdQdFpNOUg2UXV4RGpwX0Zhc2JWZHN3bw?oc=5",
-"ts": 1798224161,
-"cat": "Top"
-},
-{
-"t": "Android Auto workaround brings the YouTube app to more cars [Gallery]",
-"src": "9to5Google",
-"url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA0aDFkcFRBTzlVZmljMjFJTVJOTW9LTzFSRll2SUdsZXl3Y1pmVkFhUW1aSENreE9venpBR1U5M0VIai1Nb2hyRWRGUEp4cGdrTFVTOEVCLXpNT3J4NW91akFYYXZjTlNobDZWa0tmVUN6RjlqM2picUtB?oc=5",
-"ts": 1798216200,
-"cat": "Top"
-},
-{
-"t": "BOE reportedly begins mass production of OLED displays for Apple’s next iPad Air",
-"src": "TechNode",
-"url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZmZxci1qNHMtbWFiUGdwMEZySDFrRkRSd1U1NWtveVFJaXBqbUtjLUl0VWQyVHM0QnBRNlBqUWxqUXRPUlRvUDdVSDdtSHg4cnBVZWxtVUMtclZ0bm9ZakphaXNfMmlkanR2dEhnNU9PN1FIRkg0NlRQUzY5MjAyM1Ytc01EWVZZbFpyQWs0d1Y5NkIzNGppMDV2bXVEQW5HS1N3RDEyY3NINm93NXBhU2F3?oc=5",
-"ts": 1798214739,
-"cat": "Top"
-},
-{
-"t": "Google shares wallpapers showing off the insides of every Pixel to date [Gallery]",
-"src": "9to5Google",
-"url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9aY3NKM0s2T29PdENOYTlLX2FIMFZFRkhNODhuZHNKakg3OHN0Y05xRkhyMTg5SDRjQ1RNVERvcjg5TlcxV3N1b1V5Sjl2WktBN3FMaTN6NHFZMV8wVzk0RmtlTzFkU2tEOHJKYUFWazhNVWh3Tnc?oc=5",
-"ts": 1798213200,
-"cat": "Top"
-},
-{
-"t": "Things 3.26 opens MCP public beta to ChatGPT, Claude, Grok",
-"src": "AI Weekly",
-"url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxObm94V2dZT05HSFZZZkUyTjl0U0RmRFV0Zmcxa1NGTE1aX1BzYUtDS1NCLUNYcEZwbDR4ZlFZTnpoazlGVDRmbFF6TExEcVF6STc1NTM5anh2X0tINldRRWJ6cjktNEp0Tmt6QU1ETUVLWEUtOHVaLU82UXViSGQxamhHR2VLSEVqdEE?oc=5",
-"ts": 1798212400,
-"cat": "Top"
-},
-{
-"t": "Here's another look at the iPhone 20 Pro's quad-curved front glass",
-"src": "GSMArena.com",
-"url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQN3I5LTZmOUo3M3FCQ1hhckJRcHEzcmZFZGtoTG01WHVKT01qVlVHWThIQTBpam52VDJBYzNjc1MzSkpXcHJGOW9JdmE4TnV2OHVVTUZBdVlBTE5NcXNPVW1tbWVSZFVFTW9uZ1FZc3VPT2JMSUVHWnlMRnVBZnJFOG1xZkpyY21xMVB1SWNXc19WS05WcjBpWDFRUWFMMlB3RG9ucU1B0gGiAUFVX3lxTE5UQjlLTzQ5ZkRldWE1RzZqZFNadkdSUWNzTGlhQlZITkdFV1pkbjRmUGg5S0JnOHdDbEhZNFdnUDIwVzNCdnl4WDFoZHNIU1d5dDNEQ0RFX1ZacDg3dHY2ZGR1Rm91NVZURzRaMmh6Yk1SbHFoc2hCclJLU1JzOFhhM2U2ZTFJc3BEa2dkZm9rS3c4eTFYOUE5NVVKZzNaUU5kZw?oc=5",
-"ts": 1798210802,
-"cat": "Top"
-},
-{
-"t": "Best laptops for video editing and motion graphics",
-"src": "Daily Sabah",
-"url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOcXd1aEk1WXlYbGVvWVVkNDQ1WUdGbV9mRWxXUWVNLXRsNjJUeTVVUjVSdS1zbzhwNjhNSWlhdDgyZU44dmUxMkZyRVRhTm05eU02VHFYc1A4TVR6ZWpwX2pOQVRNdnY1ZzBudzRkMzhibnNCOFdnT05rd0JobWtXN3BOZjg5a043eThrRGxnMTNYWlR5TmfSAZsBQVVfeXFMTlVPLUpTc2RreGQ1UHo1aU93b3E4MG9CempOX21iS1dIY3pTck1HWGRmS3UzQ0pPTGpBUjJQdkp2eG84V1ZQMXJxZG9SYnQ4OGV6M2hyaVYyd3E4UDR2TmNlY2NDajdNSXlmc0c1OFpEQzRocjF4REhKSENHQjdLUHVxRG1qODBoT0VyWXhrNkk4amtRZ1FxUW5XcDQ?oc=5",
-"ts": 1798207560,
-"cat": "Top"
-},
-{
-"t": "Windows 11 in 2027: Even Lower Memory Use, Native NVMe, and Other Improvements",
-"src": "Mezha",
-"url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1kQTR2ZGJYeGZBZ21nQmJxREZBV3JGendpMjh1enhWUGpUNWx5RXlOSGR5bXV3azRNamxYQlQ3NGFQZGlQVWNacTdJWjV5alJEdlIzeDBVWWFpdHhWY19QM1BJT24wRVVsOGR5aEFFZGFBek9ackJpS1Nyd9IBgAFBVV95cUxOMnBwM0hDSzNRUC1yNmJCOHVHdWcxVDM4R1MyLW9yMHdFMzRnRGhxYlIyVVdtd1ZOWnAzMDFJNWFKSFNoUHJjNnV5b0E5YTlLNWxKNjNNU1lFMVg5YnlMbFM3MWl5UVM1Z1ZqeWdqZDI1LUN3ZEdOVUt0ZjdHUlFUZQ?oc=5",
-"ts": 1798207200,
-"cat": "Top"
-},
-{
-"t": "A see-through Xbox controller, a limited-edition console and 25 years of gaming: What's actually new?",
-"src": "The Economic Times",
-"url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOM1Bwb1ZvVFJna09PWkJicjVSY1IxT2MyTVFxcWtVQklQeFo5Tk5USGlXWkhzNDc5RU9xdUgzaDJlZGRYeGoxendmTUI2Vm1FbHF6TG1XMnljOGNjZkZTV3JnMV8xV0lDaVNwYXFZNlNuU01KN3ZqVnpETXFMdVZRdHNhUHJ3Wk9GZG9uX2pNSkNIMzNlZjR4YjRabG9rYjZXVkJoMGdiMVIwMU03cnF6cHhob1EtckJZYkg0c3dka2RienVOem5YUnowa0JxMWp2NmZFazFaTUhGQ0Q2YkUzOGpkUlVZVVBvd20tODRwWVYyRFdodDU0aFNVaGlwSnRjaVo3YkNmRDR4R2hwN0HSAZMCQVVfeXFMUC1KNU1mQWFXakpGYXZFT2xBQ3ZYM1kxUXNER3FVN2R1dTVxSU9BeGhJVEFaMmIwek1zUWEwX2NzNDM5RVF5Y2ZFcVEyLVgtc25BR01QT3l5ZXRwNXd4VDFEMVphZVRVSnNmdmJRclNMd1R6THNENzJSamNJcl9uejJsT1VNdzJYRThYRnZkaVdrdmNFaGFMeXE1RHV0SzFFVWt6S2V0ZUFFbFRyazA3Zm9FQUVtdDR0T09BR0N5UGM2bW54SEMzUHZ5V0NwdVdOM0huNHpGak04UVFyMUplWEh1WEpwYW1rdWJiZm5UV1M5R296VUYtTHhrbzhmRldMMEU0akRRUU50aVdXWExRellUeUU?oc=5",
-"ts": 1798206357,
-"cat": "Top"
-},
-{
-"t": "iPhone Duo 2 May Get Bigger Camera, 20th Anniversary iPhone Could Pack Larger Battery",
-"src": "The Hans India",
-"url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOc2tKVXlWTlB3VEc2WnJqNXB2OURXR0w3MG1SdnA3c1VrZFQ0NVNuVVlTUEtNVWdPNWJiSTQyTGNNeWRITURtcncxaUlNamtNcUlnN0N5clpiWW50dTF0em1ESVFjRHlIWXBrQXFmM0lnMUE3NDk3VGNaTi1nVk5CSGJOS2NoSUUzYWxlR19LdWhOMFJCdEVuOFB4N1VCU3pFbGNseG43VnBaM0NIT3RSUTRrMXlQRk1TUkE5Y3ZxTE9vUkUy0gHKAUFVX3lxTFBvcmU5MnZaZFpCN1RhUktrM3ZoOXJyWm1fUWE5ZmdwWVV4NDFFNTRjaC1NZEU1LXFSVk81SHV5cFZaYXRLcGdlRUwxcnM2QWpCRVBJQ0xVVjRIdXdWQ3FCWWlVM3FpM09BQVFCR3ZtUjdNenpxNWxLdXJtVm9OY09ReXhUSTVFUGZ3V3dhekxjRlhIT0V2V0NjcHNuN0VBQ0g0Z01IeXNwUkV6aHA4V2dHZVUyNUJHV2FoLTZLZHRUV0hMVVVuRFc2MEE?oc=5",
-"ts": 1798205730,
-"cat": "Top"
-},
-{
 "t": "Mailbox: Key Card Clamour, Christmas Oomph & Knuckles (Chaotix)",
 "src": "Nintendo Life",
 "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPZC1TMFZvZUhITjhONHA0LTlIbUFWdENsWXc2OWVtV1V4QUkzSHd4d2ZNVjBkcHhIbUxYaXlIdWRzU1h3UEpjczVXTDBubFlfaFNYX1RMMlNxSWI2VDZMMDNOb1dHRWxTUG5SZVRGMU1SS25xTXpXUGJEdjdiZzNkbHJfNlhmYVBPWHJUQU5QOXpzNElGTy1lQmlXOGR2M21mQ3BUTVlnelJEUG1kcmV6X2JWY1FiV18wZXBVYmxwejh1bkZpczhwYWdQVWVMcl85QVFKb3JNNi0?oc=5",
 "ts": 1798196400,
+"cat": "Gaming"
+},
+{
+"t": "AMD Reveals 38 GPU Security Vulnerabilities as Asus Teases New GPUs",
+"src": "NoobFeed",
+"url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4ycFNlZGR4ZGZvWjRnamxQUVBoOGdFeXVuaU9aT0w0WFBycV9oYU9RakZNdnFVQ2ZHaFZPbkFjUFlYbVpXbTYxa3JmN3lMN1ItZkdCLXJRM1Ricndxb2NfMGxRY1FjOHFlSWRoRTFxNA?oc=5",
+"ts": 1798136754,
 "cat": "Gaming"
 },
 {
