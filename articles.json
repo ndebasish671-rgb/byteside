@@ -1,6 +1,164 @@
 {
-"updated": "2026-12-25T07:37:53+00:00",
+"updated": "2026-12-26T07:14:01+00:00",
 "items": [
+{
+"id": "2026-12-26-briefing",
+"kind": "briefing",
+"date": "2026-12-26",
+"model": "gemini-flash-lite-latest",
+"title": "Today in tech: Google ships Gemini Helium and major security breaches reported",
+"dek": "A look at Google's new AI model, recent corporate and government data breaches, and hardware news.",
+"sections": [
+{
+"h": "Google releases Gemini Helium for cyber",
+"p": "Google has shipped Gemini Helium for cyber, which reportedly matches Neon at half the cost. This release aims to provide more cost-effective AI tools for cybersecurity tasks.",
+"sources": [
+{
+"t": "Google Ships Gemini Helium for Cyber, Matches Neon at Half Cost",
+"src": "AI Weekly",
+"url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQX3VobHBHbnhHRlB5NDgxWE1Cd1BXam1WQkkyTEc4VllSdHRoenNOd294QWRJcVBnQWdUaDJ4Sy03UUh3SkZPNmZFOE1IOExMTDdhSGFDdEVUcDNTY1l4Q0JmSm5ZdHk1TmZnWFljT0RpOXpCdndJSl9Udk5TYzJra0lDa1RlNVhIWXdrNkkwS2gxd3c?oc=5"
+}
+]
+},
+{
+"h": "Japanese government portal breached",
+"p": "Hackers have reportedly breached a Japanese government portal, potentially exposing the personal data of 300,000 people. Security incidents like this highlight ongoing vulnerabilities in public-sector digital infrastructure.",
+"sources": [
+{
+"t": "Hackers breach Japanese government portal, potentially exposing personal data of 300,000 people - 联合早报",
+"src": "联合早报",
+"url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOb3dMa3Q0bW5NdnVKSXUyWnJndFVEUW9mNUhmVktyUEhtOGdScmpwazJfZGlrYXBCME05N3FHNTEzaDVXSTdEQVE2bXhLS0RVSjhEbjdmREx1WTM5a1ZnUVZZaENCbEtKSG1ka1d4NkdUdlNCUFNLaHIweXhzdG5MOEhxMjhwZzJYU21HVzNraUVhYkVYQWh4cThYWWtzQ2hXN09KWkI3enE2UmcyYUp4RTh1U3NvRU1LUWFyWWFON1ExQTZySlBmcU53?oc=5"
+}
+]
+},
+{
+"h": "Zurich Life Japan discloses major data breach",
+"p": "Zurich Life Japan has disclosed a data breach that reportedly exposes up to 1.5 million customer records. This adds to a growing list of security incidents affecting financial and insurance services.",
+"sources": [
+{
+"t": "Zurich Life Japan discloses breach exposing up to 1.5 million customer records",
+"src": "CEO Economy",
+"url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRmt1MHByM3JIZWhGRUpFTkxIa3pCSkJlSk1VN2w2bkpEbjllVDdNYVR1SUVWVi1fRFhUNjJVSExJVnRUZzY3NTA5RUhMU0ZYbE56Q1c4UGJQMFloU0xkM0VuZkRzZV9MNjc4T3pYbUg2UFdUWms2MGVvVzJaSWNqejEtdW5xczhLVHZPLWtoUjVraUc5dUpneEJBQXo1bjFOWHNz?oc=5"
+}
+]
+},
+{
+"h": "HelloFresh reports AI-assisted cyber attack",
+"p": "HelloFresh has stated that hackers used AI to access customer data across its brands. The incident points to the evolving methods attackers use to target consumer information.",
+"sources": [
+{
+"t": "HelloFresh says hackers used AI to access customer data across its brands",
+"src": "BNN Bloomberg",
+"url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQcVJyYURGdHVsTGlaM3QtVVNCZEx2dWFHZEJQNXNnZjVhR2JUZ3BMZ0lGS2VjMUw5UTlvaHVpQVNWNUFMQ000MUFPYlJwVkx2ZEJUQTlVYlNjMkdYbER1MHB5QUtqb2xkTGZQQkVHRUJCMTZYVmpFOG5xVlRvaENJbDJDVE9WbzZsV0ZueXVhblR5Z1praFRNckRfdTVOMlBzZmctaGlZQUJrLW8xa1JsUTdaekVBNUt3TGRjS215Z2dCWFp0VkdZZ1A5R0lEc2kxZlIwU3hlR21pRE4tSjc4?oc=5"
+}
+]
+},
+{
+"h": "BOE begins mass production for iPad Air displays",
+"p": "BOE has reportedly begun mass production of OLED displays for Apple's upcoming iPad Air. This move could help secure supply chains for Apple's next wave of tablets.",
+"sources": [
+{
+"t": "BOE reportedly begins mass production of OLED displays for Apple’s next iPad Air",
+"src": "TechNode",
+"url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZmZxci1qNHMtbWFiUGdwMEZySDFrRkRSd1U1NWtveVFJaXBqbUtjLUl0VWQyVHM0QnBRNlBqUWxqUXRPUlRvUDdVSDdtSHg4cnBVZWxtVUMtclZ0bm9ZakphaXNfMmlkanR2dEhnNU9PN1FIRkg0NlRQUzY5MjAyM1Ytc01EWVZZbFpyQWs0d1Y5NkIzNGppMDV2bXVEQW5HS1N3RDEyY3NINm93NXBhU2F3?oc=5"
+}
+]
+}
+]
+},
+{
+"id": "2026-12-26-explainer",
+"kind": "explainer",
+"date": "2026-12-26",
+"model": "gemini-flash-lite-latest",
+"title": "Explained: What is a Planar Magnetic Headphone?",
+"dek": "Learn how planar magnetic drivers work and why they are drawing attention in the audio world.",
+"sections": [
+{
+"h": "The Basics of Planar Magnetic Drivers",
+"p": "Traditional headphones use dynamic drivers, which rely on a cone-shaped speaker attached to a coil of wire. When electrical signals pass through the coil, a magnet moves it back and forth to create sound. Planar magnetic drivers take a different approach. They replace the traditional cone and coil with a very thin, flat diaphragm suspended between powerful magnets. This ultra-thin sheet has a flat trace of conductive wire running across its entire surface."
+},
+{
+"h": "How They Produce Sound",
+"p": "When audio signals flow through the conductive traces on the flat diaphragm, the magnetic field pushes and pulls the entire surface evenly. Traditional drivers push from a single central point, which can cause the flexible cone to distort or warp slightly at higher volumes. Because planar magnetic drivers apply force uniformly across the whole film, the diaphragm moves as a single flat wave. This design reduces distortion and delivers a cleaner, more precise listening experience."
+},
+{
+"h": "Why Audiophiles Love Them",
+"p": "The design advantages of planar magnetic headphones translate to noticeable performance perks. Listeners often praise them for exceptionally crisp high frequencies, rich midrange clarity, and tight, controlled bass response. Because the diaphragm is so light, it can start and stop instantaneously as the audio signal changes. This fast transient response makes complex musical passages sound distinct and well-separated."
+},
+{
+"h": "Recent News in Planar Audio",
+"p": "The technology continues to evolve as manufacturers find new ways to refine these systems. For instance, new audio gear entering the market now pairs planar magnetic drivers with modern materials like beryllium diaphragms to further enhance sound quality. Alongside a broader market trend where major audio brands are embracing wired earbuds and specialized gear, planar headphones remain a favorite choice for dedicated music lovers."
+}
+],
+"sources": [
+{
+"t": "New DUNU Vault — Planar Headphones with a Beryllium Diaphragm",
+"src": "MyChooz.com",
+"url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE42ZjRvVzJyZnN4TUxGcEYzamFSU180SVRYcnBiNVB1THNGYnBudTBEOWc2ejIzalo5X0RfeEliQUlDcXN0N0VUTGJvdUV0NVc0R0toTmEzMjE?oc=5"
+},
+{
+"t": "The wired earbud renaissance finally has major audio brands on board",
+"src": "Mashable",
+"url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9XU3IwWW5ldnF4WTVyWXdJR1ByUkJTdXh6bVp3bXYtZWxOM2I2V3RLXzlYd25ibzdzc0FnY3hCQUFRSU4zSjNNMUVRdVgwNE5IQkFZSWFXdUZFOW02WWNvYVZob3N0Zw?oc=5"
+}
+],
+"reel": {
+"hook": "Ever wonder why these headphones are taking over the audio world?",
+"scenes": [
+{
+"voice": "Ever wonder why these headphones are taking over the audio world? Traditional headphones use a cone speaker moved by a coil.",
+"onscreen": "Traditional headphones vs new",
+"visual": "Icon of standard headphone speaker cone and coil moving"
+},
+{
+"voice": "Planar magnetic headphones take a totally different approach. They use a very thin, flat sheet suspended between powerful magnets.",
+"onscreen": "Flat diaphragm and magnets",
+"visual": "Animation of a thin flat sheet between two magnet bars"
+},
+{
+"voice": "When audio signals flow through, the magnetic field pushes the entire surface evenly. Traditional drivers push from just a single central point.",
+"onscreen": "Uniform force across surface",
+"visual": "Arrows pushing evenly across the flat sheet compared to one center push"
+},
+{
+"voice": "This design stops the speaker from warping at high volumes. The diaphragm moves as a single flat wave, reducing distortion.",
+"onscreen": "Cleaner precise sound",
+"visual": "Clean flat sound wave moving smoothly without distortion"
+},
+{
+"voice": "Listeners praise them for crisp highs and tight bass. Because the diaphragm is so light, it starts and stops instantly.",
+"onscreen": "Fast transient response",
+"visual": "Icon showing fast lightning-fast movement of a light sheet"
+},
+{
+"voice": "Makers are even pairing them with modern materials like beryllium to improve sound quality even more.",
+"onscreen": "New modern materials",
+"visual": "Diagram of advanced diaphragm materials upgrading audio gear"
+},
+{
+"voice": "Want the full story? It's on Byteside, link in bio. Follow for a new explainer every day.",
+"onscreen": "Full story: Byteside · link in bio",
+"visual": "End card: Byteside logo, the site address and an arrow pointing up to the profile link"
+}
+],
+"cta": "Want the full story? It's on Byteside, link in bio. Follow for a new explainer every day.",
+"caption": "Discover how planar magnetic headphones use flat diaphragms and magnets to deliver cleaner, distortion-free sound.\n\n📰 Daily tech news on Byteside, link in bio.",
+"hashtags": [
+"headphones",
+"audiophile",
+"audio",
+"sound",
+"tech",
+"technology",
+"music",
+"gadgets",
+"innovation"
+],
+"seconds": 47,
+"model": "gemini-flash-lite-latest"
+}
+},
 {
 "id": "2026-12-25-briefing",
 "kind": "briefing",
